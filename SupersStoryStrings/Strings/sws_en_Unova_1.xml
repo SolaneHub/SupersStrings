@@ -148,12 +148,9 @@
             <string block_id="0" entry_id="0" table_id="150">Alder: This room is the Hall of Fame. It exists to commemorate\nthe Trainers and Pokémon who have demonstrated their stellar\nstrength and kindness of heart.\n\n</string>
         <!--Alder Hall of fame 2nd+-->
             <string block_id="0" entry_id="1" table_id="150">Alder: No matter how many times I visit,\nI always feel a little awed by the names engraved here.\n\n</string>
-            <string block_id="0" entry_id="2" table_id="150">Well, now, {00}.\n\n</string>
-            <string block_id="0" entry_id="3" table_id="150">Well, now, {00}.\n\n</string>
             <string block_id="0" entry_id="4" table_id="150">With your skill and persistence, you have earned your place\nin this Hall of Fame. Your name, the account of your journey,\nand the history of your battles will all be recorded here.\nI hope all of this becomes a support to you and helps you\ngrow stronger. Now, Trainer, you and the Pokémon who\nfought by your side will be recorded in this machine!\n\n</string>
 
         <!--first time walking into Cnythias house-->
-            <string block_id="0" entry_id="0" table_id="456">???: What's this?\n\n</string>
             <string block_id="0" entry_id="1" table_id="456">What an uncanny resemblance... It's surprising to meet another\nTrainer who has intense eyes like that Pokémon Trainer.\nWhat's your name? ... OK. I'll remember that! {00},\nnice to meet you. I'm Cynthia. I'm a Pokémon Trainer,\ntoo, like you. I have an insatiable curiosity for\nresearching Pokémon myths.\n\n</string>
             <string block_id="0" entry_id="2" table_id="456">I'm sure you know about Undella Town's Abyssal Ruins, right?\nI'm staying here at my friend's villa so I can investigate them.\n\n</string>
             <string block_id="0" entry_id="3" table_id="456">In order to get to know each other better as Pokémon Trainers,\nI would like our Pokémon to have a match.\nWould you care to be my opponent?</string>
@@ -191,7 +188,6 @@
     <!--Morimoto interact-->
         <string block_id="0" entry_id="9" table_id="53">[$15660]  /  +50%[$23490]  /  +75%[27405]  /  +100%[31320]\n \nOh! You've become strong! I can tell.\nDo you want to have a battle with me?</string>
     <!--Morimoto say yes-->
-        <string block_id="0" entry_id="10" table_id="53">Well, let's begin!\n\n</string>
     <!--Morimoto say no-->
         <string block_id="0" entry_id="12" table_id="53">No? I've been raising Pokémon, thinking about their Abilities\nand just the right combination of held items. What a pity...\n</string>
     <!--Morimoto Lost/cooldown-->
@@ -214,7 +210,6 @@
     <string block_id="0" entry_id="7" table_id="346">{09}</string>
 
     <!--After Heal-->
-    <string block_id="0" entry_id="8" table_id="346">{09}</string>
 
     <!--Shop Npcs-->
     <string block_id="0" entry_id="0" table_id="424">{09}</string> <!--Shop Npc greeting-->
@@ -312,4 +307,650 @@
 
 
 
+
+    <!--Unova mainline/Gym/E4/Day-Care/MoveNPC shortened to 1 text box-->
+    <string block_id="0" entry_id="93" table_id="2">Collin: Pokémon battles are good for business! I'll defeat you and take advantage of the business opportunity!</string>
+    <string block_id="0" entry_id="97" table_id="2">Ken: I've dedicated my life to Pokémon battling. I will win as a specialist!</string>
+    <string block_id="0" entry_id="109" table_id="2">Herman: I can't be tied down to a single place... I wander around, and today's another battle!</string>
+    <string block_id="0" entry_id="5" table_id="12">Cilan: Um, you see... As for why the three of us, um, are all here is, well, er...</string>
+    <string block_id="0" entry_id="6" table_id="12">Chili: Oh, enough! Listen up! The three of us will decide whom you'll battle! It'll be based on the type of the first Pokémon you chose!</string>
+    <string block_id="0" entry_id="7" table_id="12">Cress: That is indeed the case. And the partner you first chose was {00} type, it seems.</string>
+    <string block_id="0" entry_id="1" table_id="14">Fennel: My room is upstairs here. Come on, go upstairs!</string>
+    <string block_id="0" entry_id="8" table_id="15">Fennel: Ta-da! Thanks to you, I got some Dream Mist, and now I can collect save files of various Trainers! Thank you very much! As a token of my appreciation, I will give you this C-Gear to use! The C-Gear is a device related to communications, such as Infrared Connection or Nintendo Wi-Fi Connection.</string>
+    <string block_id="0" entry_id="0" table_id="20">Cheren: When a Pokémon is poisoned, its HP decreases while it is battling.</string>
+    <string block_id="0" entry_id="8" table_id="20">Cheren: So learning to use items well is definitely important, then. Oh, here. {00}, I'll give you these Berries.</string>
+    <string block_id="0" entry_id="9" table_id="20">Cheren: If you give a Pokémon this kind of Berry to hold, it will eat it to heal up when its HP goes down in battle. But if you give Pokémon man-made items like Potions to hold, they can't use them. Well, good luck, then.</string>
+    <string block_id="0" entry_id="0" table_id="21">Cheren: Come with me a sec.</string>
+    <string block_id="0" entry_id="2" table_id="21">Cheren: Give your Pokémon a Chesto Berry to hold. Then, if it ever falls asleep, it will wake up immediately. Oh, and another piece of advice-- Nacrene City's Gym Leader uses Normal types. If you have a Fighting-type Pokémon, it might give you a big advantage.</string>
+    <string block_id="0" entry_id="6" table_id="21">N: Huh. I expected more from you. Now pay attention. My friends and I will test you to see if you can see this future, too.</string>
+    <string block_id="0" entry_id="7" table_id="21">N: Right now, my friends aren't strong enough to save all Pokémon. Maybe I can't solve the equation that will change the world. So, I need power... Power enough to make anyone agree with me.</string>
+    <string block_id="0" entry_id="23" table_id="21">Bianca: Oh! Oh, {00}! Take this with you! Fennel gave me this Dowsing Machine to give you.</string>
+    <string block_id="0" entry_id="26" table_id="21">Bianca: Hey, wait for me!</string>
+    <string block_id="0" entry_id="27" table_id="21">Lenora: It doesn't look like there are any members of Team Plasma over here... I think I'd better stay here, though. Please head to Pinwheel Forest and search very carefully!</string>
+    <string block_id="0" entry_id="36" table_id="21">Professor Juniper: Alder told me what's going on. {00}, you got caught up in something serious, it seems...</string>
+    <string block_id="0" entry_id="40" table_id="21">Cedric: Surely... When I investigated Dragonspiral Tower, I found elements that were dated to the same era as this Dark Stone!</string>
+    <string block_id="0" entry_id="41" table_id="21">Cedric: Surely... When I investigated Dragonspiral Tower, I found elements that were dated to the same era as this Light Stone!</string>
+    <string block_id="0" entry_id="42" table_id="21">Professor Juniper: ...I looked into that.</string>
+    <string block_id="0" entry_id="43" table_id="21">Lenora: Impressive, as always.</string>
+    <string block_id="0" entry_id="44" table_id="21">Bianca: But, you know, we're lucky... 'Cause what if Team Plasma, like, noticed that old stone that time...</string>
+    <string block_id="0" entry_id="45" table_id="21">Lenora: That's a good point. It's clear to me that they were trying to steal the Dragon Skull so they could revive the legendary Dragon-type Pokémon.</string>
+    <string block_id="0" entry_id="47" table_id="21">Alder: Wait a moment, {00}!</string>
+    <string block_id="0" entry_id="50" table_id="21">Alder: I understand. You are determined to take on this duty. Then, here it is. Prepare yourself. Be strong.</string>
+    <string block_id="0" entry_id="52" table_id="21">Alder: Still, I must ask you... Sincerely, I must ask you... Take this stone. Just in case it's needed!</string>
+    <string block_id="0" entry_id="53" table_id="21">Alder: I am deeply sorry. I wish I didn't have to burden you. This world of ours, where Pokémon and people live together... Please... If anything happens to me, protect it!</string>
+    <string block_id="0" entry_id="54" table_id="21">Lenora: ...I see. If things don't go as planned, you'll use this Dark Stone. You'll protect the ideal future for us and Pokémon. {00}, we're counting on you. Please take care of yourself.</string>
+    <string block_id="0" entry_id="55" table_id="21">Lenora: ...I see. If things don't go as planned, you'll use this Light Stone. You'll protect the true future for us and Pokémon. {00}, we're counting on you. Please take care of yourself.</string>
+    <string block_id="0" entry_id="61" table_id="21">Alder: Ah-hah. We've got those two.</string>
+    <string block_id="0" entry_id="63" table_id="21">Professor Juniper: That's right! Opelucid City's Iris might know something!</string>
+    <string block_id="0" entry_id="64" table_id="21">Professor Juniper: That's right! Opelucid City's Drayden might know something!</string>
+    <string block_id="0" entry_id="66" table_id="21">Professor Juniper: I'm going to head back to the lab and do some research... I'll see if I can uncover what kinds of beings these legendary Dragon-type Pokémon are and if there is any way to awaken them...</string>
+    <string block_id="0" entry_id="67" table_id="21">Lenora: Don't worry! If we have something for you, we'll come running to find you!</string>
+    <string block_id="0" entry_id="68" table_id="21">Lenora: Don't worry! If we have something for you, we'll come running to find you!</string>
+    <string block_id="0" entry_id="12" table_id="22">Lenora: Now, you wait! Enough fooling around!</string>
+    <string block_id="0" entry_id="13" table_id="22">Team Plasma: So you've come, Gym Leader. We, Team Plasma, claim this museum's Dragon Skull in the name of Pokémon liberation!</string>
+    <string block_id="0" entry_id="14" table_id="22">Team Plasma: To show you we're serious, we'll steal it right before your eyes!</string>
+    <string block_id="0" entry_id="15" table_id="22">Team Plasma: Well, then, here's our smoke screen!</string>
+    <string block_id="0" entry_id="22" table_id="22">Cheren: So I can't battle the Gym Leader because of Team Plasma, huh... What a bother.</string>
+    <string block_id="0" entry_id="31" table_id="22">Part of the skeleton was stolen by Team Plasma and is missing!</string>
+    <string block_id="0" entry_id="7" table_id="24">Hawes: Dear! Come quickly! Team Plasma is threatening to steal some bones!</string>
+    <string block_id="0" entry_id="0" table_id="36">Cheren: Hey, {00}. I just challenged the Gym Leader Burgh.</string>
+    <string block_id="0" entry_id="6" table_id="36">Burgh: This is definitely the place.</string>
+    <string block_id="0" entry_id="8" table_id="36">Team Plasma: Don't scare me like that. Come on!</string>
+    <string block_id="0" entry_id="9" table_id="36">Team Plasma: I...had a thought! I'll take care of this weak-looking runt, so you can show off by handling that tough-looking guy over there!</string>
+    <string block_id="0" entry_id="12" table_id="36">Burgh: Oh, please! {00}, I'll leave that one to you!</string>
+    <string block_id="0" entry_id="13" table_id="36">Burgh: Oh, please! {00}, I'll leave that one to you!</string>
+    <string block_id="0" entry_id="14" table_id="36">Burgh: Looks like our only option is to battle them and go on in.</string>
+    <string block_id="0" entry_id="15" table_id="36">Team Plasma: This is bad... Badbadbadbadbadbadbad! Bad for Team Plasma! Or Plasbad, for short! It's in my best interest to go report to the Seven Sages right now!</string>
+    <string block_id="0" entry_id="16" table_id="36">Iris: Phew, we got lost. Even with directions from the Xtransceiver, I couldn't figure it out!</string>
+    <string block_id="0" entry_id="17" table_id="36">Burgh: Team Plasma is inside. The stolen Pokémon may be in there as well. OK, I'm going in!</string>
+    <string block_id="0" entry_id="18" table_id="36">Iris: OK! This time, I'll join the fight! Come on, Bianca. You, too!</string>
+    <string block_id="0" entry_id="19" table_id="36">Bianca: W-wait! {00}! You come, too!</string>
+    <string block_id="0" entry_id="0" table_id="43">Burgh: Come on! This way!</string>
+    <string block_id="0" entry_id="1" table_id="43">Burgh: Team Plasma... They took this young lady's Pokémon.</string>
+    <string block_id="0" entry_id="4" table_id="43">Burgh: Iris... You did everything you could.</string>
+    <string block_id="0" entry_id="5" table_id="43">Iris: But that's so bad! Taking people's Pokémon is really bad! 'Cause it's really nice when people and Pokémon are together! They each have something the other doesn't, and they help each other!</string>
+    <string block_id="0" entry_id="6" table_id="43">Bianca: Iris...</string>
+    <string block_id="0" entry_id="7" table_id="43">Burgh: Agreed! No fear--we will get that Pokémon back.</string>
+    <string block_id="0" entry_id="12" table_id="43">Burgh: {00}, let's go! Iris! You stay by that young lady's side.</string>
+    <string block_id="0" entry_id="13" table_id="43">Burgh: {00}, let's go! Iris! You stay by that young lady's side.</string>
+    <string block_id="0" entry_id="18" table_id="43">Bianca: Oh, Munna, I can't believe it. Here I am, a Trainer, and I can't even protect my own Pokémon... I'm sorry...</string>
+    <string block_id="0" entry_id="4" table_id="56">Bianca: I'll never be a strong Trainer like you or Cheren or Iris, but... You know, since we left Nuvema Town, I've met a lot of people and I've been thinking about what I want to do in life! When you look at it that way, Pokémon have given me a lot of new experiences.</string>
+    <string block_id="0" entry_id="0" table_id="61">Ghetsis: My word, if it isn't the Gym Leader, Burgh.</string>
+    <string block_id="0" entry_id="2" table_id="61">Bronius: I thought it would be amusing to prepare a hideout right in front of a Pokémon Gym, but we were detected more quickly than I imagined.</string>
+    <string block_id="0" entry_id="6" table_id="61">Ghetsis: The truth is this... The white dragon appeared before a hero who sought the true way to knit together a world full of many warring people. This white Dragon-type Pokémon shared its knowledge--and bared its fangs at those who stood against it. Together, the power of this Pokémon and the hero brought unity to the hearts of everyone in the land, and that is how Unova was created.</string>
+    <string block_id="0" entry_id="7" table_id="61">Ghetsis: The truth is this... The black dragon appeared before a hero who sought the ideal way to knit together a world full of warring people. This black Dragon-type Pokémon shared its knowledge--and bared its fangs at those who stood against it. Together, the power of this Pokémon and the hero brought unity to the hearts of everyone in the land, and that is how Unova was created.</string>
+    <string block_id="0" entry_id="8" table_id="61">We shall bring back the hero and that Pokémon to Unova once again! If we can win people's hearts and minds, we can easily create the world that I--I mean, Team Plasma--desires!</string>
+    <string block_id="0" entry_id="9" table_id="61">Burgh: Here in Castelia, we have a lot of different kinds of people. Everyone's ways of thinking and lifestyles are very different. Honestly, there's something about what you're saying I don't quite understand.</string>
+    <string block_id="0" entry_id="12" table_id="61">Burgh: One thing we all have in common is that we all care a lot about Pokémon. Even people meeting for the first time can talk about Pokémon. Talk or battle or trade...</string>
+    <string block_id="0" entry_id="14" table_id="61">Ghetsis: Myah-ha-ha-ha! You are quite hard to figure out--a little more intelligent than I'd expected. I am fond of intelligent people, you see. You'll enjoy hearing about this... From every corner of the world, I have gathered knowledgeable people for our king's benefit. You could call them the Seven Sages. Very well! We will submit to your opinion and be on our way.</string>
+    <string block_id="0" entry_id="16" table_id="61">Bianca: Th-thank you! Munny, I'm so glad to see you again!</string>
+    <string block_id="0" entry_id="18" table_id="61">Bianca: It's just... I'm...I'm so happy that my Munna is safe.</string>
+    <string block_id="0" entry_id="19" table_id="61">Ghetsis: The friendship between Pokémon and people can be very touching. But, in order to liberate Pokémon from foolish people, we will revive the legend of Unova--and win the hearts and minds of everyone. Farewell...</string>
+    <string block_id="0" entry_id="22" table_id="61">Bianca: It's OK. Thank you, Iris! No one was hurt. More than anything, I got my darling Pokémon back again!</string>
+    <string block_id="0" entry_id="23" table_id="61">Iris: OK, if you're happy...</string>
+    <string block_id="0" entry_id="25" table_id="61">Bianca: Oh, it would be sensational to look around Castelia City, but...</string>
+    <string block_id="0" entry_id="26" table_id="61">Iris: Don't worry! I'll keep on being your bodyguard!</string>
+    <string block_id="0" entry_id="27" table_id="61">Bianca: Iris...</string>
+    <string block_id="0" entry_id="28" table_id="61">Burgh: Uh-hm. That's great! Iris is a dazzling Pokémon Trainer, but maybe not at home in the big city yet. So, a little give-and-take, hm! People and Pokémon need to help each other out!</string>
+    <string block_id="0" entry_id="29" table_id="61">Iris: Also, thanks for looking for the Pokémon! Here, this is for you!</string>
+    <string block_id="0" entry_id="30" table_id="61">Iris: Also, thanks for looking for the Pokémon! Here, this is for you!</string>
+    <string block_id="0" entry_id="31" table_id="61">Iris: See you!</string>
+    <string block_id="0" entry_id="34" table_id="61">Burgh: Well, then, {00}. I'll be waiting in the Gym.</string>
+    <string block_id="0" entry_id="35" table_id="61">Burgh: Well, then, {00}. I'll be waiting in the Gym.</string>
+    <string block_id="0" entry_id="1" table_id="67">Team Plasma: We are taking Pokémon away from people. Since you work at the Day Care, we figure you must have a lot of Pokémon! Hand 'em over!</string>
+    <string block_id="0" entry_id="4" table_id="67">Team Plasma: If you're going to get in our way, we'll take your Pokémon, too!</string>
+    <string block_id="0" entry_id="5" table_id="67">Team Plasma: !!</string>
+    <string block_id="0" entry_id="6" table_id="67">Team Plasma: This went downhill fast! So I think... We'd better... Ruuuun! Let's hide out at the amusement park!</string>
+    <string block_id="0" entry_id="7" table_id="67">Day-Care Man: Thank you so much! Please take this as a token of my gratitude. It's a brand-new Bike. I'd always planned on riding around Nimbasa City... But I never ended up riding it.</string>
+    <string block_id="0" entry_id="8" table_id="67">Day-Care Man: I have a Day Care on Route 3! If you have any Pokémon you want me to raise, please drop them off! I just came to sightsee, but I got in a lot of trouble!</string>
+    <string block_id="0" entry_id="9" table_id="67">Bianca: Hey, {00}! Yoo-hoo!</string>
+    <string block_id="0" entry_id="13" table_id="67">Bianca: Yoo-hoo, {00}!</string>
+    <string block_id="0" entry_id="20" table_id="67">Bianca: No way! I'm going to keep traveling with {00} and my Pokémon!</string>
+    <string block_id="0" entry_id="28" table_id="67">Elesa: But it's important to keep trying, to learn about the differences between yourself and others... To learn that being different is OK. And you shouldn't worry. Trainers always have Pokémon at their side. Pokémon are wonderful. It's not only how cute they can be, but also how much you can depend on them...</string>
+    <string block_id="0" entry_id="33" table_id="67">Bianca: Papa, I'll come home after I find out what I really want to do!</string>
+    <string block_id="0" entry_id="34" table_id="67">Elesa: I'm sure he traveled as a Trainer himself, in the past... Being a parent must be hard.</string>
+    <string block_id="0" entry_id="38" table_id="67">Bianca: She's so cool! Hah! I want to be a totally cool woman like Elesa! Mm. I wonder how I'll get there. Well, before that, I guess I need to discover what I really want to do! See you later, {00}!</string>
+    <string block_id="0" entry_id="1" table_id="69">N: They're not here. Let's ride the Ferris wheel and see if we can spot them. I love Ferris wheels. The circular motion... The mechanics... They're like collections of elegant formulas.</string>
+    <string block_id="0" entry_id="2" table_id="69">Team Plasma: My lord N!</string>
+    <string block_id="0" entry_id="3" table_id="69">Team Plasma: You're safe, sire!</string>
+    <string block_id="0" entry_id="5" table_id="69">If true, your words please me. Ah. Then... The future I envision... Perhaps I can't beat you here and now, but I'll battle you to buy time for these members of Team Plasma to get away!</string>
+    <string block_id="0" entry_id="6" table_id="69">So that's how it is... That's unfortunate. Ah. Then... The future I envision... Perhaps I can't beat you here and now, but I'll battle you anyway to buy time for these members of Team Plasma to flee.</string>
+    <string block_id="0" entry_id="7" table_id="69">N: You're quite strong. But I have a future that I must change. And, for that future...</string>
+    <string block_id="0" entry_id="10" table_id="82">Bianca: Oh, I don't know what to do! Doing the musical would be totally cool, but there's other stuff I wanna do. OK, that's it! I made up my mind! I'm going to see the sights in Nimbasa! See ya, {00}!</string>
+    <string block_id="0" entry_id="0" table_id="95">Professor Juniper: Hello, {00}!</string>
+    <string block_id="0" entry_id="1" table_id="95">Cheren: Come here.</string>
+    <string block_id="0" entry_id="2" table_id="95">Professor Juniper: Elesa called and was asking me all about Electric-type Pokémon, and I thought about you guys. That's why I wanted to see you. Ta-da! Freebies for you!</string>
+    <string block_id="0" entry_id="8" table_id="95">Cheren: It seems the Professor gave us the Pokédex as a reason to send us on a journey. At least, that's what my mom told me. They wanted us to go out and see the world, so my mom, Bianca's mom, and your mom made a request to Professor Juniper.</string>
+    <string block_id="0" entry_id="0" table_id="101">Hrmph! So yer the Trainers Elesa was talkin' about, huh. I'm Clay. I'm the Gym Leader 'round these parts. Don't be expectin' no welcome, now. 'Cause when we lowered that bridge, the Team Plasma guys we'd caught done escaped in all the ruckus!</string>
+    <string block_id="0" entry_id="3" table_id="101">Tell ya what... If ya find Team Plasma, I'll let ya challenge my Gym! Life's all about give and take!</string>
+    <string block_id="0" entry_id="4" table_id="101">Cheren: Well, I suppose that's fair. But really, we would have looked for Team Plasma even if he hadn't asked. I can get stronger while beating that bothersome bunch...</string>
+    <string block_id="0" entry_id="6" table_id="101">Ghetsis: Clay. It's a pleasure to meet you. I am Ghetsis, of Team Plasma. I've come to pick up my associates who are in your care.</string>
+    <string block_id="0" entry_id="7" table_id="101">Clay: I don't need no thanks, now. Yer buddies were tryin' to steal some folks' Pokémon.</string>
+    <string block_id="0" entry_id="10" table_id="101">Ghetsis: Team Plasma also has an interest in Driftveil City. And we have many, many more members besides those who are here...</string>
+    <string block_id="0" entry_id="11" table_id="101">Clay: ...Well, I can't tell if yer lyin' or not, but I reckon you've won this without a fight. Hrrmph. Fine. Take 'em and git!</string>
+    <string block_id="0" entry_id="12" table_id="101">Ghetsis: A decision worthy of a businessman called the Miner King. Your grasp of the situation is outstanding. Well then, we will be taking our colleagues off your hands...</string>
+    <string block_id="0" entry_id="13" table_id="101">Zinzolin: Ghetsis... Thank you very much...</string>
+    <string block_id="0" entry_id="16" table_id="101">Cheren: Well, we avoided a fight in the middle of the city, anyway. Still, I can't help but think Ghetsis isn't just an ordinary person. I'm off to go make my Pokémon stronger. I really don't want to lose to that Clay guy. Actually, I'm going to win my Gym Badge in a flawless victory!</string>
+    <string block_id="0" entry_id="19" table_id="101">Bianca: Oh, hi, {00}!</string>
+    <string block_id="0" entry_id="24" table_id="101">Bianca: My papa gave it to me after he tried to take me home that time. I'm sure it's so I can come home anytime he wants, though... Oh, hey, I have to share this with Cheren, too... See you, {00}! Buh-bye!</string>
+    <string block_id="0" entry_id="28" table_id="101">Those Team Plasma meanies forced me to battle them. And when I lost, they stole my Pokémon!</string>
+    <string block_id="0" entry_id="24" table_id="110">I used to be part of Team Plasma. I have various kinds of incense.</string>
+    <string block_id="0" entry_id="7" table_id="112">Cedric: Some Pokémon can change forms even when it's the same individual. If you have already seen a form, you can check it with this whenever you want. I also added a function to make searching easier.</string>
+    <string block_id="0" entry_id="9" table_id="112">Cedric: Oh! I forgot my introductions! Skyla, this is a friend of my daughter's. {00} is traveling around Unova to complete the Pokédex.</string>
+    <string block_id="0" entry_id="10" table_id="112">Skyla: Oh, I see! So that means you'll be challenging the Gym! Oh boy! I'm really looking forward to it!</string>
+    <string block_id="0" entry_id="11" table_id="112">Cedric: That's right, {00}. You should challenge this Gym! If nothing else, this Gym is really out there!</string>
+    <string block_id="0" entry_id="13" table_id="112">Skyla: Professor, my plane is a cargo plane! It carries cargo, not people! And you're talking as if places like Kanto and Sinnoh are right around the corner!</string>
+    <string block_id="0" entry_id="14" table_id="112">Cedric: Aww, Skyla. If you keep frowning, your face might freeze like that, and that'd be a shame. People and Pokémon, we all have to help each other out! See you later!</string>
+    <string block_id="0" entry_id="15" table_id="112">Skyla: Sheesh! It's hard to believe a happy-go-lucky guy like that could be a world-renowned Pokémon professor.</string>
+    <string block_id="0" entry_id="25" table_id="112">Ghetsis is using Team Plasma to search for some special stones-- the Light Stone and the Dark Stone...</string>
+    <string block_id="0" entry_id="34" table_id="112">I hear many people have had their Pokémon stolen by Team Plasma...</string>
+    <string block_id="0" entry_id="15" table_id="118">... Impressive, Gym Leader of Icirrus City. We, the Shadow Triad, are beings of the shadows...and not easily noticed.</string>
+    <string block_id="0" entry_id="16" table_id="118">Our mission was to speak only with {00}, but so be it. Ghetsis has a message for you: come to Dragonspiral Tower.</string>
+    <string block_id="0" entry_id="19" table_id="118">Brycen: Now, hang on. Young man, if you're here for a Gym challenge, hang on for a bit. I've got to head to Dragonspiral Tower!</string>
+    <string block_id="0" entry_id="0" table_id="125">Alder: Hello, {00}. This way.</string>
+    <string block_id="0" entry_id="1" table_id="125">Ghetsis... What a liar. Desperately trying to con everyone with his speech.</string>
+    <string block_id="0" entry_id="11" table_id="125">We, Team Plasma, invite you to join us! We all want to create a new world where people and Pokémon are both free! Ladies and gentlemen, I ask you now... Please, release your Pokémon. And so I end my plea to you today. Thank you one and all for your attention.</string>
+    <string block_id="0" entry_id="13" table_id="125">Hmm... Maybe we should release our Pokémon like Team Plasma says...</string>
+    <string block_id="0" entry_id="17" table_id="125">Alder: Let's go, {00}!</string>
+    <string block_id="0" entry_id="18" table_id="125">Alder: It's been a while, Iris and Drayden.</string>
+    <string block_id="0" entry_id="19" table_id="125">Iris: Oh! Mr. Alder! ...And the guy who helped out that time.</string>
+    <string block_id="0" entry_id="20" table_id="125">Iris: Oh! Mr. Alder! ...And the girl who helped out that time.</string>
+    <string block_id="0" entry_id="22" table_id="125">Alder: Briefly, my request is this. Tell us about the legendary Dragon-type Pokémon!</string>
+    <string block_id="0" entry_id="25" table_id="125">Drayden: Moments ago, a troublemaker known as Ghetsis was here. He said a Trainer named N has reawakened Reshiram...</string>
+    <string block_id="0" entry_id="26" table_id="125">Drayden: Moments ago, a troublemaker known as Ghetsis was here. He said a Trainer named N has reawakened Zekrom...</string>
+    <string block_id="0" entry_id="27" table_id="125">Alder: Yes! That Trainer called N apparently told {00} here to search for the other Dragon-type Pokémon!</string>
+    <string block_id="0" entry_id="29" table_id="125">Iris: Oh, no! The Dragon-type Pokémon get along so well!</string>
+    <string block_id="0" entry_id="30" table_id="125">Alder: That's right, Iris. The ones who make Pokémon battle are the Trainers... And it's so the Trainers and the Pokémon can get to know each other better.</string>
+    <string block_id="0" entry_id="34" table_id="125">Drayden: Don't worry, Iris. He is the strongest Trainer in all of Unova.</string>
+    <string block_id="0" entry_id="36" table_id="125">Iris: You bet! If it's Opelucid City, I can take you anywhere. As for the story of Reshiram and Zekrom, we'll tell you all we know about it! This way!</string>
+    <string block_id="0" entry_id="37" table_id="125">Iris: You bet! If it's Opelucid City, I can take you anywhere. As for the story of Zekrom and Reshiram, we'll tell you all we know about it! This way!</string>
+    <string block_id="0" entry_id="38" table_id="125">Iris: That way!</string>
+    <string block_id="0" entry_id="39" table_id="125">Iris: Just a little farther!</string>
+    <string block_id="0" entry_id="40" table_id="125">Iris: This is it!</string>
+    <string block_id="0" entry_id="69" table_id="125">Professor Juniper: Oh! That's OK, don't worry! You don't have to tell me everything. But I'm very happy that you three chose to train Pokémon! Because they create chances to meet more wonderful people and Pokémon!</string>
+    <string block_id="0" entry_id="70" table_id="125">Professor Juniper: Thanks! That's the greatest answer you could give! I was really happy to be able to give you three those Pokémon as a present! Because Pokémon create chances to meet more wonderful people and Pokémon!</string>
+    <string block_id="0" entry_id="72" table_id="125">Professor Juniper: This Master Ball is the most powerful kind of Poké Ball. It can catch any Pokémon without fail. This is the only way I can support you, except to say... Be true to yourself. No matter what happens, stay strong and keep going with your Pokémon! See you!</string>
+    <string block_id="0" entry_id="0" table_id="128">Drayden: I'll explain. What you are holding is the Dark Stone. Zekrom, who will likely awaken from the Dark Stone, and Reshiram, who is already awake, were once the same Pokémon.</string>
+    <string block_id="0" entry_id="1" table_id="128">Drayden: I'll explain. What you are holding is the Light Stone. Reshiram, who will likely awaken from the Light Stone, and Zekrom, who is already awake, were once the same Pokémon.</string>
+    <string block_id="0" entry_id="2" table_id="128">Iris: That single Dragon Pokémon, along with twin heroes, brought a new region into being. And people and Pokémon had happy lives!</string>
+    <string block_id="0" entry_id="5" table_id="128">Iris: In its pursuit of truth, the white Dragon-type Pokémon sought to usher in a new and better world... Its name was Reshiram. And the other, the black Dragon-type Pokémon, sought ideals and to usher in a new world--a world of hope. Its name was Zekrom.</string>
+    <string block_id="0" entry_id="6" table_id="128">Iris: In its pursuit of ideals, the black Dragon-type Pokémon sought to usher in a new and better world... Its name was Zekrom. And the other, the white Dragon-type Pokémon, sought truth, and to usher in a new world--a world of good... Its name was Reshiram.</string>
+    <string block_id="0" entry_id="7" table_id="128">Drayden: Because the two of them were once the same entity, their battle raged endlessly and neither one could be declared the winner. They simply exhausted themselves. The twin heroes proclaimed that there was no one side that was right and ceased the conflict.</string>
+    <string block_id="0" entry_id="8" table_id="128">Iris: But, but... The two heroes' sons started the battle again! And an instant later, Reshiram and Zekrom destroyed Unova with fire and lightning! Then, they disappeared! But, but... If people work with Pokémon in the right way, we don't have to worry anymore about the world being destroyed. I mean, Reshiram and Zekrom worked hard for everyone and made a new region! So, it should be all right, I think.</string>
+    <string block_id="0" entry_id="9" table_id="128">Iris: But, but... The two heroes' sons started the battle again! And an instant later, Zekrom and Reshiram destroyed Unova with lightning and fire! Then, they disappeared! But, but... If people work with Pokémon in the right way, we don't have to worry anymore about the world being destroyed. I mean, Zekrom and Reshiram worked hard for everyone and made a new region! So, it should be all right, I think.</string>
+    <string block_id="0" entry_id="10" table_id="128">Drayden: True. Pokémon cannot speak. People may hurt Pokémon even more by imposing their selfish thoughts on them. But, no matter what, Pokémon and people believe in each other, need each other, and will continue to live together...</string>
+    <string block_id="0" entry_id="11" table_id="128">Iris: Yeah! So I'm never gonna forgive Team Plasma for trying to separate Pokémon and us!</string>
+    <string block_id="0" entry_id="12" table_id="128">Drayden: Sorry. We got a little off topic at the end. That is everything we know. Unfortunately, we don't know how to wake up the legendary Pokémon...</string>
+    <string block_id="0" entry_id="13" table_id="128">Drayden: I made a promise to Alder. You must win the Gym Badge from the Opelucid Pokémon Gym.</string>
+    <string block_id="0" entry_id="15" table_id="128">Iris: Yay! Look out! I'm really, really strong, just like Drayden!</string>
+    <string block_id="0" entry_id="18" table_id="128">Iris: Everyone, people and Pokémon can get along and be happy. That's awesome!</string>
+    <string block_id="0" entry_id="0" table_id="149">N: It's over! Never again will Pokémon be made to suffer or be held captive by humans. It's all thanks to my friend, Reshiram!</string>
+    <string block_id="0" entry_id="1" table_id="149">N: It's over! Never again will Pokémon be made to suffer or be held captive by humans. It's all thanks to my friend, Zekrom!</string>
+    <string block_id="0" entry_id="4" table_id="149">Alder: I beg you! Separating people from Pokémon... Do anything but that!</string>
+    <string block_id="0" entry_id="5" table_id="149">N: You and I both put our beliefs on the line and fought with all our strength. And I won. Do not say another word.</string>
+    <string block_id="0" entry_id="10" table_id="149">From the ground, rise up! The castle of Team Plasma! Surround the Pokémon League!</string>
+    <string block_id="0" entry_id="11" table_id="149">N: What has just appeared is Team Plasma's castle. The king's words will resound from the heights to all below.</string>
+    <string block_id="0" entry_id="13" table_id="149">Cheren: Mr. Alder, you're a wreck. It's not fitting for the Champion.</string>
+    <string block_id="0" entry_id="14" table_id="149">Alder: You did well to get this far.</string>
+    <string block_id="0" entry_id="15" table_id="149">Cheren: Somehow, I beat the Pokémon League, but it wasn't easy.</string>
+    <string block_id="0" entry_id="16" table_id="149">Alder: Er... I have to congratulate you.</string>
+    <string block_id="0" entry_id="17" table_id="149">Cheren: I became stronger because I understood what I want to do.</string>
+    <string block_id="0" entry_id="20" table_id="149">Alder: I... I lost. I should have been able to demonstrate the bond between me and my Pokémon. That would have shown that brat the worthlessness of his outrageous dreams. So, his convictions were the real thing... Be careful. The ones who change the world are always the ones who pursued their dreams. {00}, I ask this of you. Even if Pokémon and people are separated, nothing good will come of it. Please let him know that!</string>
+    <string block_id="0" entry_id="21" table_id="149">Alder: I... I lost. I should have been able to demonstrate the bond between me and my Pokémon. That would have shown that brat the worthlessness of his outrageous dreams. So, his convictions were the real thing... Be careful. The ones who change the world are always the ones who pursued their dreams. {00}, I ask this of you. Even if Pokémon and people are separated, nothing good will come of it. Please let him know that!</string>
+    <string block_id="0" entry_id="11" table_id="160">Bianca: I'm just really, really wondering how showing dreams works...</string>
+    <string block_id="0" entry_id="14" table_id="160">Bianca: Oh! Wait!</string>
+    <string block_id="0" entry_id="22" table_id="160">Team Plasma: Come on! Spit out that Dream Mist!</string>
+    <string block_id="0" entry_id="24" table_id="160">Team Plasma: That's right. We're Pokémon Trainers too, but we're fighting for a different reason. Unlike you two, we're fighting for the freedom of Pokémon!</string>
+    <string block_id="0" entry_id="25" table_id="160">Team Plasma: And setting Pokémon free means that we win Pokémon battles and take Pokémon by force! So, on that note, we are going to rescue your Pokémon from you!</string>
+    <string block_id="0" entry_id="26" table_id="160">Bianca: Whaaat! Don't hurt {00}!</string>
+    <string block_id="0" entry_id="28" table_id="160">Team Plasma: ...I can't believe we lost! But we have to obtain the Dream Mist!</string>
+    <string block_id="0" entry_id="30" table_id="160">Bianca: Knock it off!</string>
+    <string block_id="0" entry_id="32" table_id="160">Ghetsis: We, Team Plasma, shall separate Pokémon from foolish people!</string>
+    <string block_id="0" entry_id="33" table_id="160">Ghetsis: If you cannot fulfill your duties...</string>
+    <string block_id="0" entry_id="34" table_id="160">Team Plasma: T-this isn't... Ghetsis when he is gathering followers... Or Ghetsis when he is trying to control people by tricking them with speeches!</string>
+    <string block_id="0" entry_id="35" table_id="160">Team Plasma: Yeah... This is Ghetsis when a plan has failed, and he is about to issue punishment...</string>
+    <string block_id="0" entry_id="36" table_id="160">Team Plasma: At any rate, let's hurry and say we're sorry so he forgives us!</string>
+    <string block_id="0" entry_id="51" table_id="160">Gorm: Boo!</string>
+    <string block_id="0" entry_id="53" table_id="160">If you surprise them, both Pokémon and people leave themselves open. While they're in a state of surprise, they can't use their powers like they normally would. Our intention was to surprise people by making our castle appear and showing off the legendary Pokémon... At that moment, we planned to deeply impress people's hearts with the awesome power of Team Plasma and the brilliance of our new world.</string>
+    <string block_id="0" entry_id="56" table_id="160">Looker: Ah... And now, about Team Plasma... I am an officer of the International Police, and there are so many things you must tell me at once!</string>
+    <string block_id="0" entry_id="57" table_id="160">Gorm: Musharna is said to appear here. Its Dream Mist makes you see dreams, but they are nothing but illusions. The dreams you realize with your own abilities are the real dreams.</string>
+    <string block_id="0" entry_id="58" table_id="160">Looker: Accept my thanks! Now, Ghetsis notwithstanding, there yet remains but {00} of the Seven Sages still at large. What it is they are thinking, what it may be they are hoping, this is the information I pursue. Until we meet again!</string>
+    <string block_id="0" entry_id="59" table_id="160">Looker: A thousand thanks! Eh, {00}... On a topic I must speak to you. Having received such a report, of someone far from here, who has seen a person like N and...a dragon Pokémon. I am on my way to ascertain the certainty of this information. We will meet again one day!</string>
+    <string block_id="0" entry_id="1" table_id="162">Burgh: This leads to Pinwheel Forest. If they manage to scuttle off into the forest, we might have trouble.</string>
+    <string block_id="0" entry_id="6" table_id="163">Burgh: Well, you see... There are two ways out of Pinwheel Forest-- the road that goes straight and the path that winds through the woods.</string>
+    <string block_id="0" entry_id="13" table_id="163">Team Plasma: You stubborn brat! When I'm through with you, you won't be able to chase us anymore!</string>
+    <string block_id="0" entry_id="14" table_id="163">Team Plasma: Too bad! I haven't got anything! If you want to get it back, you're just gonna have to look for my associates!</string>
+    <string block_id="0" entry_id="17" table_id="163">Team Plasma: So you made it this far! I'll hold you here so my friends can get away!</string>
+    <string block_id="0" entry_id="18" table_id="163">Team Plasma: Yep! I'm here to buy time! And if you don't step lively, we're going to get away!</string>
+    <string block_id="0" entry_id="20" table_id="163">Team Plasma: Fine. Take your stupid skull!</string>
+    <string block_id="0" entry_id="21" table_id="163">Team Plasma: So the dream our king had-- the dream we had--won't come true...</string>
+    <string block_id="0" entry_id="28" table_id="163">Gorm: I am one of the Seven Sages of Team Plasma. Ghetsis, another of the Seven Sages, will liberate Pokémon with words alone! The remainder of the Seven Sages have ordered their compatriots to take Pokémon with full force! But the odds are a little against us now. To you, the Bug Pokémon user Burgh and the Normal Pokémon user Lenora, I say... Know your enemies, know yourself, and you need not fear the result of a hundred battles... This time, we shall retreat quietly.</string>
+    <string block_id="0" entry_id="31" table_id="163">Burgh: Hmmm... We got back the stolen skull, and if we corner them, there's no telling what they might do. I think I'll be heading back, Lenora...</string>
+    <string block_id="0" entry_id="35" table_id="163">Lenora: {00}, thank you so much. With a kind Trainer like you taking care of them, the Pokémon with you must be happy. Here is a token of my gratitude. Please use it carefully!</string>
+    <string block_id="0" entry_id="36" table_id="163">Lenora: This is a Moon Stone! Some Pokémon evolve when you use this item on them. Now, I must take the Dragon Skull back to the museum! See you! Take care of yourself!</string>
+    <string block_id="0" entry_id="0" table_id="166">Professor Juniper: Hi there, {00}!</string>
+    <string block_id="0" entry_id="9" table_id="166">Cheren: Stop, {00}!</string>
+    <string block_id="0" entry_id="10" table_id="166">Cheren: That's the entrance to the Relic Castle. You're impressive, {00}, making it here before I did.</string>
+    <string block_id="0" entry_id="13" table_id="166">Cheren: It's hard to put into words... but I'll never forgive them for this!</string>
+    <string block_id="0" entry_id="18" table_id="166">Alder: I could hear Professor Juniper's voice from clear over here! Seems like something big is happening. I wonder what is waiting at the museum in Nacrene City. I'll go on ahead!</string>
+    <string block_id="0" entry_id="19" table_id="166">Cheren: I'll look around here once more. I don't want to believe what that Ghetsis says... You should head for the Nacrene City Museum.</string>
+    <string block_id="0" entry_id="0" table_id="169">Ryoku: Ghetsis told us that once again we should test how much power you have. We will see if you can defeat Team Plasma!</string>
+    <string block_id="0" entry_id="1" table_id="169">Ryoku: Go! Hurry and fall through the flowing sands!</string>
+    <string block_id="0" entry_id="0" table_id="173">Cheren: Whew! I finally caught up.</string>
+    <string block_id="0" entry_id="1" table_id="173">Alder: You two. Come here... Come to my side.</string>
+    <string block_id="0" entry_id="4" table_id="173">Well then, congratulations are in order! {00}, you were chosen by our king. If you truly desire to keep the world as it is, where Pokémon live alongside people, you must bring the other Dragon-type Pokémon spoken of in legend and battle with our king. Otherwise, Team Plasma will steal every Pokémon from every person in the world and release them all!</string>
+    <string block_id="0" entry_id="7" table_id="173">Team Plasma's king will show the people of Unova that he is stronger than a Champion who keeps Pokémon bound! And just like the hero who founded Unova, he will be accompanied by the legendary Pokémon. He will give this order! “Trainers, release your Pokémon!" For this, we have prepared a suitable castle for the legendary Reshiram and our king!</string>
+    <string block_id="0" entry_id="8" table_id="173">Team Plasma's king will show the people of Unova that he is stronger than a Champion who keeps Pokémon bound! And just like the hero who founded Unova, he will be accompanied by the legendary Pokémon. He will give this order! “Trainers, release your Pokémon!" For this, we have prepared a suitable castle for the legendary Zekrom and our king!</string>
+    <string block_id="0" entry_id="9" table_id="173">Alder: I won't lose! I'll fight for all Trainers who love their Pokémon, and for all Pokémon who believe in their Trainers!</string>
+    <string block_id="0" entry_id="10" table_id="173">Ghetsis: Our king has no interest in you. He has already determined that victory against you is assured.</string>
+    <string block_id="0" entry_id="12" table_id="173">Ghetsis: Of course not. I'm doing this out of kindness. Yes, kindness. I'm making sure the Champion doesn't get hurt for no reason. Granted, the moment when someone loses all hope... I really do love to watch that moment. Well then, farewell.</string>
+    <string block_id="0" entry_id="17" table_id="173">Alder: Yes...that's a good idea. It's hard to breathe in here!</string>
+    <string block_id="0" entry_id="0" table_id="174">Team Plasma: !!</string>
+    <string block_id="0" entry_id="0" table_id="175">Team Plasma: Arggghhhhh!</string>
+    <string block_id="0" entry_id="2" table_id="189">I no longer need this. Ghetsis gave it to me, but I have no use for it.</string>
+    <string block_id="0" entry_id="3" table_id="189">Ryoku: This Relic Castle and our own castle are both crumbling... But what's different is that this Relic Castle is the remains of a civilization. And our castle left nothing behind...</string>
+    <string block_id="0" entry_id="4" table_id="189">Looker: Regarding Team Plasma... I am an officer of the International Police, and you must satisfy my request for certain information!</string>
+    <string block_id="0" entry_id="5" table_id="189">Ryoku: Understood. But we don't know much about Ghetsis or our lord N! We haven't even figured out if they are father and son...</string>
+    <string block_id="0" entry_id="1" table_id="199">The reason why Clay is having you look for Team Plasma is 'cause he is testing your abilities.</string>
+    <string block_id="0" entry_id="3" table_id="199">Cheren: All right, {00}. Let's get this over with.</string>
+    <string block_id="0" entry_id="0" table_id="201">Zinzolin: All of you--huddle around me! I can't take this cold...</string>
+    <string block_id="0" entry_id="2" table_id="201">Zinzolin: Pokémon are our king's friends. While we're taking care of them, we can't let any harm come to them here. Everyone, drive these intruders away!</string>
+    <string block_id="0" entry_id="3" table_id="201">Team Plasma: Understood, Zinzolin of the Seven Sages! Put 'em up, 'cause here we come!</string>
+    <string block_id="0" entry_id="4" table_id="201">Cheren: {00}! Let's each take care of one side!</string>
+    <string block_id="0" entry_id="5" table_id="201">Cheren: {00}, you take care of those guys over there!</string>
+    <string block_id="0" entry_id="6" table_id="201">Team Plasma: I'm one of the tougher members of Team Plasma here!</string>
+    <string block_id="0" entry_id="9" table_id="201">Team Plasma: For this group, I'm pretty strong. I hope you know that!</string>
+    <string block_id="0" entry_id="10" table_id="201">Team Plasma: In the middle of the night, we gathered all the Pokémon we stole in front of the container, so we could transport them all at the same time. Then Clay, that old guy, found us. We had been captured!</string>
+    <string block_id="0" entry_id="11" table_id="201">Team Plasma: In the middle of the night, we gathered all the Pokémon we stole in front of the container, so we could transport them all at the same time. Then Clay, that old guy, found us. We had been captured!</string>
+    <string block_id="0" entry_id="12" table_id="201">Team Plasma: In this group, I'm fairly strong, and that's a fact!</string>
+    <string block_id="0" entry_id="13" table_id="201">Team Plasma: The Pokémon that work with people may look like they're having fun, but the truth is they're suffering. There's no doubt about it!</string>
+    <string block_id="0" entry_id="14" table_id="201">Team Plasma: The Pokémon that work with people may look like they're having fun, but the truth is they're suffering. There's no doubt about it!</string>
+    <string block_id="0" entry_id="15" table_id="201">Team Plasma: In my own way, I'm a strong part of this Team Plasma group!</string>
+    <string block_id="0" entry_id="16" table_id="201">Team Plasma: Hmm-mmm... I wonder why... I'm getting sleepy for some reason.</string>
+    <string block_id="0" entry_id="17" table_id="201">Team Plasma: I wonder why... I'm getting sleepy for some reason.</string>
+    <string block_id="0" entry_id="19" table_id="201">Team Plasma: Um. Running into the Cold Storage, thinking it was a regular container... How cold life can be...</string>
+    <string block_id="0" entry_id="21" table_id="201">Team Plasma: Achoo! Why did I end up here when I'm allergic to the cold!</string>
+    <string block_id="0" entry_id="22" table_id="201">Clay: Well, I'll be! Hidin' in a chilly old place like this...</string>
+    <string block_id="0" entry_id="28" table_id="201">Clay: You guys ain't so bad! Yup, a promise is a promise. Come on an' challenge my Gym!</string>
+    <string block_id="0" entry_id="29" table_id="201">Cheren: Whatever... Team Plasma's ideal... Separating people and Pokémon... It's exactly the same as not having Pokémon in this world at all. That bunch is a waste of oxygen. {00}... It's cold, so I'm getting out of here.</string>
+    <string block_id="0" entry_id="35" table_id="201">Zinzolin: My lord N said that he wanted to make Pokémon perfect... But, even if the relationship between Pokémon and people stayed as it now is, Pokémon can aspire to perfection...</string>
+    <string block_id="0" entry_id="36" table_id="201">Looker: Indeed! I am an officer of the International Police, and I demand to hear all you know about Team Plasma!</string>
+    <string block_id="0" entry_id="37" table_id="201">Zinzolin: It's too cold and I'm already tired of shivering in here. If you'll give me some time to think, I'll tell you what I know. So...take me with you.</string>
+    <string block_id="0" entry_id="38" table_id="201">Looker: Thanks many times over! Now, Ghetsis notwithstanding, there yet remains but {00} of the Seven Sages still at large. The thoughts they are contemplating, the hopes they are anticipating, these--these are what I want to know! Until our next meeting!</string>
+    <string block_id="0" entry_id="39" table_id="201">Looker: Thank you! {00}, of something we must speak. A report has reached my ears of someone far from here. Indeed, this someone has spotted a person like N and a... dragon Pokémon. I plan to examine the exactitude of this information. I hope to see you again!</string>
+    <string block_id="0" entry_id="1" table_id="202">Clay: Thanks fer waitin'.</string>
+    <string block_id="0" entry_id="2" table_id="203">N: Ah, yes. That was the Shadow Triad, just now. Ghetsis enlisted them in Team Plasma. Apparently, they were the ones who prepared the Galvantula nest at the cave entrance.</string>
+    <string block_id="0" entry_id="14" table_id="203">Professor Juniper: Giving that Lucky Egg to a Pokémon to hold increases the amount of Exp. Points received in battle by a lot! Having strong Pokémon will make it easier to fill your Pokédex pages!</string>
+    <string block_id="0" entry_id="16" table_id="203">Bianca: I'm the professor's bodyguard! Well, that's probably not necessary, but you have to protect important things!</string>
+    <string block_id="0" entry_id="22" table_id="203">Bianca: I plan on staying here and catching Pokémon! Traveling is about encounters, you know!</string>
+    <string block_id="0" entry_id="24" table_id="203">... There are stairs going down ahead. Team Plasma is waiting for you there.</string>
+    <string block_id="0" entry_id="31" table_id="203">Bianca: {00}!</string>
+    <string block_id="0" entry_id="37" table_id="203">Professor Juniper: Well, I didn't expect him to change his mind right away. But I hope he'll spend a little time trying to understand how others feel.</string>
+    <string block_id="0" entry_id="39" table_id="203">Bianca: Umm, {00}! I'm gonna go with Professor Juniper now 'cause I'm her bodyguard!</string>
+    <string block_id="0" entry_id="0" table_id="205">Bronius: When I saw you in Castelia, I did not care about your existence. Here in the Chargestone Cave, Ghetsis tested your ability... Once more, we will test you to learn what it is you are. Team Plasma, come out!</string>
+    <string block_id="0" entry_id="1" table_id="205">Team Plasma: Bronius of the Seven Sages, I will bring this kid down!</string>
+    <string block_id="0" entry_id="2" table_id="205">Team Plasma: This kid is the real thing!</string>
+    <string block_id="0" entry_id="4" table_id="205">Team Plasma: An ex-Team Plasma member becomes an ordinary Pokémon Trainer... This was that moment.</string>
+    <string block_id="0" entry_id="5" table_id="205">Bronius: The Pokémon of our Team Plasma are also fighting for their Trainers. It was so obvious that I overlooked it... Thank you for reminding me of that. Here, I'd like you to take this.</string>
+    <string block_id="0" entry_id="7" table_id="205">Looker: On the topic of Team Plasma... I am an officer of the International Police, so you would be wise to share all you know.</string>
+    <string block_id="0" entry_id="8" table_id="205">Bronius: Those who left Team Plasma and are behaving with respect and understanding toward Pokémon... Them, please forgive! However, those who won't interact with Pokémon in a kind and honest way... Even I will never forgive them!</string>
+    <string block_id="0" entry_id="9" table_id="205">Looker: Truly, I thank you! Now, Ghetsis notwithstanding, there yet remains but {00} of the Seven Sages still at large. Their innermost thoughts, their uttermost hopes... These I must and shall discover! Once more, a brief farewell!</string>
+    <string block_id="0" entry_id="1" table_id="206">Alder: That was a fine Pokémon battle! I'm happy to see you are both growing as Trainers!</string>
+    <string block_id="0" entry_id="2" table_id="206">Cheren: If it isn't the Champion, Alder. I'm weak, so I lost! ...And, honestly, it bothers me when you call it a fine battle despite that.</string>
+    <string block_id="0" entry_id="4" table_id="206">Cheren: If I get strong and become a Champion, that will be the reason for my existence. I want to prove that I'm really living.</string>
+    <string block_id="0" entry_id="5" table_id="206">Alder: Hmmm... You remind me of Marshal. Of course, having something you want to become is important. But what is even more important is what you do with your newfound power. Anyway, take this!</string>
+    <string block_id="0" entry_id="8" table_id="206">Cheren: What I do with my power... I don't know that answer yet. First, I want to become a strong Trainer so everyone will acknowledge that power!</string>
+    <string block_id="0" entry_id="0" table_id="208">Cheren: Oh... {00}!</string>
+    <string block_id="0" entry_id="1" table_id="208">Clay: What a surprise. Seein' ya here while I was inspectin' Twist Mountain. Th' two of ya seem a bit more rugged than the last time I saw ya. A li'l bit, anyway...</string>
+    <string block_id="0" entry_id="2" table_id="208">Cheren: Is that so.</string>
+    <string block_id="0" entry_id="6" table_id="208">Cheren: I thought he was going to get us involved in all that bother again, so I was bracing myself before I knew it. I'm going in first, but I'll be seeing you.</string>
+    <string block_id="0" entry_id="0" table_id="210">Team Plasma: Huh. Pretty strong... But you're only strong because you Trainers are controlling Pokémon!</string>
+    <string block_id="0" entry_id="1" table_id="210">Cheren: So if you want to set Pokémon free... If that's what you want, you should start with your own. But taking people's Pokémon by force is not right. That is not real strength!</string>
+    <string block_id="0" entry_id="2" table_id="210">Team Plasma: Hey, there you are! We found that thing we were looking for. We should head for the tower now!</string>
+    <string block_id="0" entry_id="3" table_id="210">Get this! Team Plasma has obtained the power to change this world and end people's control over Pokémon.</string>
+    <string block_id="0" entry_id="4" table_id="210">Team Plasma: That's right! We must use force in order to right the wrongs of the world. Now, let's gather around our king. Our lord N!</string>
+    <string block_id="0" entry_id="5" table_id="210">Cheren: Those guys... I don't know what they've found, but they go the extra mile to gain power and cause trouble. What a bothersome bunch...</string>
+    <string block_id="0" entry_id="0" table_id="213">Cedric: That building serenely towering over everything is Dragonspiral Tower. From far in the past, before Unova was founded, it still stands tall today. On the top floor, so it's been told, the legendary Pokémon is waiting for a person seeking the truth to appear.</string>
+    <string block_id="0" entry_id="1" table_id="213">Cedric: That building serenely towering over everything is Dragonspiral Tower. From far in the past, before Unova was founded, it still stands tall today. On the top floor, so it's been told, the legendary Pokémon is waiting for a person pursuing ideals to appear.</string>
+    <string block_id="0" entry_id="2" table_id="213">Bianca: Hey, {00}!</string>
+    <string block_id="0" entry_id="3" table_id="213">Cedric: Oh, {00}! And you must be Bianca. I'm the other Professor Juniper. The Professor Juniper who gave you the Pokédex is my daughter.</string>
+    <string block_id="0" entry_id="4" table_id="213">Bianca: Nice to meet you, professor! Thanks to Professor Juniper, I got to go on a journey and start figuring out possibilities for my life. I'm very, very grateful to her!</string>
+    <string block_id="0" entry_id="7" table_id="213">Cedric: Ha! I guess you would be curious. Well, I'll explain briefly. Dragonspiral Tower has stood tall since long before Unova was founded. On the top floor, the legendary Dragon-type Pokémon waits for a person seeking truth to appear... That's what is said.</string>
+    <string block_id="0" entry_id="8" table_id="213">Cedric: Ha! I guess you would be curious. Well, I'll explain briefly. Dragonspiral Tower has stood tall since long before Unova was founded. On the top floor, the legendary Dragon-type Pokémon waits for a person pursuing ideals to appear... That's what is said.</string>
+    <string block_id="0" entry_id="11" table_id="213">Cedric: Why, thank you! That makes me feel much safer! Well, {00}! It's up to you! Climb the tower!</string>
+    <string block_id="0" entry_id="17" table_id="213">Bianca: {00}... Please don't do anything crazy.</string>
+    <string block_id="0" entry_id="29" table_id="213">Cedric: Astounding... I never would have imagined the legendary Dragon-type Pokémon would return now...</string>
+    <string block_id="0" entry_id="30" table_id="213">Cheren: That guy called N... Team Plasma's boss apparently reawakened the legendary Pokémon. He told {00} to look for the other legendary Pokémon, then flew away...</string>
+    <string block_id="0" entry_id="35" table_id="213">Alder: No time for chitchat! That fearsome column of fire that shot from the tower... That Pokémon has the power to destroy the world! If it's on Team Plasma's side, and Team Plasma tells everyone to release their Pokémon... No matter whether it comes from fear or admiration... The world can't help but change. It will become a world where we are separated from Pokémon...</string>
+    <string block_id="0" entry_id="36" table_id="213">Alder: No time for chitchat! Those violent flashes of lightning that shot from the tower... That Pokémon has the power to destroy the world! If it's on Team Plasma's side, and Team Plasma tells everyone to release their Pokémon... No matter whether it comes from fear or admiration... The world can't help but change. It will become a world where we are separated from Pokémon...</string>
+    <string block_id="0" entry_id="37" table_id="213">Cedric: Right... Moreover, the boss of Team Plasma, N, who reawakened Reshiram, apparently said to look for the other Pokémon, Zekrom.</string>
+    <string block_id="0" entry_id="38" table_id="213">Cedric: Right... Moreover, the boss of Team Plasma, N, who reawakened Zekrom, apparently said to look for the other Pokémon, Reshiram.</string>
+    <string block_id="0" entry_id="42" table_id="213">Alder: Miss, you are a very kind person. Still, I don't know if other Pokémon will be able to stand up to it. Because, no matter what, it is a legendary being... I don't like the idea of taking orders from N, but searching for the dragon-- the stone--might not be a bad plan. We certainly can't let Team Plasma reawaken both of them! Since I've traveled all over Unova, I have an idea of where it might be. Let's head to the Relic Castle. {00}, everyone, I'm going!</string>
+    <string block_id="0" entry_id="43" table_id="213">Cedric: I see. We'll leave that to you. I'm going to investigate inside the tower. Hopefully, I'll find something.</string>
+    <string block_id="0" entry_id="44" table_id="213">Brycen: Then, I will go with you.</string>
+    <string block_id="0" entry_id="45" table_id="213">Cheren: I think I understand better now. Being able to do something for Pokémon-- for somebody at a time like this--is strength... I'm sure of it. And my strength is something that is given to me by Pokémon. OK, Champion, let's hurry!</string>
+    <string block_id="0" entry_id="47" table_id="213">Bianca: {00}, look for the Desert Resort past Route 4. I hear that's where the Relic Castle is...</string>
+    <string block_id="0" entry_id="0" table_id="214">Team Plasma: Earlier, the Gym Leader went up the tower. If you are lucky, you might witness a legend!</string>
+    <string block_id="0" entry_id="1" table_id="215">Cedric: Maybe I should have my daughter look into when this tower was built. If you want someone to investigate the origin of Pokémon, she's the best.</string>
+    <string block_id="0" entry_id="0" table_id="216">Cheren: {00}!</string>
+    <string block_id="0" entry_id="1" table_id="216">You can walk on the fallen columns, too. I'm going after Team Plasma!</string>
+    <string block_id="0" entry_id="0" table_id="218">Brycen: {00}! We'll hold them here! You go on ahead!</string>
+    <string block_id="0" entry_id="2" table_id="218">Cheren: This is nothing! But there sure are a lot of them... Oh, what a complete bother!</string>
+    <string block_id="0" entry_id="5" table_id="218">Team Plasma: So this is the true strength of a Gym Leader!</string>
+    <string block_id="0" entry_id="7" table_id="218">Team Plasma: No one! I won't let anyone get in our way!</string>
+    <string block_id="0" entry_id="10" table_id="218">Team Plasma: Yeah, all right. If I have to lose, at least it's to the Gym Leader.</string>
+    <string block_id="0" entry_id="11" table_id="218">Team Plasma: Right now, our king is upstairs... There's nothing you can do!</string>
+    <string block_id="0" entry_id="3" table_id="220">Giallo: It's finally time. Our lord N will become the hero!</string>
+    <string block_id="0" entry_id="5" table_id="220">Giallo: Everyone who isn't Team Plasma is an enemy! Use all your powers to take them out!</string>
+    <string block_id="0" entry_id="7" table_id="220">Team Plasma: No one can interfere with Unova's new dawn!</string>
+    <string block_id="0" entry_id="8" table_id="220">Team Plasma: Sheesh... Losing to a kid... But Team Plasma is more than one person!</string>
+    <string block_id="0" entry_id="9" table_id="220">Team Plasma: Sheesh... Losing to a kid... But Team Plasma is more than one person!</string>
+    <string block_id="0" entry_id="10" table_id="220">Team Plasma: Our dream is about to come true! No one will be able to stop us!</string>
+    <string block_id="0" entry_id="11" table_id="220">Team Plasma: You may have stopped me, but my teammate will stop you here!</string>
+    <string block_id="0" entry_id="12" table_id="220">Team Plasma: So your Pokémon have gotten used to being your weapons...</string>
+    <string block_id="0" entry_id="13" table_id="220">Team Plasma: Here I come! Plasmaaaa!!</string>
+    <string block_id="0" entry_id="14" table_id="220">Team Plasma: Our king will create a new world.</string>
+    <string block_id="0" entry_id="15" table_id="220">Team Plasma: Our king will create a new world.</string>
+    <string block_id="0" entry_id="11" table_id="221">Brycen: Calm down! First, we go back! It's more important to decide what to do next than analyze what just happened.</string>
+    <string block_id="0" entry_id="3" table_id="236">Marshal: My mentor told me you were here, so I came to see. Listen. Even if you lose in battle, if you surpass what you've done before, you have bested yourself. Take the opportunity of a battle to look at your opponent, look at the Pokémon involved, and look at yourself!</string>
+    <string block_id="0" entry_id="5" table_id="236">Marshal: Maybe. But I'm borrowing them. What I want are battles with Trainers who believe in themselves like that... When I mix it up with a Trainer like that, both my Pokémon and I get even stronger. Well then, I'll be waiting for your challenge in the Pokémon League.</string>
+    <string block_id="0" entry_id="6" table_id="236">Cheren: I guess that's that. OK, {00}! Accept this Pokémon battle!</string>
+    <string block_id="0" entry_id="7" table_id="236">Cheren: I'll keep battling many Trainers and Pokémon like this, and if I can learn what kind of person I am, it will open up my path. I'm sure this path will lead me to become the person I'm meant to be. Pokémon will always be with you and me as we go down our own paths. Our important friends, Pokémon...</string>
+    <string block_id="0" entry_id="8" table_id="236">Cheren: Oh, you showed up, {00}. In order to surpass myself up to this point, and to beat a purely strong Pokémon Trainer such as yourself, I'm challenging you to a Pokémon battle!</string>
+    <string block_id="0" entry_id="9" table_id="236">Cheren: I'll keep battling many Trainers and Pokémon like this, and if I can learn what kind of person I am, it will open up my path. I'm sure this path will lead me to become the person I'm meant to be. Pokémon will always be with you and me as we go down our own paths. Our important friends, Pokémon...</string>
+    <string block_id="0" entry_id="3" table_id="243">That Team Plasma... They sure do terrible things!</string>
+    <string block_id="0" entry_id="15" table_id="243">This officer's Pokémon couldn't stand up to them! That blasted Team Plasma!</string>
+    <string block_id="0" entry_id="27" table_id="243">Professor Juniper: Thanks to you, {00}, this group that was up to no good has been captured!</string>
+    <string block_id="0" entry_id="28" table_id="243">Victini is a mythical Pokémon that is said to radiate energy from its body... When Pokémon or people come into contact with that energy, it fills up their bodies, and they exhibit more power than usual. That's why there was no end to the people who wanted to use Victini for their own evil ends... I'm sure the rich person who built this underground room for Victini was sincerely trying to help it. But I think shutting the poor thing up in this room was a mistake. Thanks to you, Victini has a new destiny that does not involve being used in Team Plasma's schemes. Making sure no one misuses Victini's powers is now your duty!</string>
+    <string block_id="0" entry_id="31" table_id="243">Professor Juniper: Thank you! I'll be right there!</string>
+    <string block_id="0" entry_id="2" table_id="245">We, Team Plasma, will liberate Victini from this room and use its powers to make our goal a reality! We won't let a brat like you get in our way!</string>
+    <string block_id="0" entry_id="2" table_id="247">We, Team Plasma, revived Genesect from a Fossil. Then we enhanced the Pokémon with the power of science!</string>
+    <string block_id="0" entry_id="17" table_id="247">My lord N apparently rejected my research... But my research is necessary for Team Plasma to reach its goal... The strongest Pokémon... The rest of the memo is torn and impossible to read.</string>
+    <string block_id="0" entry_id="1" table_id="270">... Ghetsis. We brought the one you wanted.</string>
+    <string block_id="0" entry_id="2" table_id="270">Ghetsis: Excellent. It seems that you have obtained the Dark Stone. I congratulate you on a job well done.</string>
+    <string block_id="0" entry_id="3" table_id="270">Ghetsis: Excellent. It seems that you have obtained the Light Stone. I congratulate you on a job well done.</string>
+    <string block_id="0" entry_id="7" table_id="270">The preparations are complete! When my perfect plan is set in motion, first a few gullible Pokémon Trainers who are unable to resist Team Plasma will release their Pokémon. Then that number will become a hundred, then a thousand... In no time, even the Gym Leaders and the Champion will become unable to fight us. Having a Pokémon will be considered a bad thing! Even people like the sad little Bianca, whose Pokémon was stolen in Castelia, will be unable to face public opinion and will release their Pokémon! That's the kind of world we'll make!</string>
+    <string block_id="0" entry_id="22" table_id="271">Aickman: I know my sound doesn't fit this city, this town. But I... I cannot change my life, my style.</string>
+    <string block_id="0" entry_id="23" table_id="271">Aickman: This is my best friend, my pal. It knows all my sorrow, all my tears.</string>
+    <string block_id="0" entry_id="24" table_id="271">Aickman: Y-you have great sparkles... Sparkles in your eyes. Please make our hopes, our dreams, come true for us. Go grab the glory--go take on the world!</string>
+    <string block_id="0" entry_id="1" table_id="279">Ghetsis is gone. He went off somewhere alone after we rescued him from the castle.</string>
+    <string block_id="0" entry_id="2" table_id="279">From the day Ghetsis saved our lives, we have sworn to be loyal to him. Even now, after he ordered us not to search for him.</string>
+    <string block_id="0" entry_id="3" table_id="279">Also, Ghetsis said to give you this...</string>
+    <string block_id="0" entry_id="7" table_id="279">We, the Shadow Triad, have always been and will always be the loyal servants of Ghetsis. And Ghetsis's ambitions will never cease!</string>
+    <string block_id="0" entry_id="6" table_id="287">Well... If anything should happen to our king, it would be disastrous. It would ruin Ghetsis's perfect plan! Our lord N will be disappointed, but the six of us shall defeat you here!</string>
+    <string block_id="0" entry_id="10" table_id="287">Clay: Hrrmph! Ain't just me!</string>
+    <string block_id="0" entry_id="11" table_id="287">Lenora: So sorry... Not only are we stronger than you, but there are a lot of us!</string>
+    <string block_id="0" entry_id="13" table_id="287">Elesa: Ignoring Team Plasma... That would be a terrible thing for us Gym Leaders to do.</string>
+    <string block_id="0" entry_id="14" table_id="287">Burgh: Bianca asked us to come, too.</string>
+    <string block_id="0" entry_id="15" table_id="287">Brycen: ...</string>
+    <string block_id="0" entry_id="16" table_id="287">Skyla: I'm fine! Don't worry!</string>
+    <string block_id="0" entry_id="17" table_id="287">Iris: No need to worry!</string>
+    <string block_id="0" entry_id="18" table_id="287">Drayden: Holder of the Dark Stone, please proceed!</string>
+    <string block_id="0" entry_id="19" table_id="287">Drayden: Holder of the Light Stone, please proceed!</string>
+    <string block_id="0" entry_id="20" table_id="287">Giallo: Ghetsis called us the chosen ones. He chose us and gathered us here so we can change the world! For us, defeat is impossible!</string>
+    <string block_id="0" entry_id="21" table_id="287">Bronius: You shall not interfere with Team Plasma... Or our king!</string>
+    <string block_id="0" entry_id="22" table_id="287">Ryoku: We can only do our best and leave the rest to fate. We've done everything in our power. All we can do now is believe in our lord N...and wait.</string>
+    <string block_id="0" entry_id="23" table_id="287">Gorm: A single fallen leaf signals the start of autumn. We know our history. The emergence of this castle is the harbinger of change in Unova...</string>
+    <string block_id="0" entry_id="24" table_id="287">Rood: Constant dripping wears away the stone. I've been waiting in the abyss for this day. No one shall interfere!</string>
+    <string block_id="0" entry_id="25" table_id="287">Zinzolin: It is the way of the universe to take from excess and fill emptiness. Taking Pokémon from people is restoring balance to nature!</string>
+    <string block_id="0" entry_id="26" table_id="287">Lenora: We have been and will continue to be together with Pokémon.</string>
+    <string block_id="0" entry_id="28" table_id="287">Elesa: I do not appreciate stubborn people.</string>
+    <string block_id="0" entry_id="29" table_id="287">Clay: Things aren't gonna go th' way ya fellas think they are! I'm sure o' that!</string>
+    <string block_id="0" entry_id="32" table_id="287">Iris: I won't lose! No way! No way! No way!</string>
+    <string block_id="0" entry_id="33" table_id="287">Drayden: I can empathize with some of what you say, but I can't forgive the way you reject everything else!</string>
+    <string block_id="0" entry_id="0" table_id="289">Our lord N proved that he is stronger than the Champion! Now many Trainers will admire our lord N and follow his orders! In other words, they will do whatever Team Plasma says!</string>
+    <string block_id="0" entry_id="1" table_id="289">Ha ha! We, Team Plasma, were using the Pokémon we took from others all along! Aww, poor widdle Pokémon. They had to do what we told them.</string>
+    <string block_id="0" entry_id="3" table_id="290">I am Concordia. I give peace and comfort to N. N has been separated from people since he was young. He was brought up with Pokémon... Pokémon that were betrayed, mistreated and hurt by bad people... Ghetsis deliberately brought only those poor Pokémon closer to N. N was touched by their plight, and started pursuing the truth, thinking only of Pokémon. N's heart is pure and innocent. But there is nothing more beautiful and terrifying than innocence.</string>
+    <string block_id="0" entry_id="4" table_id="290">I am Concordia. I give peace and comfort to N. N has been separated from people since he was young. He was brought up with Pokémon... Pokémon that were betrayed, mistreated and hurt by bad people... Ghetsis deliberately brought only those poor Pokémon closer to N. N was touched by their plight, and started pursuing his ideals, thinking only of Pokémon. N's heart is pure and innocent. But there is nothing more beautiful and terrifying than innocence.</string>
+    <string block_id="0" entry_id="1" table_id="291">Everything is going perfectly as Ghetsis of the Seven Sages calculated and planned. He's been thinking about how he can manipulate people's hearts as he wishes.</string>
+    <string block_id="0" entry_id="0" table_id="294">As part of his plan to take Pokémon away from their people, my lord N entrusted some Pokémon to me. I've been spending time with them... and I don't think I want to let them go. I...may not be cut out for Team Plasma.</string>
+    <string block_id="0" entry_id="0" table_id="300">Ghetsis: Welcome, holder of the Dark Stone.</string>
+    <string block_id="0" entry_id="1" table_id="300">Ghetsis: Welcome, holder of the Light Stone.</string>
+    <string block_id="0" entry_id="4" table_id="300">Now that the stage is set, we can seize people's minds and hearts. We can bring into being the world that I--no, that Team Plasma--desires more easily than you can imagine! We and only we will use Pokémon, and we shall rule the powerless populace!</string>
+    <string block_id="0" entry_id="8" table_id="300">Ghetsis: Go! Holder of the Dark Stone! In this room, you can learn whether you, too, can be a hero!</string>
+    <string block_id="0" entry_id="9" table_id="300">Ghetsis: Go! Holder of the Light Stone! In this room, you can learn whether you, too, can be a hero!</string>
+    <string block_id="0" entry_id="0" table_id="301">N: What I desire is a world for Pokémon, and Pokémon alone. I will separate Pokémon from people, so Pokémon can regain their original power.</string>
+    <string block_id="0" entry_id="2" table_id="301">N: What I desire is a world for Pokémon, and Pokémon alone. I will separate Pokémon from people, so Pokémon can regain their original power.</string>
+    <string block_id="0" entry_id="12" table_id="301">N: Reshiram! Come to me!</string>
+    <string block_id="0" entry_id="13" table_id="301">N: Zekrom! Come to me!</string>
+    <string block_id="0" entry_id="16" table_id="301">N: Your Dark Stone is... I mean, Zekrom is...</string>
+    <string block_id="0" entry_id="17" table_id="301">N: Your Light Stone is... I mean, Reshiram is...</string>
+    <string block_id="0" entry_id="20" table_id="301">N: Reshiram and Zekrom... They were once one life. One Pokémon. Complete opposites, yet the same. Reshiram and Zekrom are Pokémon that appear before the hero they recognize. Ah... I see. You really are a hero, too.</string>
+    <string block_id="0" entry_id="21" table_id="301">N: Zekrom and Reshiram... They were once one life. One Pokémon. Complete opposites, yet the same. Zekrom and Reshiram are Pokémon that appear before the hero they recognize. Ah... I see. You really are a hero, too.</string>
+    <string block_id="0" entry_id="28" table_id="301">N: Ah... I see. Zekrom, who is said to lend its power to the hero who searches for ideals, has recognized your power and now agrees to stand by your side...</string>
+    <string block_id="0" entry_id="29" table_id="301">N: Ah... I see. Reshiram, who is said to lend its power to the hero who searches for truth, has recognized your power and now agrees to stand by your side...</string>
+    <string block_id="0" entry_id="30" table_id="301">N: Hold on. Your Pokémon are hurt. There is no triumph to be gained in battling a weakened opponent.</string>
+    <string block_id="0" entry_id="32" table_id="301">N: Now, I will create the future I desire! I shall sweep you before me!</string>
+    <string block_id="0" entry_id="33" table_id="301">N: ... ... Reshiram and I were beaten. Your ideals... Your feelings... They were stronger than mine, it seems...</string>
+    <string block_id="0" entry_id="34" table_id="301">N: ... ... Zekrom and I were beaten. Your truth... Your feelings... They were stronger than mine, it seems...</string>
+    <string block_id="0" entry_id="40" table_id="301">Ghetsis: To start with, I spurred N into pursuing the truth. The reason we reawakened the legendary Pokémon now was to give MY Team Plasma more power! Power to control the fearful masses! That at least was well done.</string>
+    <string block_id="0" entry_id="41" table_id="301">Ghetsis: To start with, I spurred N into pursuing ideals. The reason we reawakened the legendary Pokémon now was to give MY Team Plasma more power! Power to control the fearful masses! That at least was well done.</string>
+    <string block_id="0" entry_id="44" table_id="301">This doesn't change my goal. My plans have not been disturbed! In order to rule this world utterly, in order to manipulate the hearts of people who know nothing, I will have N be the king of Team Plasma. But, for that to work, you-- since you know the truth-- You must be eliminated!</string>
+    <string block_id="0" entry_id="47" table_id="301">Alder: You fool! That's a ridiculous idea!</string>
+    <string block_id="0" entry_id="48" table_id="301">Ghetsis: You can say whatever you want. A Pokémon, even if it's revered as a deity, is still just a Pokémon. {00}, so what if it chose you! That doesn't mean you're a threat. Come on! Now you'll face ME in battle! I can't wait to see the look on your face when you've lost all hope!</string>
+    <string block_id="0" entry_id="49" table_id="301">N: {00}!</string>
+    <string block_id="0" entry_id="50" table_id="301">N: {00}!</string>
+    <string block_id="0" entry_id="51" table_id="301">Ghetsis: I won't allow anyone to stop me! No matter who does what!</string>
+    <string block_id="0" entry_id="52" table_id="301">Cheren: I'll never forgive you. Using power for your selfish purposes... Your selfish and evil purposes!</string>
+    <string block_id="0" entry_id="53" table_id="301">Alder: You've taken shameful advantage of N and his sincere, heartfelt beliefs.</string>
+    <string block_id="0" entry_id="60" table_id="301">Cheren: Alder, it's a waste of valuable time listening to him ramble on. He is the one without a human heart!</string>
+    <string block_id="0" entry_id="61" table_id="301">Alder: You're right. He's truly pitiful.</string>
+    <string block_id="0" entry_id="62" table_id="301">N... I'm sure you have much to think about. I know you were not pursuing the truth because of Ghetsis's manipulation, but because your heart was truly inspired. That is why you were able to meet the legendary Pokémon!</string>
+    <string block_id="0" entry_id="63" table_id="301">N... I'm sure you have much to think about. I know you were not pursuing ideals because of Ghetsis's manipulation, but because your heart was really inspired. That is why you were able to meet the legendary Pokémon!</string>
+    <string block_id="0" entry_id="64" table_id="301">N: But...I have no right to be the hero!</string>
+    <string block_id="0" entry_id="68" table_id="301">N: I want to talk to you about something.</string>
+    <string block_id="0" entry_id="74" table_id="301">N: The Champion has forgiven me, and... What I should do now is something I'll have to decide for myself.</string>
+    <string block_id="0" entry_id="89" table_id="301">N: Get ready! Go after it! Zekrom will bare its fangs at people who fail to follow their ideals.</string>
+    <string block_id="0" entry_id="90" table_id="301">N: Get ready! Go after it! Reshiram will incinerate people who fail to keep truth in their heart.</string>
+    <string block_id="0" entry_id="185" table_id="322">Collin: Opportunity, opportunity! Business opportunities galore in Black City! Piles of money, here I come!</string>
+    <string block_id="0" entry_id="186" table_id="322">Collin: I'm looking for a business doing something no one has done before. But since no one's doing it, I can't figure out what it is!</string>
+    <string block_id="0" entry_id="187" table_id="322">Collin: I've looked for business opportunities in this rural area, but nothing interesting is rolling my way...</string>
+    <string block_id="0" entry_id="193" table_id="322">Ken: I'm leaving for Black City! I'm going to become a master of Pokémon battles in a new city!</string>
+    <string block_id="0" entry_id="194" table_id="322">Ken: In White Forest, I cannot master Pokémon battling...</string>
+    <string block_id="0" entry_id="195" table_id="322">Ken: Your Black City seems like a bustling place for Pokémon battles. I'm jealous.</string>
+    <string block_id="0" entry_id="218" table_id="322">Herman: Aaah... I want to go to Black City! Just staying in one place isn't like me!</string>
+    <string block_id="0" entry_id="219" table_id="322">Herman: Black City seems like an interesting city. I'd like to go sometime!</string>
+    <string block_id="0" entry_id="425" table_id="322">Collin: Opportunities! Business opportunities galore in White Forest! Piles of money, here I come!</string>
+    <string block_id="0" entry_id="426" table_id="322">Collin: Even if I think of something, usually someone has beaten me to it! Making money isn't easy!</string>
+    <string block_id="0" entry_id="427" table_id="322">Collin: I've looked for business opportunities only found in the big city, but nothing that interesting is rolling my way...</string>
+    <string block_id="0" entry_id="433" table_id="322">Ken: I'm leaving for White Forest! I'm going to obtain a wide variety of knowledge in a new place!</string>
+    <string block_id="0" entry_id="434" table_id="322">Ken: In Black City, all I do is Pokémon battling... If I think about it, there's something missing for me as a Trainer. I want to spend time in an environment that will give me a wider point of view.</string>
+    <string block_id="0" entry_id="435" table_id="322">Ken: Your White Forest seems like a place with a lot of Pokémon. I'm jealous, because you can widen your horizons.</string>
+    <string block_id="0" entry_id="458" table_id="322">Herman: Aaah... I want to go to White Forest! I'm tired of this wandering life.</string>
+    <string block_id="0" entry_id="459" table_id="322">Herman: White Forest seems like a place that's easy to live in. I'd like to go sometime!</string>
+    <string block_id="0" entry_id="0" table_id="347">Er... Who was I again? ... ... ...Oh, that's right! I am the Move Deleter!</string>
+    <string block_id="0" entry_id="3" table_id="347">Remember me if there are moves that need to be forgotten.</string>
+    <string block_id="0" entry_id="31" table_id="347">Everybody calls me the reminder girl. I know every move that Pokémon learn while they're leveling up. And I can make Pokémon remember those moves! If you bring me a Heart Scale, I'll make a Pokémon remember a move.</string>
+    <string block_id="0" entry_id="34" table_id="347">If any of your Pokémon needs to remember a move, bring me a Heart Scale!</string>
+    <string block_id="0" entry_id="2" table_id="349">Cheren: Professor Juniper, I'm sorry to have kept you waiting.</string>
+    <string block_id="0" entry_id="3" table_id="349">Professor Juniper: Now that everyone's here, I'll explain. The Pokédex's pages update automatically whenever you meet a Pokémon! Moreover, it's set up so that you obtain even more information when you catch a Pokémon! To make this clear, I'm going to demonstrate how to catch a Pokémon!</string>
+    <string block_id="0" entry_id="6" table_id="349">Professor Juniper: Poké Balls are used for catching Pokémon and for carrying the Pokémon you catch! I'm going on ahead. I'll be waiting for you in Accumula Town!</string>
+    <string block_id="0" entry_id="7" table_id="349">Cheren: She forgot to say that Pokémon jump out at you in the tall grass.</string>
+    <string block_id="0" entry_id="9" table_id="349">Bianca: I think I'll go, too. I'm looking forward to the next town so I can go shopping for Poké Balls!</string>
+    <string block_id="0" entry_id="10" table_id="349">Bianca: Wait a minute! Hey, listen! {00}, Cheren, I thought of something fun!</string>
+    <string block_id="0" entry_id="11" table_id="349">Cheren: But we need to get going! I'd imagine the professor's waiting, too.</string>
+    <string block_id="0" entry_id="13" table_id="349">Cheren: Huh. Actually, that sounds interesting. It will fill up Pokédex pages, so I'm sure it will please the professor, too. OK, then. Until we reach Accumula Town, take care of healing your Pokémon at your own house.</string>
+    <string block_id="0" entry_id="14" table_id="349">Bianca: Me and {00} will do the best for sure!</string>
+    <string block_id="0" entry_id="17" table_id="349">Bianca: Hmm... Guess I'll be waiting here, then.</string>
+    <string block_id="0" entry_id="19" table_id="349">Bianca: Seems the number of Pokémon {00} has is... Two! We all have the same number, then!</string>
+    <string block_id="0" entry_id="21" table_id="349">Cheren: Incidentally, if you check your Pokédex, you'll see how many Pokémon you've found and how many you've caught. I'm off to Accumula Town! The professor is waiting.</string>
+    <string block_id="0" entry_id="25" table_id="349">Cheren: Well, I'm going on ahead.</string>
+    <string block_id="0" entry_id="7" table_id="351">Bianca: Ohhhhh! Hi, {00}!</string>
+    <string block_id="0" entry_id="8" table_id="351">Bianca: {00}! C'mon, {00}!</string>
+    <string block_id="0" entry_id="10" table_id="351">Bianca: Woo-hoo! You are a tough cookie, {00}. I'm gonna work hard on training my Pokémon so we won't lose anymore! OK, bye-bye!</string>
+    <string block_id="0" entry_id="7" table_id="353">Cheren: I see. So that's how you battle.</string>
+    <string block_id="0" entry_id="12" table_id="353">Cheren: That way, but...</string>
+    <string block_id="0" entry_id="14" table_id="353">Bianca: Oh, seriously! They run so fast!</string>
+    <string block_id="0" entry_id="16" table_id="353">Bianca: It'll be OK. It'll be OK. Don't cry.</string>
+    <string block_id="0" entry_id="18" table_id="353">Bianca: You have to hear this! Those people stole this girl's Pokémon!</string>
+    <string block_id="0" entry_id="19" table_id="353">Cheren: You should have spoken up sooner!</string>
+    <string block_id="0" entry_id="21" table_id="353">Bianca: Please, {00}. Team Plasma took that Pokémon. Get it back!</string>
+    <string block_id="0" entry_id="22" table_id="353">Bianca: Please, {00}. Team Plasma took that Pokémon. Get it back!</string>
+    <string block_id="0" entry_id="29" table_id="353">Bianca: {00}, thank you so much! The two of you got her Pokémon back! I'm lucky to have friends like you two!</string>
+    <string block_id="0" entry_id="32" table_id="353">Bianca: Ooh! Those are Heal Balls! They completely heal the captured Pokémon on the spot! How sweet of you! I'm going to see this girl on her way, so see you later, {00}. Bye-bye!</string>
+    <string block_id="0" entry_id="33" table_id="353">Cheren: {00}, stop!</string>
+    <string block_id="0" entry_id="0" table_id="356">Cheren: {00}! This bothersome bunch doesn't really listen to reason.</string>
+    <string block_id="0" entry_id="3" table_id="356">Cheren: Not bad, {00}. OK, go return the Pokémon to that girl.</string>
+    <string block_id="0" entry_id="5" table_id="356">Team Plasma: How troublesome. Not only do you fail to understand, but you actually got in our way, to boot.</string>
+    <string block_id="0" entry_id="6" table_id="356">Team Plasma: There's two of you and two of us. We'll show you our combined power and teach you that we are right!</string>
+    <string block_id="0" entry_id="9" table_id="356">Team Plasma: In order to liberate Pokémon from foolish people, we will take their Pokémon!</string>
+    <string block_id="0" entry_id="11" table_id="356">Team Plasma: Pokémon Trainers like you are making Pokémon suffer...</string>
+    <string block_id="0" entry_id="13" table_id="356">Team Plasma: We'll give you back the Pokémon... But be aware of how this Pokémon suffers from being used by people.</string>
+    <string block_id="0" entry_id="14" table_id="356">Team Plasma: Someday, open your eyes to your own complicity.</string>
+    <string block_id="0" entry_id="15" table_id="356">Cheren: Trainers bring out their Pokémon's strength. Pokémon believe in their Trainers and respond to that. I don't understand what about that makes Pokémon suffer!</string>
+    <string block_id="0" entry_id="5" table_id="358">Cheren: It's now clear to me. The reason you are so tough is the trust between you and your Pokémon. But...that shouldn't be a problem. I can get more out of {00} and my other Pokémon, too.</string>
+    <string block_id="0" entry_id="8" table_id="358">Cheren: Nimbasa City's gate is straight down Route 4.</string>
+    <string block_id="0" entry_id="0" table_id="361">Cheren: {00}, stop! You've got a Bolt Badge... I've got a Bolt Badge... Let's test who's stronger--you or me! This time, I'm going to win!</string>
+    <string block_id="0" entry_id="2" table_id="361">Elesa: Oh, you two are friends... That's nice, how you're helping each other get better by competing.</string>
+    <string block_id="0" entry_id="7" table_id="361">Elesa: This is Alder, the Unova region's Champion.</string>
+    <string block_id="0" entry_id="10" table_id="361">Cheren: Um. I'm Cheren, from Nuvema Town. My goal as a Trainer is to become the Champion.</string>
+    <string block_id="0" entry_id="16" table_id="361">Cheren: ...Understood. But, before that...</string>
+    <string block_id="0" entry_id="18" table_id="361">Cheren: OK, let's battle.</string>
+    <string block_id="0" entry_id="19" table_id="361">Alder: Nicely done! You didn't win, but that was a good battle. Your Pokémon looked like they were having fun.</string>
+    <string block_id="0" entry_id="21" table_id="361">Alder: It's tremendous that people and Pokémon, each so different, can acknowledge each other and be together!</string>
+    <string block_id="0" entry_id="24" table_id="361">Elesa: Let's roll. The Driftveil Drawbridge is just ahead.</string>
+    <string block_id="0" entry_id="25" table_id="361">Cheren: The Champion is the strongest of the strong! That's all there is to it.</string>
+    <string block_id="0" entry_id="26" table_id="361">Cheren: This way.</string>
+    <string block_id="0" entry_id="27" table_id="361">Elesa: Now to contact him...</string>
+    <string block_id="0" entry_id="30" table_id="361">Elesa: I have a TV gig, so I've got to go. The Gym Leader of the next town may take some getting used to... Do your best, both of you.</string>
+    <string block_id="0" entry_id="31" table_id="361">Cheren: What I am is a Trainer. I prove I'm right by getting stronger and winning in battle-- even against the Champion.</string>
+    <string block_id="0" entry_id="41" table_id="361">Cheren: Strength and strength alone is what matters in this world. So I believed, until I met Alder here.</string>
+    <string block_id="0" entry_id="0" table_id="374">Skyla: Oh, you came. Thank you! I was right. What I saw was a hurt Pokémon. Don't worry, though! It's fine now! I gave it a Max Revive, then it felt better and flew away!</string>
+    <string block_id="0" entry_id="12" table_id="374">Alder: ...</string>
+    <string block_id="0" entry_id="0" table_id="377">Bianca: {00}!</string>
+    <string block_id="0" entry_id="2" table_id="377">Bianca: Yep! {00}, you're amazing! I'm really, really, really impressed, and that makes me want to give this to you!</string>
+    <string block_id="0" entry_id="3" table_id="377">Bianca: In Castelia City, my precious Pokémon was stolen by Team Plasma. So I really, really understand! If Team Plasma forces everyone to liberate their Pokémon, there will be nothing but sad people! {00}! Stop Team Plasma! Don't allow Pokémon to be stolen from Trainers who love them! I think that's the truth--or ideal--that you've been pursuing, {00}...</string>
+    <string block_id="0" entry_id="4" table_id="377">Bianca: Oh dear, here I've come all this way, and I'm afraid I'm bothering you when you're going through so much. All I wanted was to help you relax, {00}. Knowing you, you'll be fine! Definitely! You'll totally be fine! I guarantee it! Anyway, you know what I mean... Yeah... So, bye-bye!</string>
+    <string block_id="0" entry_id="6" table_id="377">Team Plasma: Apparently some of us are working in the Relic Castle in the Desert Resort.</string>
+    <string block_id="0" entry_id="8" table_id="377">Team Plasma: Apparently some of us are working in the Relic Castle in the Desert Resort!</string>
+    <string block_id="0" entry_id="0" table_id="387">Cheren: Stop! {00}!</string>
+    <string block_id="0" entry_id="2" table_id="387">Cheren: Since it's Alder... Since it's the Champion, I think it will be all right. Worst-case scenario... you'll be battling Team Plasma's boss, N. I need to know if you can handle it!</string>
+    <string block_id="0" entry_id="3" table_id="387">Cheren: Now is not the time for modesty. Worst-case scenario, you'll be battling Team Plasma's boss, N! I need proof you can handle it!</string>
+    <string block_id="0" entry_id="4" table_id="387">Cheren: Yep, you are something else. And I mean that sincerely. Right. Now, I have to make your Pokémon healthy.</string>
+    <string block_id="0" entry_id="6" table_id="387">Cheren: Right now, there's no way I can compete with you, {00}. If there is anything I can do to help in the battle with N, just say so...</string>
+    <string block_id="0" entry_id="7" table_id="387">Bianca: {00}... There's not much I can do to help you, but I want you to have these!</string>
+    <string block_id="0" entry_id="8" table_id="387">Bianca: Still, it's kind of funny. Everyone's so different.</string>
+    <string block_id="0" entry_id="11" table_id="387">Cheren: ...So that's what you mean. ...You are right that we're all different and we should do the things that we can do.</string>
+    <string block_id="0" entry_id="14" table_id="387">Bianca: He's gone.</string>
+    <string block_id="0" entry_id="0" table_id="405">My husband can teach some Pokémon the ultimate moves! I'll tell you their names. The blazing Fire-type Pokémon: Charizard, Typhlosion, Blaziken, Infernape, and Emboar! The restless Water-type Pokémon: Blastoise, Feraligatr, Swampert, Empoleon, and Samurott! The quiet Grass-type Pokémon: Venusaur, Meganium, Sceptile, Torterra, and Serperior!</string>
+    <string block_id="0" entry_id="0" table_id="406">Giallo: Greetings to you, strong Pokémon Trainer who came to Dragonspiral Tower.</string>
+    <string block_id="0" entry_id="6" table_id="406">Giallo: The legend of Unova is about Pokémon and people working together to build a new world! The message is that simple and that strong. If changing the world makes you a hero, anyone can become a hero. As each of us changes what is in our power to change, so the world itself changes.</string>
+    <string block_id="0" entry_id="7" table_id="406">Looker: Regarding Team Plasma... I am an officer of the International Police, and you must supply the information I request!</string>
+    <string block_id="0" entry_id="8" table_id="406">Giallo: Indeed, I shall. Team Plasma changed me, but it could not change the world. I'm looking forward to seeing how you lot will do.</string>
+    <string block_id="0" entry_id="0" table_id="419">Rood: It smells of the sea here. This place has the same ocean smell as where I was born...</string>
+    <string block_id="0" entry_id="1" table_id="419">Ghetsis wandered the lands of this world all over, collecting knowledge of all kinds while searching for like-minded people. From the moment we met, he understood what I desired.</string>
+    <string block_id="0" entry_id="4" table_id="419">Rood: Someday, if my lord N develops the ability to understand the feelings of people as well as Pokémon, I would like us to gather again. More than anything, I want to see N confront Ghetsis.</string>
+    <string block_id="0" entry_id="5" table_id="419">Looker: Ah... And now, about Team Plasma... I am an officer of the International Police, and there are so many things you must tell me at once!</string>
+    <string block_id="0" entry_id="6" table_id="419">Rood: If that is what you desire...</string>
+    <string block_id="0" entry_id="7" table_id="419">Looker: Many thanks! Now, Ghetsis notwithstanding, there yet remains but {00} of the Seven Sages still at large. What it is they are thinking, what it may be they are hoping, this is the information I have need of. Quick and soon, say I!</string>
+    <string block_id="0" entry_id="8" table_id="419">Looker: Thank you a lot! Eh, {00}... On a topic I must speak to you. Having received such a report, of someone far from here, who has seen a person like N and...a dragon Pokémon. I am on my way to verify the veracity of this information. We will meet again one day!</string>
+    <string block_id="0" entry_id="8" table_id="425">Iris: Draco Meteor's power is really amazing! But after you use it, your Sp. Atk stat goes down.</string>
+    <string block_id="0" entry_id="25" table_id="425">Drayden: Draco Meteor's power is exceptional, but using it lowers the user's Sp. Atk stat.</string>
+    <string block_id="0" entry_id="0" table_id="426">I'm the Day-Care Man. We take care of the precious Pokémon of other Trainers. If you'd like us to raise your Pokémon, have a word with my wife.</string>
+    <string block_id="0" entry_id="1" table_id="426">Glad you came! Your {00}'s doing just fine.</string>
+    <string block_id="0" entry_id="7" table_id="426">{00} received the Egg from the Day-Care Man.</string>
+    <string block_id="0" entry_id="11" table_id="426">Well then, I'll hang on to it. Thanks!</string>
+    <string block_id="0" entry_id="0" table_id="428">Cheren: {00}! I understand the feeling. I want to go somewhere with my Pokémon too, but first we have to go thank Professor Juniper. Come on. The lab is this way!</string>
+    <string block_id="0" entry_id="3" table_id="428">Cheren: OK! Let's go meet the professor.</string>
+    <string block_id="0" entry_id="4" table_id="428">Bianca: Heeey! {00}, wait up!</string>
+    <string block_id="0" entry_id="5" table_id="428">Bianca: Come on! {00}, wait up!</string>
+    <string block_id="0" entry_id="10" table_id="428">Cheren: I'll take good care of it.</string>
+    <string block_id="0" entry_id="12" table_id="428">Bianca: Th-thank you so much!</string>
+    <string block_id="0" entry_id="18" table_id="428">Bianca: {00}... It's this way!</string>
+    <string block_id="0" entry_id="19" table_id="428">Cheren: Bianca says if we're starting a journey together, she wants us all to take our first step at the same time.</string>
+    <string block_id="0" entry_id="20" table_id="428">Bianca: Hey, {00}! Let's all take our first step on Route 1 together!</string>
+    <string block_id="0" entry_id="21" table_id="428">Cheren: OK, here we go!</string>
+    <string block_id="0" entry_id="30" table_id="428">Cheren: It sure is! C'mon, the professor's waiting.</string>
+    <string block_id="0" entry_id="37" table_id="428">Bianca: ...I'm sorry. By the time I went to get the Striaton City Gym Leaders, everything was over...</string>
+    <string block_id="0" entry_id="38" table_id="428">Cheren: If that's the case... I let Ghetsis escape when the Shadow Triad created an opening.</string>
+    <string block_id="0" entry_id="40" table_id="428">Cheren: I'll tell you later about what happened in the castle. It's more important to ask what you plan to do now, Bianca.</string>
+    <string block_id="0" entry_id="43" table_id="428">Cheren: That's the city on the other side of Route 16 when you leave from Nimbasa City. Hmm. If you go that way, you might be able to meet all sorts of Pokémon you've never seen before.</string>
+    <string block_id="0" entry_id="44" table_id="428">Cedric: Oh! Well, this is nice timing! I see you're all here!</string>
+    <string block_id="0" entry_id="50" table_id="428">Cedric: You can now switch your Pokédexes to the National Mode Pokédex. Completing the National Pokédex will surely be a big challenge. So, take your time, enjoy yourselves, and meet lots of Pokémon.</string>
+    <string block_id="0" entry_id="52" table_id="428">Cheren: Huh. Bianca's as impetuous as ever, no matter what is going on.</string>
+    <string block_id="0" entry_id="0" table_id="429">Cheren: I'm very sorry about all the trouble, ma'am.</string>
+    <string block_id="0" entry_id="1" table_id="429">Bianca: Well, um... We can clean up...</string>
+    <string block_id="0" entry_id="3" table_id="429">Cheren: Yes, thank you! Please excuse us. Come on. Let's go thank Professor Juniper.</string>
+    <string block_id="0" entry_id="4" table_id="429">Cheren: I'll be waiting in front of the Pokémon Research Lab.</string>
+    <string block_id="0" entry_id="5" table_id="429">Bianca: Oh! Wait! I've gotta go home first.</string>
+    <string block_id="0" entry_id="28" table_id="429">Looker: Behind the scenes in this region of Unova, an organization called Team Plasma conspires... This I have heard, and therefore, to this region I must come, but...</string>
+    <string block_id="0" entry_id="29" table_id="429">Thanks to the Gym Leaders and to you, yes, Team Plasma's castle has fallen. And the members, they have gone upon their separate ways! This is what I hear, most certainly!</string>
+    <string block_id="0" entry_id="33" table_id="429">Looker: Excellent! I thank you! Now I feel as if I have perhaps a million people on my side. Permit me to give this into your hands!</string>
+    <string block_id="0" entry_id="35" table_id="429">Looker: Yes, correct! It is certainly a Super Rod!</string>
+    <string block_id="0" entry_id="37" table_id="429">Looker: I see. It is truly {00}'s mama to ask so! What a magnificent question! I admire it. It is my pleasure to answer. Absolutely nothing!</string>
+    <string block_id="0" entry_id="41" table_id="429">Looker: Yes, I shall provide the explanation of this, the Super Rod! First! Face the water and employ the rod! Second! Concentrate your focal point! When it occurs that these Pokémon bite, “!" will indicate. Immediately, reel in! For the rest, {00}, I depend upon you!</string>
+    <string block_id="0" entry_id="3" table_id="430">Cheren: Bianca... I've known for ten years that you have no sense of time, but...seriously... Today's the day we can get a Pokémon from Professor Juniper!</string>
+    <string block_id="0" entry_id="4" table_id="430">Bianca: I know. Sorry, {00}. Sorry, Cheren.</string>
+    <string block_id="0" entry_id="6" table_id="430">Cheren: Naturally.</string>
+    <string block_id="0" entry_id="25" table_id="430">Bianca: OK, I'll take this Pokémon! Cheren, that one's yours!</string>
+    <string block_id="0" entry_id="27" table_id="430">Bianca: Everyone has chosen a Pokémon! ...So that's that! Hey, I know! Let's have a Pokémon battle!</string>
+    <string block_id="0" entry_id="28" table_id="430">Cheren: Honestly, Bianca... Even though they're still weak Pokémon, you shouldn't have Pokémon battles inside a house.</string>
+    <string block_id="0" entry_id="29" table_id="430">Bianca: Don't be a worrywart! These little ones are weak, like you said. We have to let them battle so they'll get stronger. It's settled, {00}! Get ready for a Pokémon battle!</string>
+    <string block_id="0" entry_id="37" table_id="430">Bianca: Wow... {00}, you're gonna be an awesome Trainer someday, I can tell! No doubt!</string>
+    <string block_id="0" entry_id="42" table_id="430">Cheren: You...are completely hopeless. Here! I'll restore your Pokémon for you.</string>
+    <string block_id="0" entry_id="48" table_id="430">Cheren: I believe you're right! It'll be no problem for me to keep the room from getting any messier. Besides, it's not fair if you two are the only ones who get to have fun battling!</string>
+    <string block_id="0" entry_id="55" table_id="430">Cheren: I made a strange blunder in my first battle, but this feeling I have... ...I'm finally a Trainer. But first, we'd better go apologize to your mother about this messed-up room.</string>
+    <string block_id="0" entry_id="56" table_id="430">Cheren: This feeling... Finally, I'm a Trainer. On top of that, we'd better go apologize to your mother about this room.</string>
+    <string block_id="0" entry_id="57" table_id="430">Bianca: Oh! I'd better come, too!</string>
+    <string block_id="0" entry_id="1" table_id="431">Bianca: But, I'm... I'm a good Trainer who got a Pokémon and everything! I can totally go on an adventure!</string>
+    <string block_id="0" entry_id="8" table_id="431">Bianca: I was just looking over my Pokédex again and thinking... I sure have met a lot of different Pokémon.</string>
+    <string block_id="0" entry_id="4" table_id="435">Professor Juniper: Come, come, Cheren! This is not a time to take things lightly. Today is a day to remember always, so it's best to behave with some formality. That being so, once again, my name is Professor Juniper, and I am researching when and how the creatures called Pokémon came into existence.</string>
+    <string block_id="0" entry_id="7" table_id="435">Professor Juniper: {00} is its name. That is such a great name!</string>
+    <string block_id="0" entry_id="9" table_id="435">Professor Juniper: As for why I gave all of you Pokémon...</string>
+    <string block_id="0" entry_id="15" table_id="435">Professor Juniper: Here is what I need from you! What I want to hear are the courageous words of people who will blaze new paths around the world! I want you three to travel to many distant places and meet all of the Pokémon in the Unova region!</string>
+    <string block_id="0" entry_id="16" table_id="435">Bianca: OK! I mean... Yes, professor!</string>
+    <string block_id="0" entry_id="17" table_id="435">Cheren: Thank you very much. Because of you, I can become a Pokémon Trainer, exactly as I've always wished.</string>
+    <string block_id="0" entry_id="18" table_id="435">Professor Juniper: All of you, thanks! You have given me the best possible answer!</string>
+    <string block_id="0" entry_id="22" table_id="435">Cheren: Of course. We can travel however we want while we complete the Pokédex.</string>
+    <string block_id="0" entry_id="24" table_id="435">Cheren: Finally, I can become a Pokémon Trainer. I'll have real battles with other Trainers and get stronger. Wait and see!</string>
+    <string block_id="0" entry_id="30" table_id="435">Cedric: Hey, {00}!</string>
+    <string block_id="0" entry_id="32" table_id="435">Bianca: Professor Juniper is letting me help out. When I was looking at my Pokédex, I realized something... I met so many Pokémon during my journey. I just want to learn more and more and more about the little darlings!</string>
+    <string block_id="0" entry_id="34" table_id="435">Bianca: I knew you'd know, {00}! I'm sure you also know that lots of a certain Pokémon appear in the grass all over, and that if you look at the electric signs in the Route gates, you can see where the mass outbreaks are happening in the Unova region!</string>
+    <string block_id="0" entry_id="35" table_id="435">Bianca: Tee-hee! OK, then, I'll tell you about it. First of all, lots of a certain Pokémon appear in the grass all over. If you look at the electric signs in the Route gates, you can see where the mass outbreaks are happening in the Unova region! Isn't that amazing!</string>
+    <string block_id="0" entry_id="43" table_id="435">Bianca: Great! {00}! We're battling indoors, so don't get too worked up!</string>
+    <string block_id="0" entry_id="44" table_id="435">Bianca: Whaaaaat! Wait... No, I'm pretty disappointed...</string>
+    <string block_id="0" entry_id="46" table_id="435">Bianca: Phew! I'm totally sure, {00}. You're really a strong Trainer. I love your style of Pokémon battling, {00}. Somehow your Pokémon look like they're having so much fun!</string>
+    <string block_id="0" entry_id="0" table_id="436">Professor Juniper: Ah, {00}! There you are! Traveling with your Pokémon is truly one of the joys of being a Trainer! Please follow me. I'd like to show you the most important place for a Trainer to know!</string>
+    <string block_id="0" entry_id="8" table_id="436">Cheren: {00}, come here a sec.</string>
+    <string block_id="0" entry_id="9" table_id="436">My name is Ghetsis. I am here representing Team Plasma. Today, ladies and gentlemen, I would like to talk to you about Pokémon liberation.</string>
+    <string block_id="0" entry_id="20" table_id="436">Ghetsis: That's right! We must liberate the Pokémon! Then, and only then, will humans and Pokémon truly be equals. Everyone, I end my words here today by imploring you to consider the relationship between people and Pokémon... and the correct way to proceed. We sincerely appreciate your attention.</string>
+    <string block_id="0" entry_id="26" table_id="436">Cheren: My name is Cheren, and this is {00}. We were asked to complete the Pokédex, and we just left on our journey. My main goal is to become the Champion, though.</string>
+    <string block_id="0" entry_id="29" table_id="436">N: As long as Pokémon are confined in Poké Balls... Pokémon will never become perfect beings. I have to change the world for Pokémon, because they're my friends.</string>
+    <string block_id="0" entry_id="30" table_id="436">Cheren: Huh... Strange guy. But I'm not going to worry about it. Trainers and Pokémon help each other out! Listen, I'm going on ahead. I want to battle the Gym Leader in the next town--Striaton City. Aim to battle Gym Leader after Gym Leader. The best way for a Trainer to become stronger is to challenge the Gym Leaders in each area.</string>
+    <string block_id="0" entry_id="1" table_id="437">Bianca: Ooh, wait for me!</string>
+    <string block_id="0" entry_id="4" table_id="437">Professor Juniper: You should be talking to the lady at the counter, not to me...</string>
+    <string block_id="0" entry_id="5" table_id="437">Bianca: All you need to do is give her your Pokémon, {00}.</string>
+    <string block_id="0" entry_id="6" table_id="437">Professor Juniper: OK. Now that your Pokémon have rested, I'll show you how to use the PC at a Pokémon Center.</string>
+    <string block_id="0" entry_id="9" table_id="437">Professor Juniper: Very good, Bianca. That's a great observation! Good question, and I'd like to say more, but for now, just ignore that and go ahead and use the PC. “Someone" is the person who made the Pokémon Storage System. ...Someone I'm sure you'll meet someday! OK, let's move on!</string>
+    <string block_id="0" entry_id="10" table_id="437">Professor Juniper: Now, this is the Poké Mart. This is the place to buy useful items and sell the ones you don't need anymore! That gentleman over there will help you with a smile!</string>
+    <string block_id="0" entry_id="11" table_id="437">Professor Juniper: So, let's wrap this up. I've given you the basics of being a Trainer! I'm going to head back to Nuvema Town. One final thing... When you get to Striaton City, go and meet an inventor named Fennel. She's a friend of mine from long ago, and I'm sure she'll help you on your way! Best of luck! I hope that your journeys prove to be the adventure of a lifetime!</string>
+    <string block_id="0" entry_id="19" table_id="456">Caitlin: Having everything go your way is the road to disillusionment. Knowing the difference between what's impossible and what's possible... I used to know someone who talked about that a lot.</string>
+    <string block_id="0" entry_id="20" table_id="456">Caitlin: No matter how hard I try, I cannot defeat Cynthia. Before, I would have exploded with rage. Now, I have the tranquility to reflect on my performance to see how I can improve.</string>
+    <string block_id="0" entry_id="22" table_id="456">Caitlin: This is my villa. I have villas all over the world, and I allow Cynthia to use them. You are welcome to come and play whenever you wish.</string>
+    <string block_id="0" entry_id="23" table_id="456">Caitlin: Having no psychic powers at all is better than having psychic powers you can't control.</string>
+    <string block_id="0" entry_id="24" table_id="456">Shauntal: When I'm writing novels, if I don't have enough input, my output suffers. It's the same thing for Trainers. To grow stronger, Trainers need to have countless battles and learn many things. Then, they must put what they've learned to the test in real battles.</string>
+    <string block_id="0" entry_id="25" table_id="456">Shauntal: Rainbow Wing... Silver Wing... They stir the imagination!</string>
+    <string block_id="0" entry_id="26" table_id="456">Shauntal: Distortion World... and the single Pokémon found there... What an amazing scene!</string>
+    <string block_id="0" entry_id="35" table_id="456">Iris: Soon, Drayden and I are going to ride the cruise ship! Castelia City is wall-to-wall people, but if I'm with him, I'll be OK!</string>
+    <string block_id="0" entry_id="36" table_id="456">Iris: Sometimes I think about the village where I was born, but I'm totally OK! Because I met lots of Pokémon-- and all of you!</string>
+    <string block_id="0" entry_id="38" table_id="456">Iris: The ocean is so pretty. I love it! So I stayed underwater a long time. I made everyone worry!</string>
+    <string block_id="0" entry_id="39" table_id="456">Skyla: I get along well with Elesa, but Pokémon battles are a different story! If you're not super prepared, your battles with Electric types will leave you in shock!</string>
+    <string block_id="0" entry_id="40" table_id="456">Skyla: Seeing the ground again after safely passing through a rain cloud in a violent rainstorm... Someday, I'd like to share that moment with you.</string>
+    <string block_id="0" entry_id="41" table_id="456">Skyla: I was just thinking about that. When it comes to swimsuits... You're either about self-composure or you're about self-exposure!</string>
+    <string block_id="0" entry_id="42" table_id="456">Skyla: Even distant Sinnoh is just a hop, skip, and a jump if I use my cargo plane. But... I also love to travel the sky with a Pokémon when it's using Fly!</string>
+    <string block_id="0" entry_id="43" table_id="456">Skyla: Mmm... Swimming in the ocean sure feels great!</string>
+    <string block_id="0" entry_id="44" table_id="456">Elesa: I must say it's difficult for people to draw out a Pokémon's charm if they don't have any themselves.</string>
+    <string block_id="0" entry_id="46" table_id="456">Elesa: Getting wrapped up in worries is bad for your body and spirit. That's when you must short out your logic circuits and reboot your heart.</string>
+    <string block_id="0" entry_id="47" table_id="456">Elesa: Without a word... Without even a whisper... My Pokémon connect me to other Trainers, transmitting the current of my feelings.</string>
+    <string block_id="0" entry_id="50" table_id="456">Lenora: TMs can be used as many times as you wish, to be sure. If you teach Retaliate to many different Pokémon, eventually you should find the perfect Pokémon for it!</string>
+    <string block_id="0" entry_id="51" table_id="456">Lenora: When I was a little girl, my dad, who was a miner, would always bring back bones for me. My young heart was captured by bones! Before I knew it, I was a researcher.</string>
+    <string block_id="0" entry_id="52" table_id="456">Lenora: Recently, a girl named Bianca came to ask me about Pokémon. A Trainer's curiosity is insatiable at any stage.</string>
+    <string block_id="0" entry_id="53" table_id="456">Lenora: Cynthia is a famous archeologist. In the course of our research, we have shared many academic conversations.</string>
+    <string block_id="0" entry_id="135" table_id="462">Host: Today, on “Eyes on Unova," we will introduce you to: An older man from Opelucid City who loves musicals! Hello! I've heard that you hand out Musical Props every day! Man: Indubitably! ♪ C'est vrai! ♪ Host: Oh dear. There's really no need to sing about it, sir... Man: ♪ Beeee-caaaause ♪ bee-cause ♪... Host: OK, OK, thank you very much! That was our report from Opelucid City!</string>
+    <string block_id="0" entry_id="101" table_id="466">Collin: My success story begins here! In Black City, I had a rival named {00}, but I don't have one here! I'm going to make a fortune!</string>
+    <string block_id="0" entry_id="102" table_id="466">Collin: I like how everyone here looks so happy! I want to make them even happier with my business!</string>
+    <string block_id="0" entry_id="105" table_id="466">Ken: I feel that I've grown as a Trainer who can look at Pokémon with a broad mindset. I wonder how {00}, who I met in Black City, is doing these days.</string>
+    <string block_id="0" entry_id="106" table_id="466">Ken: Studying many different Pokémon and gaining a lot of far-reaching knowledge widens your world.</string>
+    <string block_id="0" entry_id="117" table_id="466">Herman: I've settled in here now, but before, when I lived in Black City... Pokémon battles with {00} sure were fun!</string>
+    <string block_id="0" entry_id="118" table_id="466">Herman: Living here, surrounded by nature, is very calming.</string>
 </ds_strings_archive>

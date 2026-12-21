@@ -9,8 +9,8 @@
     <string id="271003606">{09}</string> <!--Use Surf?-->
     <string id="271125480">{09}</string> <!--Use Dive? (Above)-->
     <string id="271125614">{09}</string> <!--Use Dive? (Bellow)-->
-    <string id="271124270">{09}</string> <!--Use Cut??-->
-    <string id="271125134">{09}</string> <!--HM Waterfall is active TODO double check if Ocarina is causing it-->
+    <string id="271124270">{09}</string> <!--Use Cut prompt-->
+    <string id="271125134">{09}</string> <!--Waterfall wall-of-water message (cannot use HM Waterfall)-->
     <string id="271125187">{09}</string> <!--Use Waterfall?-->
 
     <!--Pokemon using an HM-->
@@ -254,9 +254,7 @@
             <string id="271131380">{09}</string>
             <string id="271132091">Oh? But you have just one POKéMON.\nCome back another time.</string>
             <string id="271131504">{09}</string>
-            <string id="271131567">We can raise two of your POKéMON.\nWould you like us to raise one more?</string>
             <string id="271131784">{09}</string>
-            <string id="271132150">Will you take your POKéMON back?</string>
             <string id="271132021">{09}</string>
             <string id="271132051">{09}</string>
             <string id="271131727">Will you take back the other one, too?</string>
@@ -319,14 +317,11 @@
             <string id="271035815">Hello!\nThis is the reception counter for\nPOKéMON CONTESTS.\nOh? It appears that you don't have a POKéBLOCK CASE yet.\nIn that case, we need to provide you with this!</string>
             <string id="271036072">{09}</string>
         <!--Right Clerk-->
-            <string id="16780410">Did you know you can enter a contest with up to three\nother friends? Just link up with them before you sign up!</string>
 
     <!--Mt Chimney-->
         <!--Meteorite Machine-->
             <string id="270728978">A METEORITE is fitted on a mysterious machine...\nDo you want to remove the METEORITE?</string>
-            <string id="270729062">{01} removed the METEORITE from\nthe mysterious machine.</string>
             <string id="270729116">{01} left the METEORITE where it was.</string>
-            <string id="270729152">This mysterious machine...\nIt makes no response whatsoever.</string>
 
     <!--Norman's Gym Doors-->
         <string id="270561822">{09}</string>

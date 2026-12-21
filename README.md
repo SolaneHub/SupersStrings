@@ -12,3 +12,13 @@
 
 > [!TIP]
 > There is *virtually* no difference in the performance between the two versions of the strings, ultimately choose whichever suits your preferences.
+
+---
+
+## Fork Updates (`v1.4.0`)
+Aligned improvements applied to both `SupersSpeedStrings` and `SupersStoryStrings` against a live English PokeMMO dump:
+- **Strict XML 1.0 & Structural Cleanup**: Moved misplaced global IDs (`16780410` from Hoenn, `16777274` from Johto) to `sws_strings_en.xml`, removed all duplicates (including the `245471` Dowsing MCHN conflict), and stripped all no-op overrides identical to the vanilla dump.
+- **2026 Lunar New Year Fixes**: Restored dynamic `{STRING_...}` tokens across all 20 Mysterious Ball entries and removed `&#x06D4;` Arabic full stops from Raid Tablet descriptions.
+- **Zero-Width Bag & Cosmetics Sorting**: Replaced control characters and Yi syllables (`&#x0;`–`&#x20;`, `&#x0Axx;`, `&#xA000;`–`&#xA6FF;`) with fixed-width 10-bit `U+200B`/`U+200C` sorting prefixes (fixes missing-glyph X boxes on macOS while keeping exact sort order), and added zero-width slot + A–Z sorting for all 798 cosmetics (`20000–29999`).
+- **Labels & Typos**: Refined 33 misleading `(ATK)` held-item tags, restored `{00}`/`{01}` on the PP restore prompt (`8600`), added secondary `Itemfinder` (`240761`), fixed Johto Safari typos (`Here's`, `Nuzleaf`, `Linoone`, `Farfetch'd`), and cleaned up stale `TODO` comments.
+- **Johto & Unova Coverage**: Added safe Pokémon Center/PC/Mart/Strength skips in `SupersSpeedStrings` (Johto +29, Unova +9) plus Unova Day-Care, Move Deleter/Relearner, Gym Leaders, Elite 4/Champion, and mainline story NPCs (`{09}` skips in *Speed*, 1-box compacted text in *Story*).

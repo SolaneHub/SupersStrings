@@ -215,7 +215,6 @@
     <string block_id="0" entry_id="7" table_id="346">{09}</string>
 
     <!--After Heal-->
-    <string block_id="0" entry_id="8" table_id="346">{09}</string>
 
     <!--Shop Npcs-->
     <string block_id="0" entry_id="0" table_id="424">{09}</string> <!--Shop Npc greeting-->
@@ -245,4 +244,680 @@
     <string block_id="0" entry_id="46" table_id="159">I Masterballed an Alpha</string>
     <string block_id="0" entry_id="47" table_id="159">Can someone give me a Pokemon?</string>
 
+
+    <!--Added safe speedup overrides (Center, PC, Mart)-->
+    <string block_id="0" entry_id="46" table_id="9">{09}</string><!--Pokemon Center closing-->
+    <string block_id="0" entry_id="111" table_id="9">{09}</string><!--Pokemon Center closing-->
+    <string block_id="0" entry_id="112" table_id="9">{09}</string><!--Pokemon Center closing-->
+    <string block_id="0" entry_id="9" table_id="346">{09}</string><!--Pokemon Center welcome-->
+    <string block_id="0" entry_id="4" table_id="42">{09}</string><!--Please come again-->
+    <string block_id="0" entry_id="2" table_id="153">{09}</string><!--Please come again-->
+    <string block_id="0" entry_id="53" table_id="286">{09}</string><!--Thank you for waiting-->
+    <string block_id="0" entry_id="0" table_id="314">{09}</string><!--Booted up the PC-->
+    <string block_id="0" entry_id="1" table_id="314">{09}</string><!--Which PC should be accessed-->
+
+    <!--Unova Day-Care safe speedups-->
+    <string block_id="0" entry_id="0" table_id="426">{09}</string><!--Day-Care Man intro-->
+    <string block_id="0" entry_id="1" table_id="426">{09}</string><!--1 Pokemon doing fine-->
+    <string block_id="0" entry_id="7" table_id="426">{09}</string><!--Received Egg from Day-Care Man-->
+    <string block_id="0" entry_id="8" table_id="426">{09}</string><!--Take good care of it-->
+    <string block_id="0" entry_id="11" table_id="426">{09}</string><!--Day-Care Man hang on to Egg-->
+
+    <!--Unova Move Deleter / Relearner safe speedups-->
+    <string block_id="0" entry_id="0" table_id="347">{09}</string><!--Move Deleter intro-->
+    <string block_id="0" entry_id="3" table_id="347">{09}</string><!--Move Deleter outro-->
+    <string block_id="0" entry_id="31" table_id="347">{09}</string><!--Move Relearner intro-->
+    <string block_id="0" entry_id="34" table_id="347">{09}</string><!--Move Relearner outro-->
+
+    <!--Unova Elite 4 & Champion safe speedups-->
+    <string block_id="0" entry_id="47" table_id="21">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="50" table_id="21">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="52" table_id="21">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="53" table_id="21">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="61" table_id="21">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="0" table_id="125">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="17" table_id="125">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="18" table_id="125">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="22" table_id="125">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="27" table_id="125">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="30" table_id="125">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="4" table_id="149">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="14" table_id="149">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="16" table_id="149">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="20" table_id="149">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="21" table_id="149">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="18" table_id="166">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="1" table_id="173">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="9" table_id="173">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="17" table_id="173">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="1" table_id="206">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="5" table_id="206">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="35" table_id="213">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="36" table_id="213">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="42" table_id="213">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="3" table_id="236">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="5" table_id="236">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="47" table_id="301">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="53" table_id="301">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="61" table_id="301">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="19" table_id="361">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="21" table_id="361">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="12" table_id="374">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="19" table_id="456">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="20" table_id="456">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="22" table_id="456">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="23" table_id="456">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="24" table_id="456">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="25" table_id="456">{09}</string><!--E4/Champion dialogue-->
+    <string block_id="0" entry_id="26" table_id="456">{09}</string><!--E4/Champion dialogue-->
+
+    <!--Unova Gym Leaders safe speedups-->
+    <string block_id="0" entry_id="5" table_id="12">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="6" table_id="12">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="7" table_id="12">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="27" table_id="21">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="43" table_id="21">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="45" table_id="21">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="54" table_id="21">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="55" table_id="21">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="67" table_id="21">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="68" table_id="21">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="12" table_id="22">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="6" table_id="36">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="12" table_id="36">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="13" table_id="36">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="14" table_id="36">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="16" table_id="36">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="17" table_id="36">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="18" table_id="36">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="0" table_id="43">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="1" table_id="43">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="4" table_id="43">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="5" table_id="43">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="7" table_id="43">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="12" table_id="43">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="13" table_id="43">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="9" table_id="61">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="12" table_id="61">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="23" table_id="61">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="26" table_id="61">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="28" table_id="61">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="29" table_id="61">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="30" table_id="61">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="31" table_id="61">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="34" table_id="61">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="35" table_id="61">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="28" table_id="67">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="34" table_id="67">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="7" table_id="101">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="11" table_id="101">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="10" table_id="112">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="13" table_id="112">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="15" table_id="112">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="19" table_id="118">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="19" table_id="125">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="20" table_id="125">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="25" table_id="125">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="26" table_id="125">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="29" table_id="125">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="34" table_id="125">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="36" table_id="125">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="37" table_id="125">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="38" table_id="125">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="39" table_id="125">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="40" table_id="125">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="0" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="1" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="2" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="5" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="6" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="7" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="8" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="9" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="10" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="11" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="12" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="13" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="15" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="18" table_id="128">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="1" table_id="162">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="6" table_id="163">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="31" table_id="163">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="35" table_id="163">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="36" table_id="163">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="22" table_id="201">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="28" table_id="201">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="1" table_id="202">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="1" table_id="208">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="44" table_id="213">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="0" table_id="218">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="1" table_id="218">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="11" table_id="221">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="10" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="11" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="13" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="14" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="15" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="16" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="17" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="18" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="19" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="26" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="28" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="29" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="30" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="31" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="32" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="33" table_id="287">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="2" table_id="361">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="7" table_id="361">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="24" table_id="361">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="27" table_id="361">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="30" table_id="361">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="0" table_id="374">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="3" table_id="374">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="8" table_id="425">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="25" table_id="425">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="35" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="36" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="37" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="38" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="39" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="40" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="41" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="42" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="43" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="44" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="46" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="47" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="50" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="51" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="52" table_id="456">{09}</string><!--Gym Leader dialogue-->
+    <string block_id="0" entry_id="53" table_id="456">{09}</string><!--Gym Leader dialogue-->
+
+    <!--Unova mainline story NPCs (N, Ghetsis, Bianca, Cheren, Juniper, Plasma, etc.)-->
+    <string block_id="0" entry_id="93" table_id="2">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="97" table_id="2">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="109" table_id="2">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="14">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="15">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="20">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="20">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="20">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="23" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="26" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="36" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="40" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="41" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="42" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="44" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="63" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="64" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="66" table_id="21">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="13" table_id="22">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="14" table_id="22">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="15" table_id="22">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="21" table_id="22">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="22" table_id="22">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="31" table_id="22">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="24">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="36">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="36">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="36">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="15" table_id="36">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="19" table_id="36">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="43">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="18" table_id="43">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="56">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="61">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="61">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="61">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="61">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="61">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="14" table_id="61">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="16" table_id="61">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="18" table_id="61">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="19" table_id="61">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="22" table_id="61">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="25" table_id="61">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="27" table_id="61">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="67">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="67">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="67">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="67">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="67">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="67">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="67">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="13" table_id="67">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="20" table_id="67">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="33" table_id="67">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="38" table_id="67">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="69">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="69">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="69">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="69">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="69">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="69">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="10" table_id="82">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="95">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="95">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="95">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="95">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="101">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="101">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="101">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="101">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="10" table_id="101">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="12" table_id="101">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="13" table_id="101">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="16" table_id="101">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="19" table_id="101">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="24" table_id="101">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="28" table_id="101">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="24" table_id="110">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="112">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="112">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="11" table_id="112">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="14" table_id="112">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="25" table_id="112">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="34" table_id="112">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="15" table_id="118">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="16" table_id="118">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="125">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="11" table_id="125">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="13" table_id="125">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="69" table_id="125">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="70" table_id="125">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="72" table_id="125">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="149">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="149">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="149">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="10" table_id="149">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="11" table_id="149">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="13" table_id="149">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="15" table_id="149">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="17" table_id="149">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="19" table_id="149">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="11" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="14" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="22" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="24" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="25" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="26" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="28" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="30" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="32" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="33" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="34" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="35" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="36" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="51" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="53" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="56" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="57" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="58" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="59" table_id="160">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="13" table_id="163">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="14" table_id="163">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="17" table_id="163">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="18" table_id="163">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="20" table_id="163">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="21" table_id="163">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="28" table_id="163">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="166">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="166">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="10" table_id="166">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="13" table_id="166">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="19" table_id="166">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="169">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="169">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="173">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="173">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="173">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="173">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="10" table_id="173">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="12" table_id="173">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="174">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="175">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="189">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="189">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="189">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="189">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="199">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="199">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="10" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="11" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="12" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="13" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="14" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="15" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="16" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="17" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="19" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="21" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="29" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="35" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="36" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="37" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="38" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="39" table_id="201">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="203">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="14" table_id="203">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="16" table_id="203">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="22" table_id="203">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="24" table_id="203">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="31" table_id="203">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="37" table_id="203">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="39" table_id="203">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="205">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="205">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="205">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="205">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="205">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="205">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="205">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="205">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="206">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="206">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="206">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="208">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="208">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="208">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="210">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="210">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="210">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="210">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="210">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="210">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="11" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="17" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="29" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="30" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="37" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="38" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="43" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="45" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="47" table_id="213">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="214">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="215">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="216">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="216">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="218">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="218">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="218">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="218">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="10" table_id="218">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="11" table_id="218">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="220">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="220">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="220">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="220">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="220">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="10" table_id="220">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="11" table_id="220">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="12" table_id="220">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="13" table_id="220">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="14" table_id="220">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="15" table_id="220">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="236">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="236">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="236">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="236">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="243">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="15" table_id="243">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="23" table_id="243">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="27" table_id="243">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="28" table_id="243">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="31" table_id="243">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="244">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="245">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="247">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="17" table_id="247">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="270">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="270">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="270">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="270">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="22" table_id="271">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="23" table_id="271">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="24" table_id="271">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="279">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="279">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="279">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="279">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="287">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="20" table_id="287">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="21" table_id="287">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="22" table_id="287">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="23" table_id="287">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="24" table_id="287">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="25" table_id="287">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="289">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="289">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="290">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="290">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="291">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="294">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="300">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="300">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="300">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="300">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="300">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="12" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="13" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="16" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="17" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="20" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="21" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="28" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="29" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="30" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="32" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="33" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="34" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="40" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="41" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="44" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="48" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="49" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="50" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="51" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="52" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="60" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="62" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="63" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="64" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="68" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="74" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="89" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="90" table_id="301">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="185" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="186" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="187" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="193" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="194" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="195" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="218" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="219" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="425" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="426" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="427" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="433" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="434" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="435" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="458" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="459" table_id="322">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="349">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="349">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="349">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="349">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="349">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="10" table_id="349">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="11" table_id="349">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="13" table_id="349">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="14" table_id="349">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="17" table_id="349">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="19" table_id="349">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="21" table_id="349">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="25" table_id="349">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="351">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="351">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="10" table_id="351">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="353">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="12" table_id="353">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="14" table_id="353">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="16" table_id="353">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="18" table_id="353">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="19" table_id="353">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="21" table_id="353">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="22" table_id="353">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="29" table_id="353">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="32" table_id="353">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="33" table_id="353">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="356">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="356">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="356">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="356">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="356">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="11" table_id="356">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="13" table_id="356">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="14" table_id="356">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="15" table_id="356">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="358">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="358">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="361">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="10" table_id="361">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="16" table_id="361">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="18" table_id="361">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="25" table_id="361">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="26" table_id="361">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="31" table_id="361">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="41" table_id="361">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="377">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="377">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="377">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="377">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="377">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="377">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="387">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="2" table_id="387">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="387">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="387">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="387">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="387">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="387">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="11" table_id="387">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="14" table_id="387">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="405">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="406">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="406">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="406">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="406">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="419">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="419">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="419">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="419">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="419">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="419">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="419">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="10" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="12" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="18" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="19" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="20" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="21" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="30" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="37" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="38" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="40" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="43" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="44" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="50" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="52" table_id="428">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="429">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="429">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="429">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="429">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="429">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="28" table_id="429">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="29" table_id="429">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="33" table_id="429">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="35" table_id="429">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="37" table_id="429">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="41" table_id="429">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="3" table_id="430">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="430">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="430">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="25" table_id="430">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="27" table_id="430">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="28" table_id="430">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="29" table_id="430">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="37" table_id="430">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="42" table_id="430">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="48" table_id="430">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="55" table_id="430">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="56" table_id="430">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="57" table_id="430">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="431">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="431">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="7" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="15" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="16" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="17" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="18" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="22" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="24" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="30" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="32" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="34" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="35" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="43" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="44" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="46" table_id="435">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="0" table_id="436">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="8" table_id="436">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="436">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="20" table_id="436">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="26" table_id="436">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="29" table_id="436">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="30" table_id="436">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="1" table_id="437">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="4" table_id="437">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="5" table_id="437">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="6" table_id="437">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="9" table_id="437">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="10" table_id="437">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="11" table_id="437">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="135" table_id="462">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="101" table_id="466">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="102" table_id="466">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="105" table_id="466">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="106" table_id="466">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="117" table_id="466">{09}</string><!--Unova mainline NPC-->
+    <string block_id="0" entry_id="118" table_id="466">{09}</string><!--Unova mainline NPC-->
 </ds_strings_archive>

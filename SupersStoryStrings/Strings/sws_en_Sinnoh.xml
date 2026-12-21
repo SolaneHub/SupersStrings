@@ -133,13 +133,11 @@
         <!--Rowan-->
             <string block_id="0" entry_id="1" table_id="190">Rowan: {00}! Your last battle was splendid!\n\n</string>
         <!--Cynthia-->
-            <string block_id="0" entry_id="2" table_id="190">Cynthia: Oh, hello, Professor Rowan.\n\n</string>
         <!--Rowan-->
             <string block_id="0" entry_id="3" table_id="190">Rowan: Hm! A child I enlisted for my Pokédex project has come\nthis far... It's only natural that I come and witness the child's\ncrowning glory. {00}! I shouldn't call you\na child anymore. You've grown into a real Champion!\n\n</string>
         <!--Cynthia-->
             <string block_id="0" entry_id="4" table_id="190">Cynthia: Professor, you still enjoy the enthusiasm kids\nbring to your research, don't you?\n\n</string>
             <string block_id="0" entry_id="5" table_id="190">{00}, step this way, please.\n\n</string>
-            <string block_id="0" entry_id="7" table_id="190">Professor Rowan, please join us.\n\n</string>
         <!--Rowan-->
             <string block_id="0" entry_id="0" table_id="191">Rowan: It's been a long while since I last entered this room...\n\n</string>
         <!--Cynthia-->
@@ -177,16 +175,10 @@
         <string block_id="0" entry_id="15" table_id="547">I'm the Day-Care Lady. We can raise Pokémon for you.\nWould you like us to raise your Pokémon?</string>
         <string block_id="0" entry_id="16" table_id="547">Which Pokémon should we raise for you?\n\n</string>
         <string block_id="0" entry_id="17" table_id="547">Fine, we'll raise your {00} for a while.\nCome back for it later.\n\n</string>
-        <string block_id="0" entry_id="18" table_id="547">We can raise two of your Pokémon.\nWould you like us to raise another?</string>
         <string block_id="0" entry_id="20" table_id="547">Oh, fine, then. Come again.</string>
         <string block_id="0" entry_id="22" table_id="547">Do you want to take back the other one, too?</string>
         <string block_id="0" entry_id="24" table_id="547">Ah, it's you! Good to see you. Now, about your Pokémon...\n\n</string>
-        <string block_id="0" entry_id="25" table_id="547">By level, your {00} has\ngrown by about {01}.\n\n</string>
-        <string block_id="0" entry_id="26" table_id="547">Your Pokémon team is full.\nMake room, then come see me.</string>
-        <string block_id="0" entry_id="27" table_id="547">Which Pokémon will you take back?</string>
-        <string block_id="0" entry_id="28" table_id="547">If you want your {00} back,\nit will cost ${01}.</string>
         <string block_id="0" entry_id="29" table_id="547">Excellent! Here's your Pokémon.\n\n</string>
-        <string block_id="0" entry_id="30" table_id="547">{01} took {00} back\nfrom the Day-Care Lady.\n\n</string>
         <string block_id="0" entry_id="31" table_id="547">Oh? But you only have one Pokémon with you.\nYou can't go off without a Pokémon.\nCome back another time.</string>
 
     <!--DayCare Lady-->
@@ -198,8 +190,6 @@
     <!--The Great Marsh (Safari)-->
         <!--Game Clerk-->
             <string block_id="0" entry_id="0" table_id="136">Welcome to the Great Marsh, the home of Pastoria's\nSafari Game! All you can catch for just $500!\nWould you like to play a Safari Game?</string>
-            <string block_id="0" entry_id="1" table_id="136">That will be $500, please.\n\n</string>
-            <string block_id="0" entry_id="2" table_id="136">Here are your Safari Balls.\n\n</string>
             <string block_id="0" entry_id="3" table_id="136">{00} received 30 Safari Balls.\n\n</string>
             <string block_id="0" entry_id="4" table_id="136">We'll let you know when your game is over.\nUntil then, enjoy yourself, please!\nOff you go on your wild excursion!\n\n</string>
             <string block_id="0" entry_id="10" table_id="136">OK. I'll relieve you of your remaining Safari Balls.\nThank you for playing. We hope to see you again.\n\n</string>
@@ -215,24 +205,19 @@
             <string block_id="0" entry_id="1" table_id="244">Great Marsh Area 5\n \n-Sunday: Croagunk\n-Monday: Carnivine\n-Tuesday: Croagunk\n-Wednesday: Skorupi\n-Thursday: Skorupi\n-Friday: Croagunk\n-Saturday: Croagunk</string>
             <string block_id="0" entry_id="2" table_id="245">Great Marsh Area 6\n \n-Sunday: Croagunk\n-Monday: Croagunk\n-Tuesday: Carnivine\n-Wednesday: Croagunk\n-Thursday: Skorupi\n-Friday: Skorupi\n-Saturday: Croagunk</string>
          <!--inside Marsh-->
-            <string block_id="0" entry_id="3" table_id="538">Where would you like to go?</string>
             <string block_id="0" entry_id="4" table_id="538">{00} didn't board the Quick Tram.</string>
-            <string block_id="0" entry_id="0" table_id="538">Ding-dong! Time's up!\nYour Safari Game is over.</string>
             <string block_id="0" entry_id="1" table_id="538">Ding-dong! You've run out of Safari Balls.\nYour Safari Game is over.</string>
 
     <!--Route 225-->
     <!--Bird keeper Audrey bottom left-->
     <string block_id="0" entry_id="1591" table_id="617">I let my bird Pokémon carry me to wherever.\nAnd so, here I am!\n\n</string>
     <string block_id="0" entry_id="1592" table_id="617">\n\n</string>
-    <string block_id="0" entry_id="1593" table_id="617">I was born in the Hoenn region.\nI've only just recently flown here.\n</string>
 
     <!--PKMN Ranger Ashlee top left-->
-    <string block_id="0" entry_id="1691" table_id="617">In the embrace of Mother Nature,\npeople and Pokémon grow strong!\n\n</string>
     <string block_id="0" entry_id="1692" table_id="617">\n\n</string>
     <string block_id="0" entry_id="1693" table_id="617">It doesn't matter where they grow. Pokémon can be\nmade tougher anywhere if you set your mind to it.\n</string>
 
     <!--Psychic Daisy top right-->
-    <string block_id="0" entry_id="1667" table_id="617">Right after this, you will send out your\nPokémon to do battle!\n\n</string>
     <string block_id="0" entry_id="1668" table_id="617">\n\n</string>
     <string block_id="0" entry_id="1669" table_id="617">What will you do after this?\nWhy don't you decide for yourself?\nIt would be much more fun that way!\n</string>
 
@@ -249,7 +234,6 @@
     <!--Ace Trainer Quinn-->
     <string block_id="0" entry_id="1631" table_id="617">I've pumped up my gang till they can't get pumped no more.\nThey're going to school your Pokémon!\n\n</string>
     <string block_id="0" entry_id="1632" table_id="617">\n\n</string>
-    <string block_id="0" entry_id="1633" table_id="617">I fed my gang Protein, Carbos...\nYou name it, I pumped 'em full of it.\n</string>
 
     <!--Ace Trainer Deanna-->
     <string block_id="0" entry_id="1639" table_id="617">Worthy opponents... The search for them drives me to travel far.\n\n</string>
@@ -260,10 +244,7 @@
 
     <!--Route 209-->
     <!--Fisherman on bridge who gives the Good Rod-->
-    <string block_id="0" entry_id="10" table_id="480">Hmm!\n{00} is really good!\n\nWouldn't you agree?</string>
-    <string block_id="0" entry_id="11" table_id="480">Hmm!\nWe're of identical minds!\n\nHmm!\nTake this {00}!\n\n</string>
     <string block_id="0" entry_id="12" table_id="480">Try fishing wherever there is a body of water.\nOh, incidentally, do you need me to explain how to use that fishing rod?</string>
-    <string block_id="0" entry_id="13" table_id="480">You don't like to fish?</string>
     <string block_id="0" entry_id="14" table_id="480">First, you face any body of water, then you use your fishing rod.\nThen you have to get a nibble, it takes patience!</string>
     <string block_id="0" entry_id="15" table_id="480">When you're fishing for Pokémon, the first hurdle is getting a bite.\nWhen you start to reel that Pokémon in, you've got to battle it.\nSo, fishing gives you twice the fun!</string>
 
@@ -274,16 +255,13 @@
     <string block_id="0" entry_id="42" table_id="192">Hmm! A Super Rod is really good!\nWouldn't you agree?</string>
     <string block_id="0" entry_id="43" table_id="192">Hmm! We're of identical minds! Hmm!\nTake this {00}!\n\n</string>
     <string block_id="0" entry_id="44" table_id="192">Wherever there's water, try your luck at fishing.</string>
-    <string block_id="0" entry_id="45" table_id="192">Don't you like to fish?</string><!--Dont Agree-->
     <string block_id="0" entry_id="46" table_id="192">What's that? Any advice for fishing?\nWell, I'll tell you. It's all about the rod and technique!</string>
 
 
     <!--Route 227-->
 
     <!--Ace Trainer Saul-->
-    <string block_id="0" entry_id="1619" table_id="617">I've got the urge to battle with you.\nHope you're willing to oblige!\n\n</string>
     <string block_id="0" entry_id="1620" table_id="617">\n\n</string>
-    <string block_id="0" entry_id="1621" table_id="617">So long as my partner's alongside me,\nI'm willing to take on the world!\n</string>
 
     <!--PKMN Ranger Felicia-->
     <string block_id="0" entry_id="1695" table_id="617">We've grown strong together in nature and in the concrete\njungle. We make everywhere we go our playground!\n\n</string>
@@ -292,7 +270,6 @@
 
     <!--Convo with Wake and Barry-->
     <string block_id="0" entry_id="5" table_id="525">Wake: Oh, if it isn't {00}!\nIt's been a while! You've grown so tough that you're training out\nhere now... Everyone keeps getting tougher and tougher... And,\nin doing that, they develop closer bonds with their Pokémon...\n\n</string>
-    <string block_id="0" entry_id="6" table_id="525">{01}: That's my master!\nThose are words of wisdom!\n\n</string>
     <string block_id="0" entry_id="7" table_id="525">Wake: What? Are you still having trouble understanding?\nI don't for a second ever recall accepting you as an apprentice!\nI mean, if it's wrestling moves, I can show you all you like, but...\n\n</string>
     <string block_id="0" entry_id="8" table_id="525">{01}: Awww, master, don't be that way!\nYou've got to get me into that club in the Survival Area!\n\n</string>
     <string block_id="0" entry_id="9" table_id="525">Wake: ...How'd I get involved in this...?\nSo, anyway, {00}. You're going to Stark Mountain?\nEven the wild Pokémon there are very, very tough... If your\nPokémon aren't well trained, they'll have a miserable time...\nThen again, that kind of challenge is an exciting prospect...\nBut no matter what, you'd better be fully prepared!\nI've got to get ready for another tournament. Farewell!\n\n</string>
@@ -308,14 +285,12 @@
 
     <!--Buck stops you-->
     <string block_id="0" entry_id="0" table_id="525">Buck: Yo, if it isn't {00}!\nOut training right away, are you?\nSo, uh, since you're training anyway, can you do me a favor?\nI'd like you to patrol Stark Mountain for me.</string>
-    <string block_id="0" entry_id="3" table_id="525">I'll keep asking the same thing over and\nover until you say “Yes!”\n\n</string>
     <string block_id="0" entry_id="1" table_id="525">Buck: Up past here, there's this volcano. It's Stark Mountain.\nDeep inside it is this special rock called the Magma Stone.\nI can't explain it well, but it's really important.\nIt keeps a Pokémon asleep. But lately, I've been hearing rumors\nabout vandals in Stark Mountain. They say goons in space suits\nare causing trouble there.\n\n</string>
     <string block_id="0" entry_id="2" table_id="525">Huh? What, me? I was on my way to the Pokémon Center\nbecause my Pokémon's low on HP. So, if you could get up to\nStark Mountain now, that'd be great. Thanks!\n\n</string>
     <string block_id="0" entry_id="4" table_id="525">Buck: OK! You're in charge! Patrol Stark Mountain for me!\nDon't worry about me. Not even a little bit, OK?</string>
 
     <!--Ace Trainer Mikayla-->
     <string block_id="0" entry_id="1651" table_id="617">The world is huge, and there are so many different Pokémon!\nWhat kinds of Pokémon are with you?\nPlease, I want to have a look!\n\n</string>
-    <string block_id="0" entry_id="1652" table_id="617">Wow, there are Pokémon that\nwonderful!\n</string>
     <string block_id="0" entry_id="1653" table_id="617">There is always something to like about any Pokémon.\nIt's so hard to decide which ones I should raise.\n</string>
 
 
@@ -323,10 +298,8 @@
     <!--Black Belt Griffin-->
     <string block_id="0" entry_id="1675" table_id="617">I have meditated under a waterfall to temper my spirit.\nAllow me to demonstrate its strength!\n\n</string>
     <string block_id="0" entry_id="1676" table_id="617">\n\n</string>
-    <string block_id="0" entry_id="1677" table_id="617">All that time under the waterfall...\nSeems I've caught a cold.\n</string>
 
     <!--Dragon Tamer Darien-->
-    <string block_id="0" entry_id="1603" table_id="617">My Pokémon and I seek only victory!\n\n</string>
     <string block_id="0" entry_id="1604" table_id="617">\n\n</string>
     <string block_id="0" entry_id="1605" table_id="617">I failed my Pokémon! I wasn't prepared enough to lead it!\nI don't ever want my precious Pokémon to be humiliated again!\n</string>
 
@@ -345,7 +318,6 @@
     <string block_id="0" entry_id="1" table_id="262">Mars: My Pokémon let me down again! How am I supposed to\nget information about our missing Master Cyrus?\n\n</string>
     <string block_id="0" entry_id="2" table_id="262">Jupiter: ...Mars. You really are weak. Pitifully so.\nYou make me embarrassed to be a Commander like you. Fine.\nI'll go up next. I want to know what became of Master Cyrus, too.\n\n</string>
     <string block_id="0" entry_id="2466" table_id="617">\n\n</string>
-    <string block_id="0" entry_id="3" table_id="262">Jupiter: ...How dare you!\n\n</string>
     <string block_id="0" entry_id="4" table_id="262">Mars: OK! That's it for me! I'm going to look for Master Cyrus.\nThe Distortion World, was it called? I should go there, right?\nI'm quits with Team Galactic. Jupiter, you can deal with it!\n\n</string>
     <string block_id="0" entry_id="5" table_id="262">Jupiter: Following Mars's lead at anything irks me, but...\nI'm quitting to do my own thing, too. Team Galactic's just no\nfun without Master Cyrus around. So, old-timer, go ahead.\nDo what you want with Team Galactic.\n\n</string>
     <string block_id="0" entry_id="6" table_id="262">Mars: There you have it. We're going back to being ordinary girls.\nYou can mop up whichever way you want.\n\n</string>
@@ -357,7 +329,6 @@
     <string block_id="0" entry_id="0" table_id="263">Buck: Hey, {00}, wait up!\nSo, what's going on? ...What?! Team Galactic's here?\nGotcha! Let's team up and go together.\n\n</string>
     <string block_id="0" entry_id="1" table_id="263">{00} decided to go with Buck!</string>
     <!--Random Buck interactions-->
-    <string block_id="0" entry_id="2" table_id="263">Buck: You won't regret teaming up!\nI'll keep your Pokémon healthy!</string>
     <string block_id="0" entry_id="42" table_id="429">Buck: This is where I raised my Pokémon.\nI can't stand the thought of anyone making a mess of this place.\nEspecially not those weird Team Galactic goons!</string>
     <string block_id="0" entry_id="43" table_id="429">Buck: There's no law that says I have to be tough or anything,\nbut losing isn't fair to my Pokémon. After all, they try so hard\nfor me. I think it's my responsibility as a Trainer to recognize their hard work.</string>
     <string block_id="0" entry_id="44" table_id="429">Buck: My big brother's one of the Elite Four. So, of course\nit's only normal that I'd be better than ordinary folks.\nBut that's not what I want. I want to be tough on my own terms.\nIt wouldn't be fair to the Pokémon that chose to be with me.</string>
@@ -369,12 +340,10 @@
 
 
     <!--Black Belt Ray-->
-    <string block_id="0" entry_id="1777" table_id="617">My Pokémon can destroy anything.\nAnd you think you can win?!\n\n</string>
     <string block_id="0" entry_id="1778" table_id="617">\n\n</string>
     <string block_id="0" entry_id="1779" table_id="617">Even though my team could break bricks and shatter boulders,\nthey failed to dent your spirits!\n</string>
 
     <!--Bird Keeper Krystal-->
-    <string block_id="0" entry_id="1738" table_id="617">With one mighty flap, my birds blow\naway the embers of aggression!\n\n</string>
     <string block_id="0" entry_id="1739" table_id="617">\n\n</string>
     <string block_id="0" entry_id="1740" table_id="617">The HM Fly isn't useful inside caves. It's such a shame.\n</string>
 
@@ -404,14 +373,11 @@
     <string block_id="0" entry_id="0" table_id="264">Charon: ...Cyrus disappeared. Mars and Jupiter quit.\nSaturn said he would look after what remains of Team Galactic.\nBut he won't join me. So foolish of him!\nSo very foolish of the rest of them! Throwing away Team Galactic!\nAfter all the effort we took as a team to make it grow...\nThat power could have made us rich beyond imagination.\nBut, enough of that. The Magma Stone will be mine.\n\n</string>
     <string block_id="0" entry_id="1" table_id="264">Buck: Hey, you! Team Galactic! What's going on here?!\n\n</string>
     <string block_id="0" entry_id="2" table_id="264">Charon: Eh? What's this, then? Chased me here, have you?\nI like seeing children try their best, but too bad for you-\nyou're too late. With this Magma Stone I will let awaken the\nlegendary HEATRAN! I will control the volcano's eruptions to\nextort money by the millions! Fear me! For I am Charon!\nThe boss of the rebornTeam Galactic!\n\n</string>
-    <string block_id="0" entry_id="3" table_id="264">???: Go, go, go!\n\n</string>
     <string block_id="0" entry_id="4" table_id="264">Charon: No! The Magma Stone! What?! What is going on?!\n\n</string>
-    <string block_id="0" entry_id="5" table_id="264">???: Excellent work, CROAGUNK!\n\n</string>
     <string block_id="0" entry_id="6" table_id="264">Looker: Pah! Disguising myself as a boulder for\nstakeout was not easy!\n\n</string>
     <string block_id="0" entry_id="7" table_id="264">Now, old-timer, the International Police cordially requests your\ncooperation. I am sure you have much to tell us about the new\nTeam Galactic. With Cyrus, Mars, and Jupiter gone,\nyou are all that is left.\n\n</string>
     <string block_id="0" entry_id="8" table_id="264">Grunt 1: Hey! It's the International Police!\n\n</string>
     <string block_id="0" entry_id="9" table_id="264">Grunt 2: Yeah! It's the International Police all right!\nThere's only one thing to be done!\n\n</string>
-    <string block_id="0" entry_id="10" table_id="264">Grunt 1: Run away!\nGrunt 2: Run away!\n\n</string>
     <string block_id="0" entry_id="11" table_id="264">Charon: Gah... What a mess... ...Uh, International Police?\nWhat are you saying? I know nothing! A new Team Galactic?\nExtorting with HEATRAN? Merely the blathering of this harmless\nold man! All said in jest! Besides, among Team Galactic's\nCommanders, I was the most junior...\n\n</string>
     <string block_id="0" entry_id="12" table_id="264">Looker: You can tell us all about it. We have plenty of time.\nOh, no, no. No resisting arrest. You can't win three-on-one, no?\nOK, Officers, over here, if you will.\n\n</string>
     <string block_id="0" entry_id="13" table_id="264">Looker: He is an old man. This heat cannot be good for him.\nQuickly, take him somewhere cool. Yes, the cooler will do!\n\n</string>

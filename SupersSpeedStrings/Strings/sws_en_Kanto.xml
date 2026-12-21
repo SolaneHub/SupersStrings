@@ -115,7 +115,6 @@
         <!--DayCare Man (Route 5)-->
             <string id="1695078">{09}</string>
             <string id="1695292">You're back already? Your {02} needs to\nspend some more time with me.</string>
-            <string id="1695360">You owe me ${03} for the return\nof this POKéMON.</string>
             <string id="1695407">{09}</string>
             <string id="1695439">{09}</string>
             <string id="1695477">Oh? You only have one POKéMON with you.</string>
@@ -128,12 +127,9 @@
             <string id="1695268">{09}</string>
             <string id="1833352">{09}</string>
             <string id="1833420">By level, your {02} has grown by {03}.</string>
-            <string id="1833455">Your POKéMON party is full.\nMake room, then come see me.</string>
             <string id="1833531">If you want your {02} back, it will cost ${03}.</string>
             <string id="1833575">{09}</string>
             <string id="1833605">{09}</string>
-            <string id="1833704">Will you take your POKéMON back?</string>
-            <string id="1833295">Will you take back the other one,\ntoo?</string>
         <!--Breeder-->
             <string id="1695517">If you leave me that POKéMON, what will you battle with?</string>
 

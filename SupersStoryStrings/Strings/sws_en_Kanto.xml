@@ -69,7 +69,6 @@
         <!--Bruno End Battle-->
             <string id="1541129">\n\n</string>
         <!--Bruno on Cooldown-->
-            <string id="1541152">My job is done.\nGo face your next challenge.</string>
 
         <!--Agatha Battle-->
             <string id="1541197">I am AGATHA of the ELITE FOUR. I hear OAK's taken a lot\nof interest in you, child. That old duff was once tough and\nhandsome. But that was decades ago. He's a shadow of his\nformer self. Now he just wants to fiddle with his POKéDEX.\nHe's wrong. POKéMON are for battling! {01}!\nI'll show you how a real TRAINER battles!</string>
@@ -92,7 +91,6 @@
         <!--Gary on Cooldown-->
             <string id="1543983">Why? Why did I lose? I never made any mistakes raising my\nPOKéMON... Darn it! You're the new POKéMON LEAGUE\nCHAMPION! Although I don't like to admit it...</string>
         <!--Oak saying hi-->
-            <string id="1544134">OAK: {01}!</string>
             <string id="1544143">OAK: So, you've won! Sincerely, congratulations! You're\nthe new POKéMON LEAGUE CHAMPION! You've grown up so much\nsince you first left with {02} to work on the POKéDEX.\n{01}, you have come of age!</string>
             <string id="1544335">OAK: {06}... I'm disappointed in you. I came when I heard you'd\nbeaten the ELITE FOUR. But, when I got here, you had already\nlost! {06}, do you understand why you lost? You have forgotten\nto treat your POKéMON with love and trust. Without them,\nyou will never become a CHAMP again!</string>
             <string id="1544611">OAK: {01}.\nYou understand that your victory was not just your own doing.\nThe bond you share with your POKéMON is marvelous.\n{01}! Come with me!</string>
@@ -115,7 +113,6 @@
         <!--DayCare Man (Route 5)-->
             <string id="1695078">I run the DAY-CARE service.\nWould you like me to raise one of your POKéMON?</string>
             <string id="1695292">You're back already? Your {02} needs to\nspend some more time with me.</string>
-            <string id="1695360">You owe me ${03} for the return\nof this POKéMON.</string>
             <string id="1695407">Thank you! Here's your POKéMON.</string>
             <string id="1695439">{01} got {02}\nback from the DAY-CARE MAN.</string>
             <string id="1695477">Oh? You only have one POKéMON with you.</string>
@@ -125,14 +122,10 @@
             <string id="1833056">Fine, we'll raise your {02} for a while.\nCome back for it later.</string>
             <string id="1695225">Fine, I'll look after your {02} for a while.</string>
             <string id="1833119">We can raise two of your POKéMON.\nWould you like us to raise one more POKéMON for you?</string>
-            <string id="1695268">Come see me in a while.</string>
             <string id="1833352">Ah, it's you! Good to see you.\nYour POKéMON can only be doing good!</string>
             <string id="1833420">By level, your {02} has grown by {03}.</string>
-            <string id="1833455">Your POKéMON party is full.\nMake room, then come see me.</string>
             <string id="1833531">If you want your {02} back, it will cost ${03}.</string>
             <string id="1833575">Perfect! Here's your POKéMON.</string>
-            <string id="1833605">{01} took back {02} from\nthe DAY-CARE LADY.</string>
-            <string id="1833704">Will you take your POKéMON back?</string>
             <string id="1833295">Will you take back the other one, too?</string>
         <!--Breeder-->
             <string id="1695517">If you leave me that POKéMON, what will you battle with?</string>
@@ -145,10 +138,8 @@
             <string id="1670832">Hi! Is it your first time here at the SAFARI ZONE?</string>
             <string id="1670883">The SAFARI ZONE actually has four zones in it. Each zone has\ndifferent kinds of POKéMON, even some rare ones. Use the\nsupplied SAFARI BALLS to catch them. You can also throw\nBAIT or ROCKS besides the SAFARI BALLS. If you throw BAIT,\nthe POKéMON becomes less likely to flee, but harder to catch.\nIf you throw ROCKS, the POKéMON becomes more likely to flee,\nbut easier to catch. When you run out of time or SAFARI BALLS,\nit's game over for you!</string>
         <!--Right clerk-->
-            <string id="1670251">Welcome to the SAFARI ZONE!</string>
             <string id="1670279">For just $500, you can play the SAFARI GAME.\nYou can roam the wide-open safari and catch what you like.\nWould you like to play?</string>
             <string id="1670407">That'll be $500, please!\nWe only use a special kind of POKé BALLS here.</string>
-            <string id="1670480">{01} received 30 SAFARI BALLS\nfrom the attendant.</string>
             <string id="1670528">We'll call you on the PA when you run out of time\nor SAFARI BALLS. Well, I'll wish you the best of luck!</string>
             <string id="1670633">Okay. Please come again!</string>
         <!--PA Announcement-->
@@ -222,7 +213,6 @@
         <!--CELIO-->
     <string id="1711149">{01} handed the SAPPHIRE to CELIO.</string>
     <string id="1711182">CELIO: So this is the gem that forms a pair with the RUBY...\n{01}, you've gone through a lot to get this, didn't you?\nYou don't have to tell me. I know it wasn't easy.\nThank you so much! Now it's my turn to work for you!\nPlease give me a little time.</string>
-    <string id="1711429">Okay, this is good...</string>
     <string id="1711449">I did it! I linked up with LANETTE!</string>
     <string id="1711485">{01}... {01}, I did it!\nI've managed to link up with TRAINERS in the HOENN region!\nFinally, the Network Machine is fully operational!\n{01}, I owe it all to you!\nThanks to you, my dream came true...</string>
     <string id="1711673">I... I'm not crying. That's enough about me!\n{01}, you're going to keep looking for\nexotic POKéMON, right? I wish you the best of luck!</string>
@@ -237,7 +227,6 @@
     <string id="1713562">Hah? What is this GAME CORNER? How much sadder can this get?\nThose clowns... They said they'd be waiting on the\nisland, so where are they? Hey, you!\nIs this the only THREE ISLAND around here?</string>
     <string id="1713752">Try waking up before you crawl out of bed, you punk.\nThis is TWO ISLAND! Move it! Get your filthy motorbike out of\nmy place!</string>
     <string id="1713877">Huh... Oh, oh, gotcha.\nTch... These islands are confusing...</string>
-    <string id="1713932">Would you look at that?\nThat punk scuffed up my floor.</string>
     <!--Talking to Guy after interaction-->
     <string id="1713987">Hey, but listen! I'm begging you, you have to go to THREE ISLAND.\nIf anything were to happen to my LOSTELLE...\nMy place is the house with the red roof on THREE ISLAND.\nShe may just show up late here, so I can't run off anywhere.\nThat's why I have to get you to do me this big favor.</string>
 
@@ -264,14 +253,11 @@
 
 
     <!--Biker Conflict-->
-    <string id="1581553">Are you the boss?\nGo back to KANTO right now!</string>
     <string id="1581599">Hah? I just got here, pal. What's with the hostile attitude?\nIt's mighty cold of you!</string>
     <string id="1581685">Your gang of followers have been raising havoc on their bikes.\nDo you have any idea how much trouble they've caused us on\nthe island?</string>
     <string id="1581819">No, man, I don't get it at all.\nLook at this place. What do you do for entertainment?\nYou ought to be thanking us for livening up this sleepy village.\nBut hey, if you insist, you can try making us leave.</string>
-    <string id="1582023">Grr... You cowards...\nSo tough in a pack...</string>
     <string id="1582061">You, what are you staring at? Don't you know it's not polite?\nYou wanna make something of it or what?\n \n[Make sure you're ready, its 4 battles back to back]</string>
     <string id="1582163">That's smart. Keep your nose out of this.</string>
-    <string id="1582205">Heh, I like your guts.\nYou'll be losing money to me, but...</string>
     <string id="1582263">\n\n</string><!--Lost Battle-->
     <string id="1582287">Aww, man... Don't you dare laugh!</string>
     <string id="1582319">Aren't you from KANTO? You should be on our side!</string>
@@ -279,10 +265,8 @@
     <string id="1582390">What's the matter with you, getting all hot like that?\nTotally uncool, man!</string>
     <string id="1582466">We invited the boss out here, but you had to mess it up!\nYou embarrassed us, man!</string>
     <string id="1582548">\n\n</string><!--Lost Battle-->
-    <string id="1582562">Boss, I'm telling you, you've gotta\ndo something about this kid!</string>
     <string id="1582627">I've been watching you, and I'd say you've done enough.\nWhat are you, their friend or something?\nThen I guess you'll be battling me in their place.</string>
     <string id="1582775">\n\n</string><!--Lost Battle-->
-    <string id="1582877">Humph! Yeah, go right on hanging\naround with these hayseeds!</string>
 
     <!--Left Blond after bikers-->
     <string id="1582938">Thank you! Those goons were nothing but bad trouble.\nOh, look, your POKéMON got hurt on my account.</string>
@@ -366,7 +350,6 @@
     <!--Science guy at PC Top Right-->
     <string id="1555375">I almost managed to sell the SAPPHIRE for huge money...\nThen, you just had to come along and blow the whole deal apart!\nFufu... Fufufufu... There's no forgiveness for you!</string>
     <string id="1555541">\n\n</string>
-    <string id="1555564">If I can't sell it, it's worthless!\nGo ahead, take it!</string>
     <string id="1555619">What do you want now? Go on, get lost, leave me be.\n \n[Return to Island 1 and Talk to Celio]</string>
 
 
@@ -381,9 +364,7 @@
 
     <!--Ruin Valley-->
     <!--Hiker NPC Top left-->
-    <string id="1622172">A battle with you, so high up!</string>
     <string id="1622203">\n\n</string><!--Lost Battle-->
-    <string id="1622250">Experience the joy of climbing!</string>
 
     <!--Scientist bottom left-->
     <string id="1622282">I'm pretty familiar with the land around these parts.</string>
@@ -402,12 +383,10 @@
 
 
     <!--Ruin Maniac Larry Lower-->
-    <string id="1621957">It's been said that there are\nmysterious stones on this island.\n\nI suspect it has something to do\nwith the ruins here.</string>
     <string id="1622075">\n\n</string>
     <string id="1622092">Those ruins over there...\nI haven't had any luck in finding how I can get inside.</string>
 
     <!--Door in the middle of Ruin Valley-->
-    <string id="1621440">The door doesn't budge at all.\nCheck it more thoroughly?</string>
     <string id="1621521">On closer inspection, there are several dots on the door...\n \n[Use HM Cut on the door,\nselect your pokemon with the HM, click Cut]</string>
     <string id="1621579">The door is open.\n \n[The path is, Up, Left, Right, Down]</string>
 

@@ -11,14 +11,11 @@
     <string block_id="0" entry_id="1" table_id="427">Ding-dong! You've run out of Safari Balls.\nYour Safari Game is over.</string> <!--Safari no balls-->
     <string block_id="0" entry_id="2" table_id="427">Ding-dong! You're out of room for more Pokémon.\nYour Safari Game is over!</string> <!--Safari Skill issue-->
     <string block_id="0" entry_id="2" table_id="135">That'll be ${01}, please!</string>
-    <string block_id="0" entry_id="3" table_id="135">OK.\nPlease come again!</string>
     <string block_id="0" entry_id="4" table_id="135">Here are your Safari Balls!</string>
-    <string block_id="0" entry_id="5" table_id="135">{00} received {01} Safari Balls\nfrom the attendant.</string>
     <string block_id="0" entry_id="6" table_id="135">We'll call for you when you run out of Safari Balls.\nWell, I hope you enjoy it! Go, and have fun!</string> <!--Picked Area-->
 
             <!--Safari Old customer-->
-    <string block_id="0" entry_id="38" table_id="135">Each Area in the Safari has a Rare Pokémon that can change\neach day. Heres the list of Rotational Pokémon for each Area.\n\n-Plains: Zigzagoon, Shinx, Ponyta, Manectric,\nHoundoom, Surskit, Lotad, Houndour, Zangoose\n-Meadow: Riolu, Nosepass, Masquerain, Seedot,\nNuzlead, Chansey \n-Savannah: Azurill, Shroomish, Houndour, Zigzagoon,\nTorkoal, Luxio, Cacnea \n\n-Peak: Aron, Bronzor, Vigoroth, Lineoone,\nZangoose, Spheal\n-Rocky Beach: Corphish, Manectric, Aron, Mareep,\nElectrike, Gible, Budew\n-Wetland: Buizel, Corphish, Shelgon, Pachirisu,\nSurskit, FarFetch'd, Lombre\n\n-Forest Area: Beldum, Bidoof, Budew, Electabuzz,\nBronzor, Shuppet\n-Swamp: Floatzel, Weepinbell, Furret, Voltorb,\nChimecho, Parasect, Pachirisu, Duskull\n-Marshland: Croagunk, Roselia, Seviper, Diglett,\nShuppet, Shuckle, Jumpluff, Carnivine\n\n-Wasteland: Solrock, Skorupi, Illumise, Meditite,\nManectric, Breloom\n-Mountain: Duskull, Volbeat, Spheal, Spinda,\nChingling, Meditite, Lunatone, Metang, Illumise\n-Desert: Hippopotas, Cacnea, Trapinch, Spinda,\nLotad, Carnivine\n\n</string>
-<!--TODO    <string block_id="0" entry_id="53" table_id="135">The odds of encountering a Rotational Pokémon is 10%.\nWith a lure its 15%! So don't forget to use them!</string>-->
+    <string block_id="0" entry_id="38" table_id="135">Each Area in the Safari has a Rare Pokémon that can change\neach day. Here's the list of Rotational Pokémon for each Area.\n\n-Plains: Zigzagoon, Shinx, Ponyta, Manectric,\nHoundoom, Surskit, Lotad, Houndour, Zangoose\n-Meadow: Riolu, Nosepass, Masquerain, Seedot,\nNuzleaf, Chansey \n-Savannah: Azurill, Shroomish, Houndour, Zigzagoon,\nTorkoal, Luxio, Cacnea \n\n-Peak: Aron, Bronzor, Vigoroth, Linoone,\nZangoose, Spheal\n-Rocky Beach: Corphish, Manectric, Aron, Mareep,\nElectrike, Gible, Budew\n-Wetland: Buizel, Corphish, Shelgon, Pachirisu,\nSurskit, Farfetch'd, Lombre\n\n-Forest Area: Beldum, Bidoof, Budew, Electabuzz,\nBronzor, Shuppet\n-Swamp: Floatzel, Weepinbell, Furret, Voltorb,\nChimecho, Parasect, Pachirisu, Duskull\n-Marshland: Croagunk, Roselia, Seviper, Diglett,\nShuppet, Shuckle, Jumpluff, Carnivine\n\n-Wasteland: Solrock, Skorupi, Illumise, Meditite,\nManectric, Breloom\n-Mountain: Duskull, Volbeat, Spheal, Spinda,\nChingling, Meditite, Lunatone, Metang, Illumise\n-Desert: Hippopotas, Cacnea, Trapinch, Spinda,\nLotad, Carnivine\n\n</string>
 
     <!--Apricorn Tree cooldown-->
     <string block_id="0" entry_id="2" table_id="23">[ON COOLDOWN]\n[Recharge takes 6 IRL hours or 1 Game Day]\nThere are no Apricorns...</string>
@@ -26,7 +23,6 @@
     <string block_id="0" entry_id="0" table_id="23">It's an Apricorn Tree!</string>
     <string block_id="0" entry_id="1" table_id="23">...It's a {01}!</string>
 
-    <string block_id="0" entry_id="7" table_id="21">Red Apricorn</string>
     <string block_id="0" entry_id="8" table_id="21">Yellow Apricorn</string>
     <string block_id="0" entry_id="9" table_id="21">Blue Apricorn</string>
     <string block_id="0" entry_id="10" table_id="21">Green Apricorn</string>
@@ -200,13 +196,6 @@
         <string block_id="0" entry_id="21" table_id="439">I'm the Day-Care Lady. We can raise Pokémon for you.\nWould you like us to raise your Pokémon? </string>
         <string block_id="0" entry_id="36" table_id="439">Oh? But you only have one Pokémon with you.\nYou can't go off without a Pokémon. Come back another time.</string>
         <string block_id="0" entry_id="23" table_id="439">Fine, we'll raise your {00} for a while.\nCome back for it later.\n\n</string>
-        <string block_id="0" entry_id="24" table_id="439">We can raise two of your Pokémon.\nWould you like us to raise another? </string>
-        <string block_id="0" entry_id="32" table_id="439">Your Pokémon team is full.\nMake room, then come see me.</string>
-        <string block_id="0" entry_id="30" table_id="439">Ah, it's you! Good to see you.\nNow, about your Pokémon...\n\n</string>
-        <string block_id="0" entry_id="31" table_id="439">By level, your {00} has\ngrown by about {01}.\n\n</string>
-        <string block_id="0" entry_id="37" table_id="439">Do you want your Pokémon back? </string>
-        <string block_id="0" entry_id="33" table_id="439">If you want your {00} back,\nit will cost ${01}. </string>
-        <string block_id="0" entry_id="35" table_id="439">{01} took {00} back\nfrom the Day-Care Lady.\n\n</string>
         <string block_id="0" entry_id="28" table_id="439">Do you want to take back the other one, too? </string>
 
     <!--Breeder (Route 34)-->
@@ -216,19 +205,15 @@
 
     <!--HO-OH-->
     <string block_id="0" entry_id="4" table_id="58">{09}</string>
-    <string id="16777274">{09}</string>
     <!--Red-->
     <string block_id="0" entry_id="0" table_id="126">[$110400]  /  +50%[$165600]  /  +75%[$193200]  /  +100%[$220800]\n \n..................\n..................\n\n</string>
-    <string block_id="0" entry_id="1" table_id="126">..................\n..................</string>
 
     <!--HMs in Johto-->
             <!--HM CUT-->
             <string block_id="0" entry_id="0" table_id="211">{09}</string>
             <string block_id="0" entry_id="1" table_id="211">{09}</string>
-            <string block_id="0" entry_id="2" table_id="211">This tree looks like it can be\ncut down!</string>
             <!--HM CUT-->
             <string block_id="0" entry_id="3" table_id="211">{09}</string>
-            <string block_id="0" entry_id="4" table_id="211">It's a rugged rock, but a Pokémon\nmay be able to smash it.</string>
             <string block_id="0" entry_id="5" table_id="211">{09}</string>
             <!--HM STRENGTH-->
             <string block_id="0" entry_id="7" table_id="211">{09}</string>
