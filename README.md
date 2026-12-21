@@ -25,3 +25,6 @@ Aligned improvements applied to both `SupersSpeedStrings` and `SupersStoryString
 
 ## Fork Updates (`v1.4.1`)
 - Removed the 1,298 extra Pokédex/Summary info overrides (`table_id="245"` Growth/Base EXP and `table_id="268"` Catch rate/gender/Weak/Resist) from `sws_en_Unova_0.xml` in both `SupersSpeedStrings` and `SupersStoryStrings` (now integrated into the base game). The 29 battle/EXP/move-learning entries remain intact.
+
+## Fork Updates (`v1.4.2`)
+- Removed the multi-line button-box overrides on global region names (`250000`–`250004`: Kanto, Hoenn, Unova, Sinnoh, Johto) in `sws_strings_en.xml` so the Pokédex regional dropdown menu renders cleanly in both `SupersSpeedStrings` and `SupersStoryStrings`.

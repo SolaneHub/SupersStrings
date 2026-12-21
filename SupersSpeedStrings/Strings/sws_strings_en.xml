@@ -266,11 +266,6 @@
     <string id="16780104">{09}</string> <!--Said no-->
     <string id="16780103">{09}</string> <!--Departure-->
 
-    <string id="250000">[ Kanto ]\n▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁</string>
-    <string id="250004">[ Johto ]\n▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁</string>
-    <string id="250001">[ Hoenn ]\n▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁</string>
-    <string id="250003">[ Sinnoh ]\n▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁</string>
-    <string id="250002">[ Unova ]\n▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁</string>
 
     <!--Stylist-->
     <string id="16780170">{09}</string>
