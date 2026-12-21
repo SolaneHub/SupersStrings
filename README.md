@@ -22,3 +22,6 @@ Aligned improvements applied to both `SupersSpeedStrings` and `SupersStoryString
 - **Zero-Width Bag & Cosmetics Sorting**: Replaced control characters and Yi syllables (`&#x0;`–`&#x20;`, `&#x0Axx;`, `&#xA000;`–`&#xA6FF;`) with fixed-width 10-bit `U+200B`/`U+200C` sorting prefixes (fixes missing-glyph X boxes on macOS while keeping exact sort order), and added zero-width slot + A–Z sorting for all 798 cosmetics (`20000–29999`).
 - **Labels & Typos**: Refined 33 misleading `(ATK)` held-item tags, restored `{00}`/`{01}` on the PP restore prompt (`8600`), added secondary `Itemfinder` (`240761`), fixed Johto Safari typos (`Here's`, `Nuzleaf`, `Linoone`, `Farfetch'd`), and cleaned up stale `TODO` comments.
 - **Johto & Unova Coverage**: Added safe Pokémon Center/PC/Mart/Strength skips in `SupersSpeedStrings` (Johto +29, Unova +9) plus Unova Day-Care, Move Deleter/Relearner, Gym Leaders, Elite 4/Champion, and mainline story NPCs (`{09}` skips in *Speed*, 1-box compacted text in *Story*).
+
+## Fork Updates (`v1.4.1`)
+- Removed the 1,298 extra Pokédex/Summary info overrides (`table_id="245"` Growth/Base EXP and `table_id="268"` Catch rate/gender/Weak/Resist) from `sws_en_Unova_0.xml` in both `SupersSpeedStrings` and `SupersStoryStrings` (now integrated into the base game). The 29 battle/EXP/move-learning entries remain intact.
