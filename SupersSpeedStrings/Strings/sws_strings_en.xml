@@ -280,47 +280,46 @@
 
     <!--HM's-->
     <string id="16780421">{09}</string> <!--Rock Smash in Unova-->
-    <string id="16780155">{09}</string> <!--Teleport/ Defog/ Flash / Dig (In All Regions)(I think Ocarina Summon)-->
 
 <!--Bag Items-->
     <!--Adventure Items-->
-    <string id="245079">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Repel</string>
-    <string id="245076">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Super Repel</string>
-    <string id="245077">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Max Repel</string>
-    <string id="101654">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Lure</string>
+    <string id="245079">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Repel</string>
+    <string id="245076">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Super Repel</string>
+    <string id="245077">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Max Repel</string>
+    <string id="101654">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Lure</string>
     <!--        <string id="101655">A lure which attracts wild {STRING_0} for 100 steps. It has several effects while active:\n\n- Encounter rates increased by +10%\n- Foes are slightly stronger than normal {STRING_0} in the area\n- You may encounter more foes at the same time\n- 5% chance to encounter lure-exclusive species\n\nConsumed upon use.</string>-->
-    <string id="101656">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Super Lure</string>
+    <string id="101656">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Super Lure</string>
     <!--        <string id="101657">A lure which attracts wild {STRING_0} for 200 steps. It has several effects while active:\n\n- Encounter rates increased by +10%\n- Foes are slightly stronger than normal {STRING_0} in the area\n- You may encounter more foes at the same time\n- 5% chance to encounter lure-exclusive species\n\nConsumed upon use.</string>-->
-    <string id="101658">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Expert Lure</string>
+    <string id="101658">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Expert Lure</string>
     <!--        <string id="101659">A lure which attracts wild {STRING_0} for 250 steps. It has several effects while active:\n\n- Encounter rates increased by +10%\n- Foes are slightly stronger than normal {STRING_0} in the area\n- You may encounter more foes at the same time\n- 5% chance to encounter lure-exclusive species\n\nConsumed upon use.</string>-->
-    <string id="101709">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Legendary Lure</string>
+    <string id="101709">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Legendary Lure</string>
     <!--        <string id="101710">A special lure which attracts roaming Legendary {STRING_0} and others for 300 steps. It has several effects while active:\n\n- +15% encounter rates\n- +30% chance to encounter a Roaming Legendary if not already captured\n- Foes are stronger than normal encounters in the area\n- You may encounter more foes at the same time\n- 8% chance to encounter lure-exclusive species\n\nConsumed upon use.</string>-->
-    <string id="101660">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Premium Lure</string>
+    <string id="101660">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Premium Lure</string>
     <!--        <string id="101661">A premium lure which attracts wild {STRING_0} for 200 steps. It has several effects while active:\n\n- +25% encounter rates\n- Foes are stronger than normal encounters in the area\n- You may encounter more foes at the same time\n- 10% chance to encounter lure-exclusive species\n- Small hordes (3) may increase in size\n- If you encounter a Shiny {STRING_0}, "Secret Shiny" rates are increased by +25%\n\nConsumed upon use.</string>-->
-    <string id="101662">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Premium Super Lure</string>
+    <string id="101662">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Premium Super Lure</string>
     <!--        <string id="101663">A premium lure which attracts wild {STRING_0} for 300 steps. It has several effects while active:\n\n- +25% encounter rates\n- Foes are stronger than normal encounters in the area\n- You may encounter more foes at the same time\n- 10% chance to encounter lure-exclusive species\n- Small hordes (3) may increase in size\n- If you encounter a Shiny {STRING_0}, "Secret Shiny" rates are increased by +25%\n\nConsumed upon use.</string>-->
-    <string id="101664">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Premium Max Lure</string>
+    <string id="101664">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Premium Max Lure</string>
     <!--        <string id="101665">A premium lure which attracts wild {STRING_0} for 400 steps. It has several effects while active:\n\n- +25% encounter rates\n- Foes are stronger than normal encounters in the area\n- You may encounter more foes at the same time\n- 10% chance to encounter lure-exclusive species\n- Small hordes (3) may increase in size\n- If you encounter a Shiny {STRING_0}, "Secret Shiny" rates are increased by +25%\n\nConsumed upon use.</string>-->
-    <string id="101799">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Chum Bucket</string>
+    <string id="101799">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Chum Bucket</string>
 
-    <string id="101302">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;{STRING_110019} Ocarina</string><!--Fly-->
-    <string id="101300">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;{STRING_110015} Ocarina</string><!--Cut-->
-    <string id="101310">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;{STRING_110249} Ocarina</string><!--Rock Smash-->
-    <string id="101306">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;{STRING_110070} Ocarina</string><!--Strength-->
-    <string id="101316">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;{STRING_110431} Ocarina</string><!--Rock Climb-->
-    <string id="101304">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;{STRING_110057} Ocarina</string><!--Surf-->
-    <string id="101312">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;{STRING_110127} Ocarina</string><!--Waterfall-->
-    <string id="101314">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;{STRING_110291} Ocarina</string><!--Dive-->
-    <string id="101320">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;{STRING_110250} Ocarina</string><!--Whirlpool-->
-    <string id="101308">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;{STRING_110148} Ocarina</string><!--Flash-->
-    <string id="101318">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;{STRING_110432} Ocarina</string><!--Defog-->
-    <string id="101322">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;{STRING_110091} Ocarina</string><!--Dig-->
-    <string id="101324">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;{STRING_110100} Ocarina</string><!--Teleport-->
-    <string id="101326">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;{STRING_110029} Ocarina</string><!--HeadButt-->
-    <string id="101328">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;{STRING_110230} Ocarina</string><!--SweetScent-->
+    <string id="101302">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;{STRING_110019} Ocarina</string><!--Fly-->
+    <string id="101300">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;{STRING_110015} Ocarina</string><!--Cut-->
+    <string id="101310">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;{STRING_110249} Ocarina</string><!--Rock Smash-->
+    <string id="101306">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;{STRING_110070} Ocarina</string><!--Strength-->
+    <string id="101316">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;{STRING_110431} Ocarina</string><!--Rock Climb-->
+    <string id="101304">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;{STRING_110057} Ocarina</string><!--Surf-->
+    <string id="101312">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;{STRING_110127} Ocarina</string><!--Waterfall-->
+    <string id="101314">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;{STRING_110291} Ocarina</string><!--Dive-->
+    <string id="101320">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;{STRING_110250} Ocarina</string><!--Whirlpool-->
+    <string id="101308">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;{STRING_110148} Ocarina</string><!--Flash-->
+    <string id="101318">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;{STRING_110432} Ocarina</string><!--Defog-->
+    <string id="101322">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;{STRING_110091} Ocarina</string><!--Dig-->
+    <string id="101324">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;{STRING_110100} Ocarina</string><!--Teleport-->
+    <string id="101326">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;{STRING_110029} Ocarina</string><!--HeadButt-->
+    <string id="101328">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;{STRING_110230} Ocarina</string><!--SweetScent-->
 
-    <string id="245078">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Escape Rope</string>
-    <string id="245094">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Honey</string>
+    <string id="245078">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Escape Rope</string>
+    <string id="245094">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Honey</string>
 
     <!--Breeding Items-->
     <string id="245229">&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Everstone</string>
@@ -805,490 +804,506 @@
     <string id="101775">&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Mysterious {STRING_245012}</string>
 
     <string id="101823">&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Mysterious {STRING_245016} (2025)</string>
-    <string id="101783">&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Mysterious {STRING_245016} (2024)</string>
-    <string id="101803">&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Mysterious {STRING_245013} (2024)</string>
+    <string id="101826">&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Mysterious {STRING_245013} (2025)</string>
+    <string id="101847">&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Mysterious {STRING_245004} (2025)</string>
+    <string id="101848">&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Mysterious {STRING_245003} (2025)</string>
+    <string id="101849">&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Mysterious {STRING_245002} (2025)</string>
+    <string id="101783">&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Mysterious {STRING_245016} (2024)</string>
+    <string id="101803">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Mysterious {STRING_245013} (2024)</string>
 
-    <string id="101811">&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Mysterious {STRING_245004} (2024)</string>
-    <string id="101813">&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Mysterious {STRING_245003} (2024)</string>
-    <string id="101815">&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Mysterious {STRING_245002} (2024)</string>
+    <string id="101811">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Mysterious {STRING_245004} (2024)</string>
+    <string id="101813">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Mysterious {STRING_245003} (2024)</string>
+    <string id="101815">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Mysterious {STRING_245002} (2024)</string>
+    <string id="101817">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Mysterious {STRING_245012} (2024)</string>
 
-    <string id="101714">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Mysterious {STRING_245004} (2023)</string>
-    <string id="101716">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Mysterious {STRING_245003} (2023)</string>
-    <string id="101718">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Mysterious {STRING_245002} (2023)</string>
-    <string id="101720">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Mysterious {STRING_245012} (2023)</string>
+    <string id="101714">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Mysterious {STRING_245004} (2023)</string>
+    <string id="101716">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Mysterious {STRING_245003} (2023)</string>
+    <string id="101718">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Mysterious {STRING_245002} (2023)</string>
+    <string id="101720">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Mysterious {STRING_245012} (2023)</string>
 
-    <string id="101668">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Mysterious {STRING_245004} (2022)</string>
-    <string id="101672">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Mysterious {STRING_245003} (2022)</string>
-    <string id="101674">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Mysterious {STRING_245002} (2022)</string>
-    <string id="101676">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Mysterious {STRING_245012} (2022)</string>
+    <string id="101668">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Mysterious {STRING_245004} (2022)</string>
+    <string id="101672">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Mysterious {STRING_245003} (2022)</string>
+    <string id="101674">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Mysterious {STRING_245002} (2022)</string>
+    <string id="101676">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Mysterious {STRING_245012} (2022)</string>
 
     <!--Sealed/Event Items-->
-    <string id="100079">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Pumpking Goodie Bag</string>
-    <string id="100035">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Goodie Bag</string>
-    <string id="101807">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Halloween Mystery Box</string>
+    <string id="100079">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Pumpking Goodie Bag</string>
+    <string id="100035">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Goodie Bag</string>
+    <string id="101807">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Halloween Mystery Box</string>
+    <string id="101831">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Halloween Mystery Box (2025)</string>
+    <string id="101830">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Pumpking Goodie Bag (2025)</string>
+    <string id="101829">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Goodie Bag (2025)</string>
 
-    <string id="101806">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Pumpking Goodie Bag (2024)</string>
-    <string id="101805">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Goodie Bag (2024)</string>
-    <string id="101767">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Pumpking Goodie Bag (2023)</string>
-    <string id="101766">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Goodie Bag (2023)</string>
-    <string id="101712">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Pumpking Goodie Bag (2022)</string>
-    <string id="101711">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Goodie Bag (2022)</string>
-    <string id="101650">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Pumpking Goodie Bag (2021)</string>
-    <string id="101649">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Goodie Bag (2021)</string>
-    <string id="101639">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Pumpking Goodie Bag (2020)</string>
-    <string id="101638">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Goodie Bag (2020)</string>
-    <string id="101630">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Pumpking Goodie Bag (2019)</string>
-    <string id="101629">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Goodie Bag (2019)</string>
-    <string id="101602">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Pumpking Goodie Bag (2018)</string>
-    <string id="101600">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Goodie Bag (2018)</string>
-    <string id="100077">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Goodie Bag (2016)</string>
-    <string id="100069">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Goodie Bag (2015)</string>
+    <string id="101806">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Pumpking Goodie Bag (2024)</string>
+    <string id="101805">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Goodie Bag (2024)</string>
+    <string id="101767">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Pumpking Goodie Bag (2023)</string>
+    <string id="101766">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Goodie Bag (2023)</string>
+    <string id="101712">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Pumpking Goodie Bag (2022)</string>
+    <string id="101711">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Goodie Bag (2022)</string>
+    <string id="101650">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Pumpking Goodie Bag (2021)</string>
+    <string id="101649">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Goodie Bag (2021)</string>
+    <string id="101639">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Pumpking Goodie Bag (2020)</string>
+    <string id="101638">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Goodie Bag (2020)</string>
+    <string id="101630">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Pumpking Goodie Bag (2019)</string>
+    <string id="101629">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Goodie Bag (2019)</string>
+    <string id="101602">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Pumpking Goodie Bag (2018)</string>
+    <string id="101600">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Goodie Bag (2018)</string>
+    <string id="100077">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Goodie Bag (2016)</string>
+    <string id="100069">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Goodie Bag (2015)</string>
 
-    <string id="100084">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Santa's Present</string>
-    <string id="100043">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Xmas Present</string>
-    <string id="101820">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Xmas Mystery Box</string>
-    <string id="101259">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Xmas Present (2024)</string>
-    <string id="101260">&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Santa's Present (2024)</string>
-    <string id="101254">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Santa's Present (2022)</string>
-    <string id="101253">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Xmas Present (2022)</string>
-    <string id="101184">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Santa's Present (2021)</string>
-    <string id="101183">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Xmas Present (2021)</string>
-    <string id="101157">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Santa's Present (2020)</string>
-    <string id="101158">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Xmas Present (2020)</string>
-    <string id="101145">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Santa's Present (2018)</string>
-    <string id="101144">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Xmas Present (2018)</string>
-    <string id="100082">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Xmas Present (2017)</string>
-    <string id="100075">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Xmas Present (2016)</string>
-    <string id="100071">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Xmas Present (2015)</string>
+    <string id="100084">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Santa's Present</string>
+    <string id="100043">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Xmas Present</string>
+    <string id="101820">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Xmas Mystery Box</string>
+    <string id="101844">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Xmas Mystery Box (2025)</string>
+    <string id="101842">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Xmas Present (2025)</string>
+    <string id="101843">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Santa's Present (2025)</string>
+    <string id="101259">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Xmas Present (2024)</string>
+    <string id="101260">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Santa's Present (2024)</string>
+    <string id="101254">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Santa's Present (2022)</string>
+    <string id="101253">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Xmas Present (2022)</string>
+    <string id="101184">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Santa's Present (2021)</string>
+    <string id="101183">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Xmas Present (2021)</string>
+    <string id="101157">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Santa's Present (2020)</string>
+    <string id="101158">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Xmas Present (2020)</string>
+    <string id="101145">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Santa's Present (2018)</string>
+    <string id="101144">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Xmas Present (2018)</string>
+    <string id="100082">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Xmas Present (2017)</string>
+    <string id="100075">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Xmas Present (2016)</string>
+    <string id="100071">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Xmas Present (2015)</string>
 
-    <string id="101134">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Lucky Red Envelope</string>
-    <string id="101132">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Red Envelope</string>
-    <string id="101266">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Lunar New Year Mystery Box</string>
-    <string id="101264">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Lucky Red Envelope (2025)</string>
-    <string id="101262">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Red Envelope (2025)</string>
-    <string id="101257">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Lucky Red Envelope (2024)</string>
-    <string id="101255">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Red Envelope (2024)</string>
-    <string id="101190">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Lucky Red Envelope (2023)</string>
-    <string id="101188">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Red Envelope (2023)</string>
-    <string id="101186">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Lucky Red Envelope (2022)</string>
-    <string id="101185">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Red Envelope (2022)</string>
-    <string id="101162">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Lucky Red Envelope (2021)</string>
-    <string id="101160">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Red Envelope (2021)</string>
-    <string id="101155">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Lucky Red Envelope (2020)</string>
-    <string id="101153">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Red Envelope (2020)</string>
-    <string id="100087">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Lucky Red Envelope (2019)</string>
-    <string id="100085">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Red Envelope (2019)</string>
+    <string id="101134">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Lucky Red Envelope</string>
+    <string id="101132">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Red Envelope</string>
+    <string id="101266">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Lunar New Year Mystery Box</string>
+    <string id="101857">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;ElfUp: Blue Edition™</string>
+    <string id="101859">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;ElfUp: Red Edition™</string>
+    <string id="101861">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;ElfUp: Green Edition™</string>
+    <string id="101863">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Pontoon Kit</string>
+    <string id="101865">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Jet Thruster</string>
+    <string id="101264">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Lucky Red Envelope (2025)</string>
+    <string id="101262">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Red Envelope (2025)</string>
+    <string id="101257">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Lucky Red Envelope (2024)</string>
+    <string id="101255">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Red Envelope (2024)</string>
+    <string id="101190">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Lucky Red Envelope (2023)</string>
+    <string id="101188">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Red Envelope (2023)</string>
+    <string id="101186">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Lucky Red Envelope (2022)</string>
+    <string id="101185">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Red Envelope (2022)</string>
+    <string id="101162">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Lucky Red Envelope (2021)</string>
+    <string id="101160">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Red Envelope (2021)</string>
+    <string id="101155">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Lucky Red Envelope (2020)</string>
+    <string id="101153">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Red Envelope (2020)</string>
+    <string id="100087">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Lucky Red Envelope (2019)</string>
+    <string id="100085">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Red Envelope (2019)</string>
 
-    <string id="101174">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Golden Anniversary Chest</string>
-    <string id="101172">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Anniversary Chest</string>
+    <string id="101174">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Golden Anniversary Chest</string>
+    <string id="101172">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Anniversary Chest</string>
 
-    <string id="100007">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Mystery Box</string>
-    <string id="101099">&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;PVP Mystery Box (Legacy)</string>
-    <string id="101100">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;PVP Mystery Box</string>
+    <string id="100007">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Mystery Box</string>
+    <string id="101099">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;PVP Mystery Box (Legacy)</string>
+    <string id="101100">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;PVP Mystery Box</string>
 
                         <!--Fossils Items-->
-    <string id="245101">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Helix Fossil</string>
+    <string id="245101">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Helix Fossil</string>
     <string id="135101">A fossil of an ancient {STRING_150138} that\nlived in the sea. It appears to be\npart of a seashell.</string>
-    <string id="245102">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Dome Fossil</string>
+    <string id="245102">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Dome Fossil</string>
     <string id="135102">A fossil of an ancient {STRING_150140} that\nlived in the sea. It appears to be\npart of a shell.</string>
-    <string id="245103">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Old Amber (Fossil)</string>
+    <string id="245103">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Old Amber (Fossil)</string>
     <string id="135103">A piece of amber that contains the\ngenetic material of an ancient {STRING_150142}.\nIt is clear with a reddish tint.</string>
-    <string id="245099">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Root Fossil</string>
+    <string id="245099">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Root Fossil</string>
     <string id="135099">A fossil of an ancient {STRING_150345} that\nlived in the sea. It appears to be\npart of a plant root.</string>
-    <string id="245100">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Claw Fossil</string>
+    <string id="245100">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Claw Fossil</string>
     <string id="135100">A fossil of an ancient {STRING_150347} that\nlived in the sea. It appears to be\npart of a claw.</string>
-    <string id="245104">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Armor Fossil</string>
+    <string id="245104">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Armor Fossil</string>
     <string id="135104">A fossil from a prehistoric {STRING_150410}\nthat lived on the land. It appears to\nbe part of a collar.</string>
-    <string id="245105">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Skull Fossil</string>
+    <string id="245105">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Skull Fossil</string>
     <string id="135105">A fossil from a prehistoric {STRING_150408}\nthat lived on the land. It appears to\nbe part of a head.</string>
-    <string id="245572">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Cover Fossil</string>
+    <string id="245572">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Cover Fossil</string>
     <string id="135572">A fossil of an ancient {STRING_150564} that\nlived in the sea in ancient times.\nIt appears to be part of its back.</string>
-    <string id="245573">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Plume Fossil</string>
+    <string id="245573">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Plume Fossil</string>
     <string id="135573">A fossil of an ancient {STRING_150566} that\nflew in the sky in ancient times.\nIt appears to be part of its wing.</string>
 
     <!--Money Items-->
-    <string id="245485">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Red Apricorn</string>
+    <string id="245485">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Red Apricorn</string>
     <string id="135485">A red Apricorn.\nUsed to craft a {STRING_245493}\n at {STRING_144129} with Kurt for $1,250.\nIt assails your nostrils.</string>
-    <string id="245486">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Blue Apricorn</string>
+    <string id="245486">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Blue Apricorn</string>
     <string id="135486">A blue Apricorn.\nUsed to craft a {STRING_245494}\n at {STRING_144129} with Kurt for $1,000.\nIt smells a bit like grass.</string>
-    <string id="245487">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Yellow Apricorn</string>
+    <string id="245487">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Yellow Apricorn</string>
     <string id="135487">A yellow Apricorn.\nUsed to craft a {STRING_245498}\n at {STRING_144129} with Kurt for $500.\nIt has an invigorating scent.</string>
-    <string id="245488">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Green Apricorn</string>
+    <string id="245488">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Green Apricorn</string>
     <string id="135488">A green Apricorn.\nUsed to craft a {STRING_245497}\n at {STRING_144129} with Kurt for $500.\nIt has a mysterious, aromatic scent.</string>
-    <string id="245489">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Pink Apricorn</string>
+    <string id="245489">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Pink Apricorn</string>
     <string id="135489">A pink Apricorn.\nUsed to craft a {STRING_245496}\n at {STRING_144129} with Kurt for $1,250.\nIt has a nice, sweet scent.</string>
-    <string id="245490">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;White Apricorn</string>
+    <string id="245490">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;White Apricorn</string>
     <string id="135490">A white Apricorn.\nUsed to craft a {STRING_245492}\n at {STRING_144129} with Kurt for $500.\nIt doesn't smell like anything.</string>
-    <string id="245491">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Black Apricorn</string>
+    <string id="245491">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Black Apricorn</string>
     <string id="135491">A black Apricorn\nUsed to craft a {STRING_245495}\n at {STRING_144129} with Kurt for $500.\nIt has an indescribable scent.</string>
-    <string id="245093">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Heart Scale</string>
-    <string id="245072">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Red Shard (Valuable)</string>
-    <string id="245073">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Blue Shard (Valuable)</string>
-    <string id="245074">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Yellow Shard (Valuable)</string>
-    <string id="245075">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Green Shard (Valuable)</string>
-    <string id="245580">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Balm Mushroom (Valuable)</string>
-    <string id="245087">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Big Mushroom (Valuable)</string>
-    <string id="245086">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Tiny Mushroom (Valuable)</string>
-    <string id="245089">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Big Pearl (Valuable)</string>
-    <string id="245582">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Pearl String (Valuable)</string>
-    <string id="245088">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Pearl (Valuable)</string>
-    <string id="245581">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Big Nugget (Valuable)</string>
-    <string id="245092">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Nugget (Valuable)</string>
-    <string id="245106">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Rare Bone (Valuable)</string>
-    <string id="245583">&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Comet Shard (Valuable)</string>
-    <string id="245091">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Star Piece (Valuable)</string>
-    <string id="245090">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Stardust (Valuable)</string>
-    <string id="245071">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Shoal Shell (Valuable)</string>
-    <string id="245070">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Shoal Salt (Valuable)</string>
-    <string id="245571">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Pretty Feather (Valuable)</string>
+    <string id="245093">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Heart Scale</string>
+    <string id="245072">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Red Shard (Valuable)</string>
+    <string id="245073">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Blue Shard (Valuable)</string>
+    <string id="245074">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Yellow Shard (Valuable)</string>
+    <string id="245075">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Green Shard (Valuable)</string>
+    <string id="245580">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Balm Mushroom (Valuable)</string>
+    <string id="245087">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Big Mushroom (Valuable)</string>
+    <string id="245086">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Tiny Mushroom (Valuable)</string>
+    <string id="245089">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Big Pearl (Valuable)</string>
+    <string id="245582">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Pearl String (Valuable)</string>
+    <string id="245088">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Pearl (Valuable)</string>
+    <string id="245581">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Big Nugget (Valuable)</string>
+    <string id="245092">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Nugget (Valuable)</string>
+    <string id="245106">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Rare Bone (Valuable)</string>
+    <string id="245583">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Comet Shard (Valuable)</string>
+    <string id="245091">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Star Piece (Valuable)</string>
+    <string id="245090">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Stardust (Valuable)</string>
+    <string id="245071">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Shoal Shell (Valuable)</string>
+    <string id="245070">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Shoal Salt (Valuable)</string>
+    <string id="245571">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Pretty Feather (Valuable)</string>
 
-    <string id="245065">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Blue Flute (Valuable)</string>
-    <string id="245066">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Yellow Flute (Valuable)</string>
-    <string id="245067">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Red Flute (Valuable)</string>
-    <string id="245068">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Black Flute (Valuable)</string>
-    <string id="245069">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;White Flute (Valuable)</string>
+    <string id="245065">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Blue Flute (Valuable)</string>
+    <string id="245066">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Yellow Flute (Valuable)</string>
+    <string id="245067">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Red Flute (Valuable)</string>
+    <string id="245068">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Black Flute (Valuable)</string>
+    <string id="245069">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;White Flute (Valuable)</string>
 
-    <string id="245590">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Relic Crown (Valuable)</string>
-    <string id="245589">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Relic Statue (Valuable)</string>
-    <string id="245588">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Relic Band (Valuable)</string>
-    <string id="245587">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Relic Vase (Valuable)</string>
-    <string id="245586">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Relic Gold (Valuable)</string>
-    <string id="245585">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Relic Silver (Valuable)</string>
-    <string id="245584">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Relic Copper (Valuable)</string>
+    <string id="245590">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Relic Crown (Valuable)</string>
+    <string id="245589">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Relic Statue (Valuable)</string>
+    <string id="245588">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Relic Band (Valuable)</string>
+    <string id="245587">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Relic Vase (Valuable)</string>
+    <string id="245586">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Relic Gold (Valuable)</string>
+    <string id="245585">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Relic Silver (Valuable)</string>
+    <string id="245584">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Relic Copper (Valuable)</string>
 
                 <!--Revival Items-->
-    <string id="245029">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Max Revive (Revive)</string>
-    <string id="245028">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Revive (Revive)</string>
-    <string id="245037">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Revival Herb (Revive)</string>
-    <string id="245044">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Sacred Ash (Revive)</string>
+    <string id="245029">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Max Revive (Revive)</string>
+    <string id="245028">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Revive (Revive)</string>
+    <string id="245037">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Revival Herb (Revive)</string>
+    <string id="245044">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Sacred Ash (Revive)</string>
 
                 <!--HP Healing Items-->
-    <string id="245023">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Full Restore (HP)(Status)</string>
-    <string id="245024">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Max Potion (HP)</string>
-    <string id="101636">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Mooncake (HP)</string>
-    <string id="245035">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Energy Root (HP)</string>
-    <string id="245025">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Hyper Potion (HP)</string>
-    <string id="245033">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Moomoo Milk (HP)</string>
-    <string id="100094">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Mandarin (HP)</string>
-    <string id="101621">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Dumplings (HP)</string>
-    <string id="245032">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Lemonade (HP)</string>
-    <string id="245026">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Super Potion (HP)</string>
-    <string id="245031">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Soda Pop (HP)</string>
-    <string id="245034">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;EnergyPowder (HP)</string>
-    <string id="245030">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Fresh Water (HP)</string>
-    <string id="245017">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Potion (HP)</string>
-    <string id="245043">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Berry Juice (HP)</string>
-    <string id="245134">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Sweet Heart (HP)</string>
-    <string id="245504">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;RageCandyBar (HP)</string>
+    <string id="245023">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Full Restore (HP)(Status)</string>
+    <string id="245024">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Max Potion (HP)</string>
+    <string id="101636">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Mooncake (HP)</string>
+    <string id="245035">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Energy Root (HP)</string>
+    <string id="245025">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Hyper Potion (HP)</string>
+    <string id="245033">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Moomoo Milk (HP)</string>
+    <string id="100094">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Mandarin (HP)</string>
+    <string id="101621">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Dumplings (HP)</string>
+    <string id="245032">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Lemonade (HP)</string>
+    <string id="245026">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Super Potion (HP)</string>
+    <string id="245031">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Soda Pop (HP)</string>
+    <string id="245034">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;EnergyPowder (HP)</string>
+    <string id="245030">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Fresh Water (HP)</string>
+    <string id="245017">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Potion (HP)</string>
+    <string id="245043">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Berry Juice (HP)</string>
+    <string id="245134">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Sweet Heart (HP)</string>
+    <string id="245504">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;RageCandyBar (HP)</string>
 
     <!--Status Healing Items-->
-    <string id="245027">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Full Heal (Status)(HP)</string>
-    <string id="245591">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Casteliacone (Status)</string>
-    <string id="245022">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Parlyz Heal (Status)</string>
-    <string id="245021">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Awakening (Status)</string>
-    <string id="245018">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Antidote (Status)</string>
-    <string id="245019">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Burn Heal (Status)</string>
-    <string id="245020">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Ice Heal (Status)</string>
-    <string id="245036">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Heal Powder (Status)</string>
-    <string id="245042">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Lava Cookie (Status)</string>
-    <string id="245054">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Old Gateau (Status)</string>
+    <string id="245027">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Full Heal (Status)(HP)</string>
+    <string id="245591">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Casteliacone (Status)</string>
+    <string id="245022">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Parlyz Heal (Status)</string>
+    <string id="245021">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Awakening (Status)</string>
+    <string id="245018">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Antidote (Status)</string>
+    <string id="245019">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Burn Heal (Status)</string>
+    <string id="245020">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Ice Heal (Status)</string>
+    <string id="245036">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Heal Powder (Status)</string>
+    <string id="245042">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Lava Cookie (Status)</string>
+    <string id="245054">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Old Gateau (Status)</string>
 
     <!--PP Items-->
-    <string id="245041">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Max Elixir (PP)</string>
-    <string id="245040">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Elixir (PP)</string>
-    <string id="245039">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Max Ether (PP)</string>
-    <string id="245038">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Ether (PP)</string>
+    <string id="245041">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Max Elixir (PP)</string>
+    <string id="245040">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Elixir (PP)</string>
+    <string id="245039">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Max Ether (PP)</string>
+    <string id="245038">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Ether (PP)</string>
 
     <!--EXP Items-->
-    <string id="245050">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Rare Candy</string>
-    <string id="101419">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;EXP Candy (XL)</string>
-    <string id="101418">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;EXP Candy (L)</string>
-    <string id="101417">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;EXP Candy (M)</string>
-    <string id="101416">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;EXP Candy (S)</string>
-    <string id="101415">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;EXP Candy (XS)</string>
+    <string id="245050">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Rare Candy</string>
+    <string id="101419">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;EXP Candy (XL)</string>
+    <string id="101418">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;EXP Candy (L)</string>
+    <string id="101417">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;EXP Candy (M)</string>
+    <string id="101416">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;EXP Candy (S)</string>
+    <string id="101415">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;EXP Candy (XS)</string>
 
     <!--Medicine Items-->
-    <string id="100031">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Ability Pill</string>
+    <string id="100031">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Ability Pill</string>
 
                 <!--Vitamins Items-->
-    <string id="241252">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Max HP Up (HP)</string>
-    <string id="241251">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Hyper HP Up (HP)</string>
-    <string id="241250">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Super HP Up (HP)</string>
-    <string id="245045">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;HP Up (HP)</string>
-    <string id="245565">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Health Feather (HP)</string>
+    <string id="241252">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Max HP Up (HP)</string>
+    <string id="241251">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Hyper HP Up (HP)</string>
+    <string id="241250">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Super HP Up (HP)</string>
+    <string id="245045">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;HP Up (HP)</string>
+    <string id="245565">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Health Feather (HP)</string>
 
-    <string id="241255">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Max Protein (ATK)</string>
-    <string id="241254">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Hyper Protein (ATK)</string>
-    <string id="241253">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Super Protein (ATK)</string>
-    <string id="245046">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Protein (ATK)</string>
-    <string id="245566">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Muscle Feather (ATK)</string>
+    <string id="241255">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Max Protein (ATK)</string>
+    <string id="241254">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Hyper Protein (ATK)</string>
+    <string id="241253">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Super Protein (ATK)</string>
+    <string id="245046">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Protein (ATK)</string>
+    <string id="245566">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Muscle Feather (ATK)</string>
 
-    <string id="241258">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Max Iron (DEF)</string>
-    <string id="241257">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Hyper Iron (DEF)</string>
-    <string id="241256">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Super Iron (DEF)</string>
-    <string id="245047">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Iron (DEF)</string>
-    <string id="245567">&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Resist Feather (DEF)</string>
+    <string id="241258">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Max Iron (DEF)</string>
+    <string id="241257">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Hyper Iron (DEF)</string>
+    <string id="241256">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Super Iron (DEF)</string>
+    <string id="245047">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Iron (DEF)</string>
+    <string id="245567">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Resist Feather (DEF)</string>
 
-    <string id="241264">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Max Calcium (Sp.ATK)</string>
-    <string id="241263">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Hyper Calcium (Sp.ATK)</string>
-    <string id="241262">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Super Calcium (Sp.ATK)</string>
-    <string id="245049">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Calcium (Sp.ATK)</string>
-    <string id="245568">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Genius Feather (Sp.ATK)</string>
+    <string id="241264">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Max Calcium (Sp.ATK)</string>
+    <string id="241263">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Hyper Calcium (Sp.ATK)</string>
+    <string id="241262">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Super Calcium (Sp.ATK)</string>
+    <string id="245049">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Calcium (Sp.ATK)</string>
+    <string id="245568">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Genius Feather (Sp.ATK)</string>
 
-    <string id="241267">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Max Zinc (Sp.DEF)</string>
-    <string id="241266">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Hyper Zinc (Sp.DEF)</string>
-    <string id="241265">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Super Zinc (Sp.DEF)</string>
-    <string id="245052">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Zinc (Sp.DEF)</string>
-    <string id="245569">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Clever Feather (Sp.DEF)</string>
+    <string id="241267">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Max Zinc (Sp.DEF)</string>
+    <string id="241266">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Hyper Zinc (Sp.DEF)</string>
+    <string id="241265">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Super Zinc (Sp.DEF)</string>
+    <string id="245052">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Zinc (Sp.DEF)</string>
+    <string id="245569">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Clever Feather (Sp.DEF)</string>
 
-    <string id="241261">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Max Carbos (SPEED)</string>
-    <string id="241260">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Hyper Carbos (SPEED)</string>
-    <string id="241259">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Super Carbos (SPEED)</string>
-    <string id="245048">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Carbos (SPEED)</string>
-    <string id="245570">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Swift Feather (SPEED)</string>
+    <string id="241261">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Max Carbos (SPEED)</string>
+    <string id="241260">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Hyper Carbos (SPEED)</string>
+    <string id="241259">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Super Carbos (SPEED)</string>
+    <string id="245048">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Carbos (SPEED)</string>
+    <string id="245570">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Swift Feather (SPEED)</string>
 
-    <string id="245053">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;PP Max</string>
-    <string id="245051">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;PP Up</string>
+    <string id="245053">&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;PP Max</string>
+    <string id="245051">&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;PP Up</string>
 
     <!--Battle Items-->
-    <string id="245057">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;X Attack</string>
-    <string id="245058">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;X Defend</string>
-    <string id="245061">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;X Special Atk</string>
-    <string id="245062">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;X Special Def</string>
-    <string id="245059">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;X Speed</string>
+    <string id="245057">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;X Attack</string>
+    <string id="245058">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;X Defend</string>
+    <string id="245061">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;X Special Atk</string>
+    <string id="245062">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;X Special Def</string>
+    <string id="245059">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;X Speed</string>
 
     <!--Halloween Cookies-->
-        <string id="101605">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Pumpkin Cookie</string>
-        <string id="101606">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Ghost Cookie</string>
-        <string id="101603">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Broom Cookie</string>
-        <string id="101604">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Bat Cookie</string>
-        <string id="101607">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Cat Cookie</string>
-        <string id="101740">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Witch Cookie</string>
-        <string id="101742">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Werewolf Cookie</string>
+        <string id="101605">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Pumpkin Cookie</string>
+        <string id="101606">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Ghost Cookie</string>
+        <string id="101603">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Broom Cookie</string>
+        <string id="101604">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Bat Cookie</string>
+        <string id="101607">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Cat Cookie</string>
+        <string id="101740">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Witch Cookie</string>
+        <string id="101742">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Werewolf Cookie</string>
 
-    <string id="245060">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;X Accuracy</string>
-    <string id="245055">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Guard Spec.</string>
-    <string id="245056">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Dire Hit</string>
+    <string id="245060">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;X Accuracy</string>
+    <string id="245055">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Guard Spec.</string>
+    <string id="245056">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Dire Hit</string>
 
-    <string id="245063">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Poké Doll</string>
-    <string id="245064">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Fluffy Tail</string>
-    <string id="245577">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Poké Toy</string>
+    <string id="245063">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Poké Doll</string>
+    <string id="245064">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Fluffy Tail</string>
+    <string id="245577">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Poké Toy</string>
 
     <!--PokeBalls-->
-    <string id="245004">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Poké Ball</string>
-    <string id="245003">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Great Ball</string>
-    <string id="245002">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Ultra Ball</string>
-    <string id="245012">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Premier Ball</string>
-    <string id="245016">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Cherish Ball</string>
-    <string id="245007">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Dive Ball</string>
-    <string id="245576">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Dream Ball</string>
+    <string id="245004">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Poké Ball</string>
+    <string id="245003">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Great Ball</string>
+    <string id="245002">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Ultra Ball</string>
+    <string id="245012">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Premier Ball</string>
+    <string id="245016">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Cherish Ball</string>
+    <string id="245007">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Dive Ball</string>
+    <string id="245576">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Dream Ball</string>
         <string id="135576">A {STRING_245004} which becomes more effective the longer a wild {STRING_0} is asleep.\n{STRING_245576} increases in effectiveness\ndepending on how long the target has been asleep.\n\nAwake: 1.0x\nSleep 1st   Turn: 1.5x\nSleep 2nd Turn: 2.5x\nSleep 3rd  Turn: 4.0x</string>
-    <string id="245013">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Dusk Ball</string>
-    <string id="245492">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Fast Ball</string>
+    <string id="245013">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Dusk Ball</string>
+    <string id="245492">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Fast Ball</string>
         <string id="135492">A {STRING_245004} which is excellent at capturing {STRING_0} with base Speed of 100 or more.</string>
-    <string id="245497">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Friend Ball</string>
+    <string id="245497">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Friend Ball</string>
         <string id="135497">A {STRING_245004} which makes a {STRING_0} very happy upon capture, giving them 78% happiness. These offer a catch rate of 2.5x on {STRING_0} which have a happiness evolution in their evolution line.</string>
-    <string id="245014">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Heal Ball</string>
-    <string id="245495">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Heavy Ball</string>
+    <string id="245014">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Heal Ball</string>
+    <string id="245495">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Heavy Ball</string>
         <string id="135495">A Poké Ball for catching very heavy\nPokémon.\n\n1.0x for species with &#x3C; [100kg | 220.46lbs]\n2.0x for species with &#x3C; [200kg | 440.92lbs]\n3.0x for species with &#x3C; [300kg | 661.38lbs]\n4.0x for species with &#x3E;= [300kg | 661.38lbs]</string>
-    <string id="245493">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Level Ball</string>
-    <string id="245496">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Love Ball</string>
-    <string id="245494">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Lure Ball</string>
-    <string id="245011">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Luxury Ball</string>
-    <string id="245498">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Moon Ball</string>
+    <string id="245493">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Level Ball</string>
+    <string id="245496">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Love Ball</string>
+    <string id="245494">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Lure Ball</string>
+    <string id="245011">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Luxury Ball</string>
+    <string id="245498">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Moon Ball</string>
         <string id="135498">A Poké Ball for catching any Pokémon in an evolution line that includes a Moon Stone evolution.</string>
-    <string id="245008">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Nest Ball</string>
+    <string id="245008">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Nest Ball</string>
         <string id="135008">A somewhat different {STRING_240004} that\nworks especially well on lower level\n{STRING_0} in the wild.\n\n Starting from levels 1-16 {STRING_0} catch rate is 4.0x, each lvl up a {STRING_0} goes it losses 0.2x catch rate.\n\n lvl 1-16: 4.0x    lvl 17: 3.8x\n lvl 18: 3.6x        lvl 19: 3.4x\n lvl 20: 3.2x        lvl 21: 3.0x\n lvl 22: 2.8x        lvl 23: 2.6x\n lvl 24: 2.4x        lvl 25: 2.2x\n lvl 26: 2.0x        lvl 27: 1.8x\n lvl 28: 1.6x        lvl 29: 1.4x\n lvl 30: 1.2x</string>
-    <string id="245006">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Net Ball</string>
+    <string id="245006">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Net Ball</string>
         <string id="135006">A somewhat different {STRING_240004} which works especially well on Water and Bug-type {STRING_0}. It's not affected by moves or abilities which change a {STRING_0}'s typing.</string>
-    <string id="245015">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Quick Ball</string>
+    <string id="245015">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Quick Ball</string>
         <string id="135015">A somewhat different Poké Ball that\nprovides a better catch rate if it is\nused at the start of a wild encounter.\nIt will always capture a {STRING_0} with a\ncatch rate of 154 or higher 100%</string>
-    <string id="245009">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Repeat Ball</string>
+    <string id="245009">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Repeat Ball</string>
         <string id="135009">A {STRING_245004} which grows in strength every consecutive capture of a species of {STRING_0} by 0.1x until a max of 15 is caught in a row. It powers up even when using a different type of {STRING_245004}. Its power is reset to 1.0x if you capture something else, or if you don't capture anything for a few days.</string>
-    <string id="245010">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Timer Ball</string>
+    <string id="245010">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Timer Ball</string>
         <string id="135010">A somewhat different Ball that\nbecomes progressively better the\nmore turns there are in a battle.\nEach turn that passes the catch rate increases by 0.3x.\n\nTurn 1: 1.0x        Turn 2: 1.3x\nTurn 3: 1.6x        Turn 4: 1.9x\nTurn 5: 2.2x        Turn 6: 2.5x\nTurn 7: 2.8x        Turn 8: 3.1x\nTurn 9: 3.4x        Turn 10: 3.7x\nTurn 11: 4.0x</string>
-    <string id="245001">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Master Ball</string>
+    <string id="245001">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Master Ball</string>
 
     <!--Berries Items-->
         <!--Status-->
-        <string id="245149">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Cheri Berry (Paralysis)</string>
-        <string id="245150">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Chesto Berry (Sleep)</string>
-        <string id="245151">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Pecha Berry (Poison)</string>
-        <string id="245152">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Rawst Berry (Burn)</string>
-        <string id="245153">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Aspear Berry (Frozen)</string>
-        <string id="245154">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Leppa Berry (PP)</string>
-        <string id="245156">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Persim Berry (Confusion)</string>
-        <string id="245157">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Lum Berry (Status)</string>
+        <string id="245149">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Cheri Berry (Paralysis)</string>
+        <string id="245150">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Chesto Berry (Sleep)</string>
+        <string id="245151">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Pecha Berry (Poison)</string>
+        <string id="245152">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Rawst Berry (Burn)</string>
+        <string id="245153">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Aspear Berry (Frozen)</string>
+        <string id="245154">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Leppa Berry (PP)</string>
+        <string id="245156">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Persim Berry (Confusion)</string>
+        <string id="245157">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Lum Berry (Status)</string>
         <!--Healing-->
-        <string id="245155">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Oran Berry (HP)</string>
-        <string id="245158">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Sitrus Berry (HP)</string>
-        <string id="245208">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Enigma Berry (HP)</string>
-        <string id="245159">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Figy Berry (HP)</string>
-        <string id="245160">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Wiki Berry (HP)</string>
-        <string id="245161">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Mago Berry (HP)</string>
-        <string id="245162">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Aguav Berry (HP)</string>
-        <string id="245163">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Iapapa Berry (HP)</string>
+        <string id="245155">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Oran Berry (HP)</string>
+        <string id="245158">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Sitrus Berry (HP)</string>
+        <string id="245208">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Enigma Berry (HP)</string>
+        <string id="245159">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Figy Berry (HP)</string>
+        <string id="245160">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Wiki Berry (HP)</string>
+        <string id="245161">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Mago Berry (HP)</string>
+        <string id="245162">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Aguav Berry (HP)</string>
+        <string id="245163">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Iapapa Berry (HP)</string>
         <!--Super Effective Reducers-->
-        <string id="245184">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Occa Berry (Fire)</string>
-        <string id="245185">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Passho Berry (Water)</string>
-        <string id="245186">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Wacan Berry (Electric)</string>
-        <string id="245187">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Rindo Berry (Grass)</string>
-        <string id="245188">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Yache Berry (Ice)</string>
-        <string id="245189">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Chople Berry (Fighting)</string>
-        <string id="245190">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Kebia Berry (Poison)</string>
-        <string id="245191">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Shuca Berry (Ground)</string>
-        <string id="245192">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Coba Berry (Flying)</string>
-        <string id="245193">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Payapa Berry (Psychic)</string>
-        <string id="245194">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Tanga Berry (Bug)</string>
-        <string id="245195">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Charti Berry (Rock)</string>
-        <string id="245196">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Kasib Berry (Ghost)</string>
-        <string id="245197">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Haban Berry (Dragon)</string>
-        <string id="245198">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Colbur Berry (Dark)</string>
-        <string id="245199">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Babiri Berry (Steel)</string>
-        <string id="245200">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Chilan Berry (Normal)</string>
+        <string id="245184">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Occa Berry (Fire)</string>
+        <string id="245185">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Passho Berry (Water)</string>
+        <string id="245186">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Wacan Berry (Electric)</string>
+        <string id="245187">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Rindo Berry (Grass)</string>
+        <string id="245188">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Yache Berry (Ice)</string>
+        <string id="245189">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Chople Berry (Fighting)</string>
+        <string id="245190">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Kebia Berry (Poison)</string>
+        <string id="245191">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Shuca Berry (Ground)</string>
+        <string id="245192">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Coba Berry (Flying)</string>
+        <string id="245193">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Payapa Berry (Psychic)</string>
+        <string id="245194">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Tanga Berry (Bug)</string>
+        <string id="245195">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Charti Berry (Rock)</string>
+        <string id="245196">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Kasib Berry (Ghost)</string>
+        <string id="245197">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Haban Berry (Dragon)</string>
+        <string id="245198">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Colbur Berry (Dark)</string>
+        <string id="245199">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Babiri Berry (Steel)</string>
+        <string id="245200">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Chilan Berry (Normal)</string>
         <!--Stat boost-->
-        <string id="245201">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Liechi Berry (+Atk)</string>
-        <string id="245202">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Ganlon Berry (+Def)</string>
-        <string id="245203">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Salac Berry (+Speed)</string>
-        <string id="245204">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Petaya Berry (+Sp.Atk)</string>
-        <string id="245205">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Apicot Berry (+Sp.Def)</string>
-        <string id="245206">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Lansat Berry (+Crit)</string>
-        <string id="245207">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Starf Berry (+Stat)</string>
-        <string id="245209">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Micle Berry (+Accuracy)</string>
-        <string id="245210">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Custap Berry (+Prio)</string>
+        <string id="245201">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Liechi Berry (+Atk)</string>
+        <string id="245202">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Ganlon Berry (+Def)</string>
+        <string id="245203">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Salac Berry (+Speed)</string>
+        <string id="245204">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Petaya Berry (+Sp.Atk)</string>
+        <string id="245205">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Apicot Berry (+Sp.Def)</string>
+        <string id="245206">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Lansat Berry (+Crit)</string>
+        <string id="245207">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Starf Berry (+Stat)</string>
+        <string id="245209">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Micle Berry (+Accuracy)</string>
+        <string id="245210">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Custap Berry (+Prio)</string>
         <!--No u-->
-        <string id="245211">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Jaboca Berry (Atk = Dmg)</string>
-        <string id="245212">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Rowap Berry (SpAtk = Dmg)</string>
+        <string id="245211">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Jaboca Berry (Atk = Dmg)</string>
+        <string id="245212">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Rowap Berry (SpAtk = Dmg)</string>
         <!--EV Berries-->
-        <string id="245169">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Pomeg Berry (HP)</string>
-        <string id="245170">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Kelpsy Berry (ATK)</string>
-        <string id="245171">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Qualot Berry (DEF)</string>
-        <string id="245172">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Hondew Berry (Sp.ATK)</string>
-        <string id="245173">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Grepa Berry (Sp.DEF)</string>
-        <string id="245174">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Tamato Berry (SPEED)</string>
+        <string id="245169">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Pomeg Berry (HP)</string>
+        <string id="245170">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Kelpsy Berry (ATK)</string>
+        <string id="245171">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Qualot Berry (DEF)</string>
+        <string id="245172">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Hondew Berry (Sp.ATK)</string>
+        <string id="245173">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Grepa Berry (Sp.DEF)</string>
+        <string id="245174">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Tamato Berry (SPEED)</string>
         <!--Useless-->
-        <string id="245164">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Razz Berry (Rare)</string>
-        <string id="245165">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Bluk Berry (Rare)</string>
-        <string id="245166">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Nanab Berry (Rare)</string>
-        <string id="245167">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Wepear Berry (Rare)</string>
-        <string id="245168">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Pinap Berry (Rare)</string>
-        <string id="245175">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Cornn Berry (Rare)</string>
-        <string id="245176">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Magost Berry (Rare)</string>
-        <string id="245177">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Rabuta Berry (Rare)</string>
-        <string id="245178">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Nomel Berry (Rare)</string>
-        <string id="245179">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Spelon Berry (Rare)</string>
-        <string id="245180">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;Pamtre Berry (Rare)</string>
-        <string id="245181">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Watmel Berry (Rare)</string>
-        <string id="245182">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Durin Berry (Rare)</string>
-        <string id="245183">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Belue Berry (Rare)</string>
+        <string id="245164">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Razz Berry (Rare)</string>
+        <string id="245165">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Bluk Berry (Rare)</string>
+        <string id="245166">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Nanab Berry (Rare)</string>
+        <string id="245167">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Wepear Berry (Rare)</string>
+        <string id="245168">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Pinap Berry (Rare)</string>
+        <string id="245175">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Cornn Berry (Rare)</string>
+        <string id="245176">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Magost Berry (Rare)</string>
+        <string id="245177">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Rabuta Berry (Rare)</string>
+        <string id="245178">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Nomel Berry (Rare)</string>
+        <string id="245179">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Spelon Berry (Rare)</string>
+        <string id="245180">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;Pamtre Berry (Rare)</string>
+        <string id="245181">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Watmel Berry (Rare)</string>
+        <string id="245182">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Durin Berry (Rare)</string>
+        <string id="245183">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Belue Berry (Rare)</string>
 
     <!--Harvest tool-->
-    <string id="100047">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Unbreakable Harvesting Tool</string>
-    <string id="100045">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Harvesting Tool</string>
+    <string id="100047">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Unbreakable Harvesting Tool</string>
+    <string id="100045">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Harvesting Tool</string>
 
     <!--Seeds Items-->
-    <string id="100049">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Plain Spicy Seed</string>
-    <string id="100051">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Very Spicy Seed</string>
-    <string id="100053">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Plain Dry Seed</string>
-    <string id="100055">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Very Dry Seed</string>
-    <string id="100057">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Plain Sweet Seed</string>
-    <string id="100059">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Very Sweet Seed</string>
-    <string id="100061">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Plain Bitter Seed</string>
-    <string id="100063">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Very Bitter Seed</string>
-    <string id="100065">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Plain Sour Seed</string>
-    <string id="100067">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Very Sour Seed</string>
+    <string id="100049">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Plain Spicy Seed</string>
+    <string id="100051">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Very Spicy Seed</string>
+    <string id="100053">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Plain Dry Seed</string>
+    <string id="100055">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Very Dry Seed</string>
+    <string id="100057">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Plain Sweet Seed</string>
+    <string id="100059">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Very Sweet Seed</string>
+    <string id="100061">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Plain Bitter Seed</string>
+    <string id="100063">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Very Bitter Seed</string>
+    <string id="100065">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Plain Sour Seed</string>
+    <string id="100067">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Very Sour Seed</string>
 
     <!--PokeBlocks-->
-    <string id="270600">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;RED POKéBLOCK (Cool)</string>
-    <string id="101212">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;{STRING_270600} Plus</string>
-    <string id="270601">&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;BLUE POKéBLOCK (Beauty)</string>
-    <string id="101214">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;{STRING_270601} Plus</string>
-    <string id="270602">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;PINK POKéBLOCK (Cute)</string>
-    <string id="101216">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;{STRING_270602} Plus</string>
-    <string id="270603">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;GREEN POKéBLOCK (Smart)</string>
-    <string id="101218">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;{STRING_270603} Plus</string>
-    <string id="270604">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;YELLOW POKéBLOCK (Tough)</string>
-    <string id="101220">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;{STRING_270604} Plus</string>
-    <string id="270612">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;WHITE POKéBLOCK</string>
-    <string id="101222">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;{STRING_270612} Plus</string>
-    <string id="101224">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;{STRING_270611}</string>
+    <string id="270600">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;RED POKéBLOCK (Cool)</string>
+    <string id="101212">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;{STRING_270600} Plus</string>
+    <string id="270601">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;BLUE POKéBLOCK (Beauty)</string>
+    <string id="101214">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;{STRING_270601} Plus</string>
+    <string id="270602">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;PINK POKéBLOCK (Cute)</string>
+    <string id="101216">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;{STRING_270602} Plus</string>
+    <string id="270603">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;GREEN POKéBLOCK (Smart)</string>
+    <string id="101218">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;{STRING_270603} Plus</string>
+    <string id="270604">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;YELLOW POKéBLOCK (Tough)</string>
+    <string id="101220">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;{STRING_270604} Plus</string>
+    <string id="270612">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;WHITE POKéBLOCK</string>
+    <string id="101222">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;{STRING_270612} Plus</string>
+    <string id="101224">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;{STRING_270611}</string>
     <!--Berry Powder-->
-    <string id="101112">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Berry Powder</string>
+    <string id="101112">&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Berry Powder</string>
 
     <!--Key Items-->
         <!--Kanto || Hoenn-->
             <!--Usable-->
-                <string id="240360">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Bicycle</string><!--Kanto & Hoenn-->
-                <string id="240262">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Old Rod</string><!--Kanto & Hoenn-->
-                <string id="240263">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Good Rod</string><!--Kanto & Hoenn-->
-                <string id="240264">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Super Rod</string><!--Kanto & Hoenn-->
-                <string id="240268">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Wailmer Pail</string><!--Hoenn-->
-                <string id="240261">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Item finder</string><!--Kanto & Hoenn-->
-            <string id="240761">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Item finder</string><!--Kanto & Hoenn (secondary ID)-->
-                <string id="240361">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Town Map</string><!--Kanto & Hoenn-->
-                <string id="240260">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;A Coin Case</string><!--Kanto-->
-                <string id="240270">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Soot Sack</string><!--Hoenn-->
-                     <string id="7">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;POKéNAV</string><!--Hoenn-->
-                <string id="240350">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Poké Flute</string><!--Kanto-->
-                <string id="240362">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Vs Seeker</string><!--Kanto-->
+                <string id="240360">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Bicycle</string><!--Kanto & Hoenn-->
+                <string id="240262">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Old Rod</string><!--Kanto & Hoenn-->
+                <string id="240263">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Good Rod</string><!--Kanto & Hoenn-->
+                <string id="240264">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Super Rod</string><!--Kanto & Hoenn-->
+                <string id="240268">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Wailmer Pail</string><!--Hoenn-->
+                <string id="240261">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Item finder</string><!--Kanto & Hoenn-->
+            <string id="240761">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Item finder</string><!--Kanto & Hoenn (secondary ID)-->
+                <string id="240361">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Town Map</string><!--Kanto & Hoenn-->
+                <string id="240260">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;A Coin Case</string><!--Kanto-->
+                <string id="240270">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Soot Sack</string><!--Hoenn-->
+                     <string id="7">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;POKéNAV</string><!--Hoenn-->
+                <string id="240350">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Poké Flute</string><!--Kanto-->
+                <string id="240362">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Vs Seeker</string><!--Kanto-->
             <!--Storyline Items Kanto-->
 
     <!--Johto-->
         <!--Usable-->
-            <string id="249450">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Bicycle</string>
-            <string id="249445">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Old Rod</string>
-            <string id="249446">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Good Rod</string>
-            <string id="249447">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Super Rod</string>
-            <string id="249471">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Dowsing MCHN</string>
-            <string id="249442">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Town Map</string>
-            <string id="249444">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Coin Case</string>
-            <string id="249435">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Fashion Case</string>
-            <string id="249468">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Apricorn Box</string>
-            <string id="249470">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Berry Pots</string>
-            <string id="249477">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;SquirtBottle</string>
-            <string id="249465">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Vs. Recorder</string>
-            <string id="249469">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;UNOWN Report</string>
-            <string id="249476">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Basement Key</string>
-            <string id="249475">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Card Key</string>
-            <string id="249472">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Blue Card</string>
-            <string id="249474">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Clear Bell</string>
-            <string id="249483">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Rainbow Wing</string>
-            <string id="249478">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Red Scale</string>
-            <string id="249535">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Blue Orb</string>
+            <string id="249450">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Bicycle</string>
+            <string id="249445">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Old Rod</string>
+            <string id="249446">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Good Rod</string>
+            <string id="249447">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Super Rod</string>
+            <string id="249471">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Dowsing MCHN</string>
+            <string id="249442">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Town Map</string>
+            <string id="249444">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Coin Case</string>
+            <string id="249435">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Fashion Case</string>
+            <string id="249468">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Apricorn Box</string>
+            <string id="249470">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Berry Pots</string>
+            <string id="249477">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;SquirtBottle</string>
+            <string id="249465">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Vs. Recorder</string>
+            <string id="249469">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;UNOWN Report</string>
+            <string id="249476">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Basement Key</string>
+            <string id="249475">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Card Key</string>
+            <string id="249472">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Blue Card</string>
+            <string id="249474">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Clear Bell</string>
+            <string id="249483">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Rainbow Wing</string>
+            <string id="249478">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Red Scale</string>
+            <string id="249535">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Blue Orb</string>
 
     <!--Sinnoh-->
         <!--Usable-->
         <!--Storyline-->
-            <string id="248450">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Bicycle</string>
-            <string id="248445">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Old Rod</string>
-            <string id="248446">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Good Rod</string>
-            <string id="248447">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Super Rod</string>
-            <string id="248428">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Explorer Kit</string>
-            <string id="248442">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Town Map</string>
-            <string id="248444">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;Coin Case</string>
-            <string id="248435">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;Fashion Case</string>
-            <string id="248443">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;Vs. Seeker</string>
-            <string id="248465">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;Vs. Recorder</string>
-            <string id="248437">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;Pal Pad</string>
-            <string id="248433">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;Journal</string>
-            <string id="248464">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;SecretPotion</string>
-            <string id="248440">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200B;Galactic Key</string>
-            <string id="248438">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;&#x200C;Works Key</string>
-            <string id="248451">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;Suite Key</string>
+            <string id="248450">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Bicycle</string>
+            <string id="248445">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Old Rod</string>
+            <string id="248446">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Good Rod</string>
+            <string id="248447">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Super Rod</string>
+            <string id="248428">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Explorer Kit</string>
+            <string id="248442">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Town Map</string>
+            <string id="248444">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;Coin Case</string>
+            <string id="248435">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;Fashion Case</string>
+            <string id="248443">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;&#x200C;Vs. Seeker</string>
+            <string id="248465">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200B;Vs. Recorder</string>
+            <string id="248437">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;&#x200C;Pal Pad</string>
+            <string id="248433">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;Journal</string>
+            <string id="248464">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;SecretPotion</string>
+            <string id="248440">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;Galactic Key</string>
+            <string id="248438">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;&#x200C;&#x200C;Works Key</string>
+            <string id="248451">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;Suite Key</string>
 
     <!--Unova-->
         <!--Usable-->
-            <string id="245447">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Super Rod</string>
-            <string id="245448">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Sprayduck</string>
-            <string id="245471">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200C;Dowsing MCHN</string>
-            <string id="245437">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Pal Pad</string>
-            <string id="245578">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Prop Case</string>
-            <string id="245621">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;Xtransceiver</string>
+            <string id="245447">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Super Rod</string>
+            <string id="245448">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Sprayduck</string>
+            <string id="245471">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;Dowsing MCHN</string>
+            <string id="245437">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Pal Pad</string>
+            <string id="245578">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Prop Case</string>
+            <string id="245621">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200C;&#x200B;Xtransceiver</string>
         <!--Storyline-->
-            <string id="245450">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;Bicycle</string>
-            <string id="245442">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200B;&#x200C;&#x200B;Town Map</string>
-            <string id="245465">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200B;Vs. Recorder</string>
-            <string id="101792">&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200C;&#x200B;&#x200C;&#x200B;&#x200C;Egg Incubator</string>
+            <string id="245450">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;Bicycle</string>
+            <string id="245442">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;Town Map</string>
+            <string id="245465">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200B;Vs. Recorder</string>
+            <string id="101792">&#x200B;&#x200C;&#x200C;&#x200C;&#x200B;&#x200B;&#x200B;&#x200C;&#x200B;&#x200C;Egg Incubator</string>
 
     <!--    &lt;!&ndash;Cosmetics&ndash;&gt;-->
     <!--        &lt;!&ndash;2015&ndash;&gt;-->

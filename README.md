@@ -28,3 +28,13 @@ Aligned improvements applied to both `SupersSpeedStrings` and `SupersStoryString
 
 ## Fork Updates (`v1.4.2`)
 - Removed the multi-line button-box overrides on global region names (`250000`–`250004`: Kanto, Hoenn, Unova, Sinnoh, Johto) in `sws_strings_en.xml` so the Pokédex regional dropdown menu renders cleanly in both `SupersSpeedStrings` and `SupersStoryStrings`.
+
+## Fork Updates (`v1.4.4`)
+- Verified all files against the Jan 1, 2027 client dump (`0` duplicates, `0` missing IDs, `0` no-ops, all `815` cosmetics unchanged).
+- Added 16 missing 2024–2026 event items into the zero-width 10-bit bag sorting in both `SupersSpeedStrings` and `SupersStoryStrings` (re-indexing subsequent non-cosmetic ranks cleanly while preserving exact order):
+  - **2025 Mysterious Balls:** `101826`, `101847`, `101848`, `101849`
+  - **2024 Mysterious Premier Ball:** `101817`
+  - **2025 Halloween Box / Goodie Bags:** `101831`, `101830`, `101829`
+  - **2025 Xmas Box / Presents:** `101844`, `101842`, `101843`
+  - **2026 Xmas Workshop items:** `101857`, `101859`, `101861`, `101863`, `101865`
+- Restored `id="16780155"` (`"{00}'s summoned {02} used {03}!"`) in `sws_strings_en.xml` for both `SupersSpeedStrings` and `SupersStoryStrings` so summoned Raid actions are visible again, while keeping `table_id="8"` (`52`/`53`) as `{09}` for fast Gyms and Elite 4 reruns.
